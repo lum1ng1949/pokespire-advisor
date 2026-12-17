@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>设置 · 宝可尖塔 AI 选牌顾问</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="brand">
+        <span class="orb" aria-hidden="true"></span>
+        <h1>宝可尖塔 · AI 选牌顾问</h1>
+        <span class="ver">v0.9.6</span>
+      </div>
+      <p class="lead">覆盖战斗出牌、地图路线、幕间祝福/遗物选择、商店预算采购与战后奖励选牌；显示本地评分与理由，配置 AI 后还可获得大模型的排名与解释。</p>
+    </header>
+
+    <section class="card">
+      <h2>基础设置</h2>
+      <label class="switch-row">
+        <input type="checkbox" id="enabled">
+        <span>在游戏中启用选牌顾问</span>
+      </label>
+      <p class="note">安装或重新加载扩展后，请刷新已经打开的游戏页面，让内容脚本生效。</p>
+    </section>
+
+    <section class="card">
+      <h2>AI 分析（可选）</h2>
+      <p class="note">支持任意 OpenAI 兼容的 <code>/chat/completions</code> 接口。API Key 只保存在本机浏览器的扩展存储中，并且只会随请求发送到你填写的接口地址；对局数据同样只发送到该地址。不填写 Key 也能使用本地启发式评分。</p>
+
+      <label class="field">
+        <span>API Base URL</span>
+        <input id="apiBaseUrl" type="text" list="basePresets" placeholder="https://api.deepseek.com/v1" autocomplete="off" spellcheck="false">
+        <datalist id="basePresets">
+          <option value="https://api.deepseek.com/v1"></option>
+          <option value="https://api.openai.com/v1"></option>
+          <option value="https://openrouter.ai/api/v1"></option>
+          <option value="https://api.moonshot.cn/v1"></option>
+          <option value="https://api.siliconflow.cn/v1"></option>
+          <option value="http://localhost:11434/v1"></option>
+        </datalist>
+      </label>
+
+      <label class="field">
+        <span>API Key</span>
+        <input id="apiKey" type="password" placeholder="sk-..." autocomplete="off" spellcheck="false">
+      </label>
+
+      <label class="field">
+        <span>模型</span>
+        <input id="model" type="text" list="modelPresets" placeholder="deepseek-chat" autocomplete="off" spellcheck="false">
+        <datalist id="modelPresets">
+          <option value="deepseek-chat"></option>
+          <option value="deepseek-reasoner"></option>
+          <option value="gpt-4o-mini"></option>
+          <option value="gpt-4o"></option>
+          <option value="qwen-plus"></option>
+        </datalist>
+      </label>
+
+      <div class="actions">
+        <button id="saveBtn" class="primary" type="button">保存设置</button>
+        <button id="testBtn" type="button">保存并测试连接</button>
+      </div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="card">
+      <h2>本地训练日志（仅本机）</h2>
+      <label class="switch-row">
+        <input type="checkbox" id="trainingLogEnabled">
+        <span>记录我的对局决策（状态 + 顾问建议 + 点击选择）</span>
+      </label>
+      <p class="note">日志只保存在本机 Chrome 的扩展存储里，不会自动上传。记录内容：模式（战斗/奖励/路线/祝福/商店）、局面状态摘要、本地建议与你实际点击的卡牌/按钮；每局通关或失败结算时会追加一条 outcome（含最终层数/牌组数等）。最多保留最近 1200 条记录；可随时导出 JSON 或清空。设置改动需要点击「保存设置」才生效。</p>
+      <div class="actions">
+        <button id="exportLogBtn" type="button">导出训练日志 JSON</button>
+        <button id="clearLogBtn" type="button">清空日志</button>
+      </div>
+      <p id="logInfo" class="note"></p>
+    </section>
+
+    <section class="card">
+      <h2>使用说明</h2>
+      <ol class="steps">
+        <li>保存设置后回到游戏页面。已经打开的游戏页会自动读取新设置；如果刚安装或重新加载扩展，请刷新游戏页。</li>
+        <li>进入战斗后，轮到玩家行动时左侧会出现「出牌顾问」面板，每张手牌顶部会显示推荐标记；面板会列出敌方意图、预计来袭伤害和「结束回合」选项。</li>
+        <li>战斗胜利后进入奖励界面并点击「选择卡牌」，右侧会出现「选牌顾问」面板，候选牌上会显示推荐标记。</li>
+        <li>进入商店后，右侧会出现「商店顾问」面板：按当前金币给出预算内采购方案，标出推荐购买的卡牌、遗物和药水，并列出每件物品的评分与理由。</li>
+        <li>在地图界面，右侧会出现「路线顾问」，根据血量、金币、牌组、遗物与后续节点推荐下一站；每幕开局的博士祝福/遗物选择会出现「幕间祝福顾问」，结合当前状态给出选择建议。</li>
+        <li>本地评分不需要 Key；点击「AI 分析手牌 / AI 深度分析 / AI 分析商店 / AI 分析路线 / AI 分析祝福」才会调用你配置的模型，结果会显示 AI 排名、启发式影响分和理由。</li>
+        <li>本地评分是启发式估值，AI 的 winRateDelta 也只是模型估计，都不是精确胜率，请当作参考而非承诺。</li>
+      </ol>
+      <p class="links"><a href="https://pokespire.cc/" target="_blank" rel="noopener">打开 PokéSpire（pokespire.cc）</a></p>
+    </section>
+
+    <footer class="foot">非官方粉丝工具，与 PokéSpire 官方无关。请遵守游戏站点条款；建议仅用于单人模式。</footer>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

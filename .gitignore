@@ -1,0 +1,13 @@
+# Dependencies / local environment
+node_modules/
+.venv/
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local test output and ad-hoc scripts
+*.out
+tmp_*
