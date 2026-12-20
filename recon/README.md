@@ -39,7 +39,7 @@ node recon/test_shop_engine.js
 
 ## 卡表快照
 
-`cards.json` 于 2026-12-18 从实时游戏 `window.ALL_CARDS` 重新读取（593 张，111 个卡牌 id 相比上一快照有改动）。旧快照在 `../docs/card-balance-2026-12-18.md` 中说明差异，仓库未保留旧文件。扩展运行时不内置这份卡表，而是读取页面里的实时卡牌文本。
+`cards.json` 于 2026-12-21 从实时游戏 `window.ALL_CARDS` 重新读取（页面标识 Beta v0.9.8.11；592 张，310 个卡牌 id 相比上一快照有改动，旧 `grass_0840_hydrapple` 并入 `grass_0840` 线）。差异见 `../docs/card-balance-2026-12-21.md`；旧快照不随公开仓库发布。扩展运行时不内置这份卡表，而是读取页面里的实时卡牌文本。
 
 ## 覆盖点
 

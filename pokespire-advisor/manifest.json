@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "宝可尖塔 · AI 选牌顾问",
-  "version": "0.9.6",
+  "version": "0.9.7",
   "description": "PokéSpire（宝可尖塔）AI 顾问：战斗出牌建议、地图路线推荐、幕间祝福/遗物选择、商店预算采购与战后选牌评分；可选接入大模型。",
   "minimum_chrome_version": "111",
   "permissions": ["storage"],

@@ -57,7 +57,8 @@
     "cardType": "Attack",
     "pools": [
       "fire",
-      "flying"
+      "flying",
+      "dragon"
     ],
     "keywords": [
       "灼伤",
@@ -123,7 +124,7 @@
         "nameZh": "杰尼龟",
         "nameEn": "Squirtle",
         "cost": 1,
-        "effect": "获得6点保留格挡。",
+        "effect": "获得5点保留格挡。",
         "color": "Gray",
         "bst": 314,
         "secondaryType": null
@@ -134,7 +135,7 @@
         "nameZh": "卡咪龟",
         "nameEn": "Wartortle",
         "cost": 1,
-        "effect": "获得6点保留格挡，造成等同于当前格挡50%的伤害。",
+        "effect": "获得5点保留格挡，造成等同于当前格挡50%的伤害。",
         "color": "Green",
         "bst": 405,
         "secondaryType": null
@@ -145,7 +146,7 @@
         "nameZh": "水箭龟",
         "nameEn": "Blastoise",
         "cost": 1,
-        "effect": "获得7点保留格挡，对所有敌人造成等同于当前格挡值的伤害。",
+        "effect": "获得6点保留格挡，对所有敌人造成等同于当前格挡值的伤害。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": null
@@ -174,7 +175,7 @@
         "nameZh": "绿毛虫",
         "nameEn": "Caterpie",
         "cost": 1,
-        "effect": "获得7点格挡，将1张0费小虫突袭加入手牌。",
+        "effect": "获得6点格挡，将1张0费小虫突袭加入手牌。",
         "color": "Gray",
         "bst": 195,
         "secondaryType": null
@@ -185,7 +186,7 @@
         "nameZh": "铁甲蛹",
         "nameEn": "Metapod",
         "cost": 1,
-        "effect": "获得9点保留格挡，将1张0费小虫突袭加入手牌。",
+        "effect": "获得7点保留格挡，将1张0费小虫突袭加入手牌。",
         "color": "Gray",
         "bst": 205,
         "secondaryType": null
@@ -196,7 +197,7 @@
         "nameZh": "巴大蝶",
         "nameEn": "Butterfree",
         "cost": 1,
-        "effect": "获得10点格挡，对所有敌人施加2层虚弱与2层易伤。",
+        "effect": "获得8点格挡，对所有敌人施加2层虚弱与2层易伤。",
         "color": "Green",
         "bst": 395,
         "secondaryType": "Flying"
@@ -326,7 +327,7 @@
         "nameZh": "阿罗拉小拉达",
         "nameEn": "Alolan Rattata",
         "cost": 1,
-        "effect": "狡猾；获得6点格挡，将1张0费树果加入手牌。",
+        "effect": "狡猾；获得5点格挡，将1张0费树果加入手牌。",
         "color": "Gray",
         "bst": 253,
         "secondaryType": "Normal"
@@ -337,7 +338,7 @@
         "nameZh": "阿罗拉拉达",
         "nameEn": "Alolan Raticate",
         "cost": 1,
-        "effect": "狡猾；获得10点格挡，将1张0费树果加入手牌；若被弃置打出，改为将2张0费树果加入手牌。",
+        "effect": "狡猾；获得9点格挡，将1张0费树果加入手牌；若被弃置打出，改为将2张0费树果加入手牌。",
         "color": "Green",
         "bst": 413,
         "secondaryType": "Normal"
@@ -373,7 +374,7 @@
         "nameZh": "拉达",
         "nameEn": "Raticate",
         "cost": 1,
-        "effect": "恒定克制破盾造成9点伤害；若目标生命不低于50%，额外造成目标当前生命5%的伤害。",
+        "effect": "恒定克制破盾造成8点伤害；若目标生命不低于50%，额外造成目标当前生命5%的伤害。",
         "color": "Green",
         "bst": 413,
         "secondaryType": null
@@ -399,7 +400,7 @@
         "nameZh": "烈雀",
         "nameEn": "Spearow",
         "cost": 1,
-        "effect": "燕返；造成8点伤害；返回手牌后伤害翻倍。",
+        "effect": "燕返；造成7点伤害；返回手牌后伤害翻倍。",
         "color": "Gray",
         "bst": 262,
         "secondaryType": "Normal"
@@ -410,7 +411,7 @@
         "nameZh": "大嘴雀",
         "nameEn": "Fearow",
         "cost": 1,
-        "effect": "燕返；造成12点伤害；返回手牌后伤害翻倍。",
+        "effect": "燕返；造成11点伤害；返回手牌后伤害翻倍。",
         "color": "Green",
         "bst": 442,
         "secondaryType": "Normal"
@@ -440,7 +441,7 @@
         "nameZh": "阿柏蛇",
         "nameEn": "Ekans",
         "cost": 1,
-        "effect": "获得5点格挡，降低目标2点本回合力量，将1张0费「毒液」加入手牌。",
+        "effect": "获得4点格挡，降低目标2点本回合力量，将1张0费「毒液」加入手牌。",
         "color": "Gray",
         "bst": 288,
         "secondaryType": null
@@ -451,7 +452,7 @@
         "nameZh": "阿柏怪",
         "nameEn": "Arbok",
         "cost": 1,
-        "effect": "获得5点格挡与1层覆甲，对所有敌人施加1层虚弱与2层中毒，将1张0费「毒液」加入手牌；本回合所有敌人的中毒层数在结算后不减半。",
+        "effect": "获得4点格挡与1层覆甲，对所有敌人施加1层虚弱与2层中毒，将1张0费「毒液」加入手牌；本回合所有敌人的中毒层数在结算后不减半。",
         "color": "Green",
         "bst": 448,
         "secondaryType": null
@@ -492,7 +493,7 @@
         "nameZh": "阿罗拉穿山王",
         "nameEn": "Alolan Sandslash",
         "cost": 2,
-        "effect": "获得4层尖刺；每次尖刺造成伤害时对目标施加3层冻伤；雪天下尖刺获得量翻倍。",
+        "effect": "获得3层尖刺；每次尖刺造成伤害时对目标施加3层冻伤；雪天下尖刺获得量翻倍。",
         "color": "Green",
         "bst": 450,
         "secondaryType": "Steel"
@@ -533,7 +534,7 @@
         "nameZh": "穿山王",
         "nameEn": "Sandslash",
         "cost": 1,
-        "effect": "获得9点保留格挡。循环倒计时3：对所有敌人造成18点伤害，沙暴下命中2次。",
+        "effect": "获得9点保留格挡。循环倒计时3：对所有敌人造成16点伤害，沙暴下命中2次。",
         "color": "Green",
         "bst": 450,
         "secondaryType": null
@@ -561,7 +562,7 @@
         "nameZh": "尼多兰",
         "nameEn": "Nidoran♀",
         "cost": 1,
-        "effect": "每当你施加中毒时，获得2点格挡。",
+        "effect": "每当你施加中毒时，获得1点格挡。",
         "color": "Gray",
         "bst": 275,
         "secondaryType": null
@@ -572,7 +573,7 @@
         "nameZh": "尼多娜",
         "nameEn": "Nidorina",
         "cost": 1,
-        "effect": "获得2层尖刺；每当你施加中毒时，获得2点格挡；你受击时对攻击者施加1层中毒。",
+        "effect": "获得2层尖刺；每当你施加中毒时，获得1点格挡；你受击时对攻击者施加1层中毒。",
         "color": "Green",
         "bst": 365,
         "secondaryType": null
@@ -583,7 +584,7 @@
         "nameZh": "尼多后",
         "nameEn": "Nidoqueen",
         "cost": 1,
-        "effect": "获得3层尖刺；每当你施加中毒时，获得2点格挡；你受击时对攻击者施加2层中毒；每回合结束时对所有带中毒敌人造成3点伤害。",
+        "effect": "获得3层尖刺；每当你施加中毒时，获得1点格挡；你受击时对攻击者施加2层中毒；每回合结束时对所有带中毒敌人造成3点伤害。",
         "color": "Blue",
         "bst": 505,
         "secondaryType": "Ground"
@@ -623,7 +624,7 @@
         "nameZh": "尼多力诺",
         "nameEn": "Nidorino",
         "cost": 1,
-        "effect": "造成10点伤害并施加3层中毒；若目标已中毒，额外造成5点伤害。",
+        "effect": "造成10点伤害并施加2层中毒；若目标已中毒，额外造成5点伤害。",
         "color": "Green",
         "bst": 365,
         "secondaryType": null
@@ -634,7 +635,7 @@
         "nameZh": "尼多王",
         "nameEn": "Nidoking",
         "cost": 1,
-        "effect": "对所有敌人造成12点伤害并施加3层中毒；若目标已中毒，额外造成6点伤害并施加1层易伤。",
+        "effect": "对所有敌人造成12点伤害并施加2层中毒；若目标已中毒，额外造成6点伤害并施加1层易伤。",
         "color": "Blue",
         "bst": 505,
         "secondaryType": "Ground"
@@ -754,7 +755,7 @@
         "nameZh": "大嘴蝠",
         "nameEn": "Golbat",
         "cost": 0,
-        "effect": "造成4点伤害并施加2层中毒；若目标已中毒，抽1张牌。",
+        "effect": "造成4点伤害并施加2层中毒。",
         "color": "Green",
         "bst": 455,
         "secondaryType": "Flying"
@@ -765,7 +766,7 @@
         "nameZh": "叉字蝠",
         "nameEn": "Crobat",
         "cost": 0,
-        "effect": "造成4点伤害并施加2层中毒，获得1层滞空；若本回合已打出至少3张牌，立即触发目标1次中毒伤害。",
+        "effect": "造成4点伤害并施加2层中毒，获得1层滞空。",
         "color": "Blue",
         "bst": 535,
         "secondaryType": "Flying"
@@ -796,7 +797,7 @@
         "nameZh": "走路草",
         "nameEn": "Oddish",
         "cost": 1,
-        "effect": "对目标施加催眠与4层中毒。",
+        "effect": "对目标施加催眠与3层中毒。",
         "color": "Gray",
         "bst": 320,
         "secondaryType": "Poison"
@@ -847,7 +848,7 @@
         "nameZh": "派拉斯",
         "nameEn": "Paras",
         "cost": 1,
-        "effect": "施加1层催眠与2层寄生，回复2点HP。",
+        "effect": "施加1层催眠与2层寄生，回复1点HP。",
         "color": "Gray",
         "bst": 285,
         "secondaryType": "Bug"
@@ -858,7 +859,7 @@
         "nameZh": "派拉斯特",
         "nameEn": "Parasect",
         "cost": 1,
-        "effect": "对所有敌人施加1层催眠与2层寄生，回复3点HP。",
+        "effect": "对所有敌人施加1层催眠与2层寄生，回复2点HP。",
         "color": "Green",
         "bst": 405,
         "secondaryType": "Bug"
@@ -941,7 +942,7 @@
         "nameZh": "阿罗拉三地鼠",
         "nameEn": "Alolan Dugtrio",
         "cost": 0,
-        "effect": "对所有敌人造成3点伤害2次并施加1层易伤；沙暴下改为命中3次。",
+        "effect": "对所有敌人造成2点伤害2次并施加1层易伤；沙暴下改为命中3次。",
         "color": "Green",
         "bst": 425,
         "secondaryType": "Steel"
@@ -980,7 +981,7 @@
         "nameZh": "三地鼠",
         "nameEn": "Dugtrio",
         "cost": 0,
-        "effect": "抽2张牌；下回合开始时对所有目标造成8点伤害并对所有敌人施加1层易伤。",
+        "effect": "抽1张牌；下回合开始时对所有目标造成8点伤害并对所有敌人施加1层易伤。",
         "color": "Green",
         "bst": 425,
         "secondaryType": null
@@ -1018,7 +1019,7 @@
         "nameZh": "阿罗拉猫老大",
         "nameEn": "Alolan Persian",
         "cost": 0,
-        "effect": "弃1张牌并抽2张牌，获得6点格挡。",
+        "effect": "弃2张牌并抽2张牌，获得6点格挡。",
         "color": "Green",
         "bst": 440,
         "secondaryType": null
@@ -1082,7 +1083,7 @@
         "nameZh": "喵喵",
         "nameEn": "Meowth",
         "cost": 0,
-        "effect": "抽1张牌；若本回合打过攻击牌，获得4点格挡并获得8枚金币，金币每回合限1次。",
+        "effect": "若本回合打过攻击牌，获得4点格挡并获得8枚金币，金币每回合限1次。",
         "color": "Gray",
         "bst": 290,
         "secondaryType": null
@@ -1118,7 +1119,7 @@
         "nameZh": "可达鸭",
         "nameEn": "Psyduck",
         "cost": 1,
-        "effect": "获得3点格挡；预见3；本次预见每弃置1张牌，额外获得3点格挡。",
+        "effect": "获得2点格挡；预见2；本次预见每弃置1张牌，额外获得3点格挡。",
         "color": "Gray",
         "bst": 320,
         "secondaryType": null
@@ -1129,7 +1130,7 @@
         "nameZh": "哥达鸭",
         "nameEn": "Golduck",
         "cost": 1,
-        "effect": "获得2点格挡；预见4；本次预见每弃置1张牌，额外获得3点格挡并对所有敌人造成2点伤害；雨天下本牌费用-1。",
+        "effect": "获得2点格挡；预见3；本次预见每弃置1张牌，额外获得3点格挡并对所有敌人造成2点伤害；雨天下本牌费用-1。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": null
@@ -1158,7 +1159,7 @@
         "nameZh": "猴怪",
         "nameEn": "Mankey",
         "cost": 1,
-        "effect": "获得1点力量；每当你失去HP或受到攻击时，获得1点力量与3点格挡。",
+        "effect": "获得1点力量；每当你失去HP或受到攻击时，获得1点力量与2点格挡。",
         "color": "Gray",
         "bst": 305,
         "secondaryType": null
@@ -1169,7 +1170,7 @@
         "nameZh": "火暴猴",
         "nameEn": "Primeape",
         "cost": 1,
-        "effect": "获得2点力量；每当你失去HP或受到攻击时，获得2点力量与4点格挡。",
+        "effect": "获得2点力量；每当你失去HP或受到攻击时，获得2点力量与3点格挡。",
         "color": "Green",
         "bst": 455,
         "secondaryType": null
@@ -1180,7 +1181,7 @@
         "nameZh": "弃世猴",
         "nameEn": "Annihilape",
         "cost": 1,
-        "effect": "获得3点力量；每当你失去HP或受到攻击时，获得2点力量、5点格挡并从弃牌堆招魂1张牌。",
+        "effect": "获得3点力量；每当你失去HP或受到攻击时，获得2点力量、4点格挡并从弃牌堆招魂1张牌。",
         "color": "Blue",
         "bst": 535,
         "secondaryType": "Ghost"
@@ -1236,8 +1237,7 @@
       "rock"
     ],
     "keywords": [
-      "保留",
-      "灼伤"
+      "保留"
     ],
     "exhaust": false,
     "stages": [
@@ -1258,7 +1258,7 @@
         "nameZh": "洗翠风速狗",
         "nameEn": "Hisuian Arcanine",
         "cost": 1,
-        "effect": "保留；对所有敌人造成6点伤害并获得5点格挡；每在手牌保留1回合，伤害+6且格挡+4。",
+        "effect": "保留；对所有敌人造成6点伤害并获得5点格挡；每在手牌保留1回合，失去2点HP，伤害+6且格挡+4。",
         "color": "Blue",
         "bst": 555,
         "secondaryType": "Rock"
@@ -1298,7 +1298,7 @@
         "nameZh": "蚊香君",
         "nameEn": "Poliwhirl",
         "cost": 1,
-        "effect": "获得5点格挡，将2张0费水流喷射加入手牌。",
+        "effect": "获得4点格挡，将2张0费水流喷射加入手牌。",
         "color": "Green",
         "bst": 385,
         "secondaryType": null
@@ -1309,7 +1309,7 @@
         "nameZh": "蚊香泳士",
         "nameEn": "Poliwrath",
         "cost": 2,
-        "effect": "获得8点格挡，将3张0费水流喷射加入手牌，获得1点力量；雨天下本牌费用-1。",
+        "effect": "获得6点格挡，将3张0费水流喷射加入手牌，获得1点力量；雨天下本牌费用-1。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": "Fighting"
@@ -1360,7 +1360,7 @@
         "nameZh": "胡地",
         "nameEn": "Alakazam",
         "cost": 1,
-        "effect": "预见5，无视格挡造成13点伤害；本次预见每弃置1张牌额外造成4点间接伤害，弃置至少2张时获得1点能量。",
+        "effect": "预见5，无视格挡造成13点伤害；本次预见每弃置1张牌额外造成4点间接伤害。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": null
@@ -1390,7 +1390,7 @@
         "nameZh": "腕力",
         "nameEn": "Machop",
         "cost": 1,
-        "effect": "你的攻击牌对带有易伤的敌人伤害+3。",
+        "effect": "你的攻击牌对带有易伤的敌人伤害+2。",
         "color": "Gray",
         "bst": 305,
         "secondaryType": null
@@ -1401,7 +1401,7 @@
         "nameZh": "豪力",
         "nameEn": "Machoke",
         "cost": 1,
-        "effect": "你的攻击牌对带有易伤的敌人伤害+4；每当你破盾或攻击带有易伤的敌人时，抽1张牌。",
+        "effect": "你的攻击牌对带有易伤的敌人伤害+3；每当你破盾或攻击带有易伤的敌人时，抽1张牌。",
         "color": "Green",
         "bst": 405,
         "secondaryType": null
@@ -1412,7 +1412,7 @@
         "nameZh": "怪力",
         "nameEn": "Machamp",
         "cost": 1,
-        "effect": "你的攻击牌对带有易伤的敌人伤害+5；每当你破盾或攻击带有易伤的敌人时，抽1张牌并获得1点力量。",
+        "effect": "你的攻击牌对带有易伤的敌人伤害+4；每当你破盾或攻击带有易伤的敌人时，抽1张牌并获得1点力量。",
         "color": "Blue",
         "bst": 505,
         "secondaryType": null
@@ -1491,7 +1491,7 @@
         "nameZh": "玛瑙水母",
         "nameEn": "Tentacool",
         "cost": 1,
-        "effect": "获得6点格挡；每回合开始时获得3点格挡，并免疫虚弱与易伤。",
+        "effect": "获得4点格挡；每回合开始时获得3点格挡，并免疫虚弱与易伤。",
         "color": "Gray",
         "bst": 335,
         "secondaryType": "Poison"
@@ -1502,7 +1502,7 @@
         "nameZh": "毒刺水母",
         "nameEn": "Tentacruel",
         "cost": 1,
-        "effect": "获得6点保留格挡；每回合开始时抽1张牌并净化自身1种负面状态；每净化1种负面状态，对所有敌人施加3层中毒。",
+        "effect": "获得4点保留格挡；每回合开始时抽1张牌并净化自身1种负面状态；每净化1种负面状态，对所有敌人施加3层中毒。",
         "color": "Blue",
         "bst": 515,
         "secondaryType": "Poison"
@@ -1581,7 +1581,7 @@
         "nameZh": "小拳石",
         "nameEn": "Geodude",
         "cost": 1,
-        "effect": "获得6点格挡，对所有敌人造成6点伤害。",
+        "effect": "获得6点格挡，对所有敌人造成5点伤害。",
         "color": "Gray",
         "bst": 300,
         "secondaryType": "Rock"
@@ -1592,7 +1592,7 @@
         "nameZh": "隆隆石",
         "nameEn": "Graveler",
         "cost": 1,
-        "effect": "获得7点保留格挡，对所有敌人造成7点伤害并附加当前格挡值40%。",
+        "effect": "获得7点保留格挡，对所有敌人造成6点伤害并附加当前格挡值40%。",
         "color": "Green",
         "bst": 390,
         "secondaryType": "Rock"
@@ -1603,7 +1603,7 @@
         "nameZh": "隆隆岩",
         "nameEn": "Golem",
         "cost": 1,
-        "effect": "获得9点保留格挡，对所有敌人造成9点伤害并附加当前格挡值60%；下回合开始时对所有敌人造成等同于当前格挡值40%的伤害。",
+        "effect": "获得9点保留格挡，对所有敌人造成7点伤害并附加当前格挡值60%；下回合开始时对所有敌人造成等同于当前格挡值40%的伤害。",
         "color": "Green",
         "bst": 495,
         "secondaryType": "Rock"
@@ -1667,7 +1667,7 @@
         "nameZh": "伽勒尔小火马",
         "nameEn": "Galarian Ponyta",
         "cost": 1,
-        "effect": "获得7点格挡，净化自身1个负面并抽1张牌。",
+        "effect": "获得6点格挡，净化自身1个负面并抽1张牌。",
         "color": "Green",
         "bst": 410,
         "secondaryType": null
@@ -1678,7 +1678,7 @@
         "nameZh": "伽勒尔烈焰马",
         "nameEn": "Galarian Rapidash",
         "cost": 1,
-        "effect": "获得9点格挡，净化自身全部负面，抽2张牌并将手牌中1张牌置于抽牌堆顶。",
+        "effect": "获得8点格挡，净化自身全部负面，抽2张牌并将手牌中1张牌置于抽牌堆顶。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": "Fairy"
@@ -1749,7 +1749,7 @@
         "nameZh": "伽勒尔呆呆兽",
         "nameEn": "Galarian Slowpoke",
         "cost": 1,
-        "effect": "造成6点伤害并施加2层中毒。",
+        "effect": "造成6点伤害并施加1层中毒。",
         "color": "Gray",
         "bst": 315,
         "secondaryType": null
@@ -1760,7 +1760,7 @@
         "nameZh": "伽勒尔呆壳兽",
         "nameEn": "Galarian Slowbro",
         "cost": 1,
-        "effect": "保留；造成7点伤害并施加3层中毒；若本牌曾在手牌中被保留过，费用变为0并立即触发1次目标的中毒伤害。",
+        "effect": "保留；造成7点伤害并施加2层中毒；若本牌曾在手牌中被保留过，费用变为0并立即触发1次目标的中毒伤害。",
         "color": "Green",
         "bst": 490,
         "secondaryType": "Psychic"
@@ -1874,7 +1874,7 @@
         "nameZh": "大葱鸭",
         "nameEn": "Farfetch'd",
         "cost": 1,
-        "effect": "燕返；造成6点伤害并获得3点蓄势；返回手牌时获得8点格挡。",
+        "effect": "燕返；造成5点伤害并获得3点蓄势；返回手牌时获得8点格挡。",
         "color": "Green",
         "bst": 377,
         "secondaryType": "Normal"
@@ -1900,7 +1900,7 @@
         "nameZh": "嘟嘟",
         "nameEn": "Doduo",
         "cost": 1,
-        "effect": "燕返；造成2点伤害2次；返回手牌时随机弃1张其他手牌且本牌额外命中2次。",
+        "effect": "燕返；造成1点伤害2次；返回手牌时随机弃1张其他手牌，本回合本牌额外命中1次。",
         "color": "Gray",
         "bst": 310,
         "secondaryType": "Normal"
@@ -1911,7 +1911,7 @@
         "nameZh": "嘟嘟利",
         "nameEn": "Dodrio",
         "cost": 1,
-        "effect": "燕返；造成3点伤害3次；返回手牌时随机弃1张其他手牌且本牌额外命中2次。",
+        "effect": "燕返；造成2点伤害3次；返回手牌时随机弃1张其他手牌，本回合本牌额外命中2次。",
         "color": "Green",
         "bst": 470,
         "secondaryType": "Normal"
@@ -1951,7 +1951,7 @@
         "nameZh": "白海狮",
         "nameEn": "Dewgong",
         "cost": 1,
-        "effect": "获得10点格挡，开启2回合极光幕，对所有敌人施加2层冻伤；若目标已冻结施加2层终焉之歌，否则施加1层。",
+        "effect": "获得8点格挡，开启2回合极光幕，对所有敌人施加2层冻伤；若目标已冻结施加2层终焉之歌，否则施加1层。",
         "color": "Green",
         "bst": 475,
         "secondaryType": "Ice"
@@ -1980,7 +1980,7 @@
         "nameZh": "阿罗拉臭泥",
         "nameEn": "Alolan Grimer",
         "cost": 1,
-        "effect": "造成6点伤害，施加3层中毒；若目标已中毒，额外施加2层中毒。",
+        "effect": "造成5点伤害，施加3层中毒；若目标已中毒，额外施加2层中毒。",
         "color": "Gray",
         "bst": 325,
         "secondaryType": "Poison"
@@ -1991,7 +1991,7 @@
         "nameZh": "阿罗拉臭臭泥",
         "nameEn": "Alolan Muk",
         "cost": 1,
-        "effect": "消耗；造成6点伤害并施加2层中毒，随后使目标的中毒层数翻倍。",
+        "effect": "消耗；造成5点伤害并施加2层中毒，随后使目标的中毒层数翻倍。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": "Poison"
@@ -2032,7 +2032,7 @@
         "nameZh": "臭臭泥",
         "nameEn": "Muk",
         "cost": 1,
-        "effect": "获得8点格挡与1层覆甲，对目标施加1层虚弱，将2张0费「毒液」加入手牌；若本回合已打出过「毒液」，抽1张牌。",
+        "effect": "获得7点格挡与1层覆甲，对目标施加1层虚弱，将2张0费「毒液」加入手牌；若本回合已打出过「毒液」，抽1张牌。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": null
@@ -2196,7 +2196,7 @@
         "nameZh": "催眠貘",
         "nameEn": "Drowzee",
         "cost": 1,
-        "effect": "预知梦；对目标施加催眠；下回合开始时对目标造成7点间接伤害并回复4点HP，不打醒目标。",
+        "effect": "预知梦；对目标施加催眠；下回合开始时对目标造成7点间接伤害并回复3点HP，不打醒目标。",
         "color": "Gray",
         "bst": 328,
         "secondaryType": null
@@ -2207,7 +2207,7 @@
         "nameZh": "引梦貘人",
         "nameEn": "Hypno",
         "cost": 1,
-        "effect": "预知梦；消耗；对所有敌人施加催眠与1层虚弱；下回合开始时对所有敌人造成9点间接伤害，对处于催眠状态的敌人伤害额外+5并回复5点HP，不打醒目标。",
+        "effect": "预知梦；消耗；对所有敌人施加催眠与1层虚弱；下回合开始时对所有敌人造成9点间接伤害，对处于催眠状态的敌人伤害额外+5并回复4点HP，不打醒目标。",
         "color": "Green",
         "bst": 483,
         "secondaryType": null
@@ -2273,7 +2273,7 @@
         "nameZh": "洗翠霹雳电球",
         "nameEn": "Hisuian Voltorb",
         "cost": 0,
-        "effect": "造成3点伤害，施加2层寄生，将1张短路洗入弃牌堆。",
+        "effect": "造成3点伤害，施加1层寄生，将1张短路洗入弃牌堆。",
         "color": "Gray",
         "bst": 330,
         "secondaryType": "Grass"
@@ -2284,7 +2284,7 @@
         "nameZh": "洗翠顽皮雷弹",
         "nameEn": "Hisuian Electrode",
         "cost": 0,
-        "effect": "抽1张牌，对所有敌人造成5点伤害并施加2层寄生；消耗手牌与弃牌堆中所有状态球，每消耗1张便额外造成4点伤害并回复1点HP；随后将2张短路洗入弃牌堆。",
+        "effect": "抽1张牌，对所有敌人造成5点伤害并施加1层寄生；消耗手牌与弃牌堆中所有状态球，每消耗1张便额外造成4点伤害并回复1点HP；随后将2张短路洗入弃牌堆。",
         "color": "Green",
         "bst": 490,
         "secondaryType": "Grass"
@@ -2436,7 +2436,7 @@
         "nameZh": "大舌头",
         "nameEn": "Lickitung",
         "cost": 1,
-        "effect": "获得6点格挡，对目标施加1层易伤，将1张随机树果加入手牌。",
+        "effect": "获得5点格挡，对目标施加1层易伤，将1张随机树果加入手牌。",
         "color": "Green",
         "bst": 385,
         "secondaryType": null
@@ -2447,7 +2447,7 @@
         "nameZh": "大舌舔",
         "nameEn": "Lickilicky",
         "cost": 1,
-        "effect": "获得6点格挡，将1张随机树果加入手牌，然后消耗手牌中所有树果，每消耗1张便对所有敌人施加1层易伤并获得1层覆甲。",
+        "effect": "获得5点格挡，将1张随机树果加入手牌，然后消耗手牌中所有树果，每消耗1张便对所有敌人施加1层易伤并获得1层覆甲。",
         "color": "Blue",
         "bst": 515,
         "secondaryType": null
@@ -2517,7 +2517,7 @@
         "nameZh": "独角犀牛",
         "nameEn": "Rhyhorn",
         "cost": 2,
-        "effect": "获得8点保留格挡，造成8点伤害并附加当前格挡值；你手牌中其他牌的总费用每有1点，额外造成3点伤害。",
+        "effect": "获得7点保留格挡，造成8点伤害并附加当前格挡值；你手牌中其他牌的总费用每有1点，额外造成3点伤害。",
         "color": "Gray",
         "bst": 345,
         "secondaryType": "Rock"
@@ -2528,7 +2528,7 @@
         "nameZh": "钻角犀兽",
         "nameEn": "Rhydon",
         "cost": 2,
-        "effect": "保留；获得10点保留格挡，造成10点伤害并附加当前格挡值；你手牌中其他牌的总费用每有1点，额外造成4点伤害。",
+        "effect": "保留；获得8点保留格挡，造成10点伤害并附加当前格挡值；你手牌中其他牌的总费用每有1点，额外造成4点伤害。",
         "color": "Green",
         "bst": 485,
         "secondaryType": "Rock"
@@ -2539,7 +2539,7 @@
         "nameZh": "超甲狂犀",
         "nameEn": "Rhyperior",
         "cost": 2,
-        "effect": "保留；获得12点保留格挡与1层结实，破盾造成12点伤害并附加当前格挡值；你手牌中其他牌的总费用每有1点，额外造成6点伤害。",
+        "effect": "保留；获得10点保留格挡与1层结实，破盾造成12点伤害并附加当前格挡值；你手牌中其他牌的总费用每有1点，额外造成6点伤害。",
         "color": "Blue",
         "bst": 535,
         "secondaryType": "Rock"
@@ -2603,7 +2603,7 @@
         "nameZh": "袋兽",
         "nameEn": "Kangaskhan",
         "cost": 1,
-        "effect": "恒定克制造成5点伤害2次，获得4点格挡。",
+        "effect": "恒定克制造成4点伤害2次，获得4点格挡。",
         "color": "Green",
         "bst": 490,
         "secondaryType": null
@@ -2689,7 +2689,7 @@
         "nameZh": "金鱼王",
         "nameEn": "Seaking",
         "cost": 0,
-        "effect": "无视格挡造成9点伤害；雨天下伤害翻倍并抽1张牌。",
+        "effect": "无视格挡造成9点伤害；雨天下伤害翻倍。",
         "color": "Green",
         "bst": 450,
         "secondaryType": null
@@ -2715,7 +2715,7 @@
         "nameZh": "海星星",
         "nameEn": "Staryu",
         "cost": 1,
-        "effect": "回复3点HP并抽1张牌；使手牌中费用最高的1张牌变为虚无且本回合费用-2。",
+        "effect": "回复3点HP并抽1张牌；使手牌中费用最高的1张牌变为虚无且本回合费用-1。",
         "color": "Gray",
         "bst": 340,
         "secondaryType": null
@@ -2726,7 +2726,7 @@
         "nameZh": "宝石海星",
         "nameEn": "Starmie",
         "cost": 1,
-        "effect": "回复4点HP并抽2张牌；使手牌中费用最高的1张牌变为虚无且本回合费用-2。",
+        "effect": "回复4点HP并抽2张牌；使手牌中费用最高的1张牌变为虚无且本回合费用-1。",
         "color": "Blue",
         "bst": 520,
         "secondaryType": "Psychic"
@@ -2801,7 +2801,7 @@
         "nameZh": "凯罗斯",
         "nameEn": "Pinsir",
         "cost": 1,
-        "effect": "燕返；造成5点伤害2次，获得1层连击。",
+        "effect": "燕返；造成4点伤害2次，获得1层连击。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": null
@@ -2855,7 +2855,7 @@
         "nameZh": "帕底亚肯泰罗·水澜种",
         "nameEn": "Paldean Tauros (Aqua Breed)",
         "cost": 1,
-        "effect": "破盾造成7点伤害并获得4点格挡；若破盾成功，获得1点能量并抽1张牌。",
+        "effect": "破盾造成7点伤害并获得4点格挡；若破盾成功，获得1点能量。",
         "color": "Green",
         "bst": 490,
         "secondaryType": "Fighting"
@@ -2926,7 +2926,8 @@
     "cardType": "Attack",
     "pools": [
       "water",
-      "flying"
+      "flying",
+      "dark"
     ],
     "keywords": [
       "滞空"
@@ -2949,7 +2950,7 @@
         "dexId": 130,
         "nameZh": "暴鲤龙",
         "nameEn": "Gyarados",
-        "cost": 0,
+        "cost": 1,
         "effect": "对所有敌人造成10点伤害，施加1层虚弱，获得1层滞空；获得2点力量。",
         "color": "Blue",
         "bst": 540,
@@ -2979,7 +2980,7 @@
         "nameZh": "拉普拉斯",
         "nameEn": "Lapras",
         "cost": 2,
-        "effect": "开启3回合极光幕，获得14点保留格挡，从弃牌堆选择1张冰系牌放回手牌；对所有敌人施加1层终焉之歌。",
+        "effect": "开启3回合极光幕，获得12点保留格挡，从弃牌堆选择1张冰系牌放回手牌；对所有敌人施加1层终焉之歌。",
         "color": "Blue",
         "bst": 535,
         "secondaryType": "Ice"
@@ -3053,7 +3054,7 @@
         "nameZh": "水伊布",
         "nameEn": "Vaporeon",
         "cost": 1,
-        "effect": "将1张0费树果加入手牌；每回合首次打出0费牌时，抽1张牌并获得6点保留格挡。",
+        "effect": "将1张0费树果加入手牌；每回合首次打出0费牌时，抽1张牌并获得4点保留格挡。",
         "color": "Blue",
         "bst": 525,
         "secondaryType": null
@@ -3080,7 +3081,7 @@
         "nameZh": "多边兽",
         "nameEn": "Porygon",
         "cost": 1,
-        "effect": "造成6点伤害；若本回合打过0费牌，抽1张牌。",
+        "effect": "造成5点伤害；若本回合打过0费牌，抽1张牌。",
         "color": "Green",
         "bst": 395,
         "secondaryType": null
@@ -3091,7 +3092,7 @@
         "nameZh": "多边兽Ⅱ",
         "nameEn": "Porygon2",
         "cost": 1,
-        "effect": "恒定克制造成9点伤害并获得4点蓄势；若本回合打过0费牌，抽1张牌。",
+        "effect": "恒定克制造成7点伤害并获得4点蓄势；若本回合打过0费牌，抽1张牌。",
         "color": "Blue",
         "bst": 515,
         "secondaryType": null
@@ -3102,7 +3103,7 @@
         "nameZh": "多边兽Ｚ",
         "nameEn": "Porygon-Z",
         "cost": 1,
-        "effect": "恒定克制造成9点伤害，本回合每打过1张0费牌额外造成4点伤害；若本回合打过至少2张0费牌，获得1点能量。",
+        "effect": "恒定克制造成9点伤害，本回合每打过1张0费牌额外造成3点伤害；若本回合打过至少2张0费牌，获得1点能量。",
         "color": "Blue",
         "bst": 535,
         "secondaryType": null
@@ -3142,7 +3143,7 @@
         "nameZh": "多刺菊石兽",
         "nameEn": "Omastar",
         "cost": 1,
-        "effect": "失去一半当前格挡并回复等量HP，获得2点力量与5点隐形岩，将1张0费碎岩晶加入手牌；雨天下本牌费用-1。",
+        "effect": "获得2点力量并在本回合结束时失去全部格挡、回复等同于失去格挡量一半的HP。铺设5点隐形岩并将1张0费碎岩晶加入手牌。",
         "color": "Green",
         "bst": 495,
         "secondaryType": "Rock"
@@ -3359,7 +3360,7 @@
         "dexId": 146,
         "nameZh": "火焰鸟",
         "nameEn": "Moltres",
-        "cost": 1,
+        "cost": 2,
         "effect": "每回合开始获得1层滞空，对所有敌人施加2层灼伤；大晴天下额外回复2点生命。",
         "color": "Purple",
         "bst": 580,
@@ -3519,7 +3520,8 @@
     "primaryType": "Grass",
     "cardType": "Power",
     "pools": [
-      "grass"
+      "grass",
+      "fairy"
     ],
     "keywords": [
       "再生",
@@ -3548,7 +3550,7 @@
         "nameZh": "月桂叶",
         "nameEn": "Bayleef",
         "cost": 1,
-        "effect": "获得4层再生；每当你回复HP时获得2点格挡并清除自身1层负面状态。",
+        "effect": "获得3层再生；每当你回复HP时获得2点格挡并清除自身1层负面状态。",
         "color": "Green",
         "bst": 405,
         "secondaryType": null
@@ -3559,7 +3561,7 @@
         "nameZh": "大竺葵",
         "nameEn": "Meganium",
         "cost": 1,
-        "effect": "获得6层再生；每当你回复HP时清除自身1层负面状态并对所有敌人施加2层寄生。",
+        "effect": "获得4层再生；每当你回复HP时清除自身1层负面状态并对所有敌人施加1层寄生。",
         "color": "Blue",
         "bst": 525,
         "secondaryType": null
@@ -3625,7 +3627,8 @@
     "primaryType": "Water",
     "cardType": "Attack",
     "pools": [
-      "water"
+      "water",
+      "dragon"
     ],
     "keywords": [
       "雨天"
@@ -3649,7 +3652,7 @@
         "nameZh": "蓝鳄",
         "nameEn": "Croconaw",
         "cost": 1,
-        "effect": "造成4点伤害3次；雨天下每段额外+3点伤害。",
+        "effect": "造成4点伤害3次；雨天下每段额外+2点伤害。",
         "color": "Green",
         "bst": 405,
         "secondaryType": null
@@ -3660,7 +3663,7 @@
         "nameZh": "大力鳄",
         "nameEn": "Feraligatr",
         "cost": 1,
-        "effect": "造成5点伤害3次，获得3点力量；雨天下每段额外+5点伤害。",
+        "effect": "造成5点伤害3次，获得3点力量；雨天下每段额外+3点伤害。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": null
@@ -3687,7 +3690,7 @@
         "nameZh": "尾立",
         "nameEn": "Sentret",
         "cost": 0,
-        "effect": "获得4点格挡并抽1张牌。",
+        "effect": "获得4点格挡。",
         "color": "Gray",
         "bst": 215,
         "secondaryType": null
@@ -3738,7 +3741,7 @@
         "nameZh": "猫头夜鹰",
         "nameEn": "Noctowl",
         "cost": 1,
-        "effect": "获得8点格挡与2层滞空，预见2。",
+        "effect": "获得7点格挡与2层滞空，预见2。",
         "color": "Green",
         "bst": 452,
         "secondaryType": "Normal"
@@ -3777,7 +3780,7 @@
         "nameZh": "安瓢虫",
         "nameEn": "Ledian",
         "cost": 1,
-        "effect": "获得7点格挡与1层滞空，将2张0费小虫突袭加入手牌。",
+        "effect": "获得6点格挡与1层滞空，将2张0费小虫突袭加入手牌。",
         "color": "Green",
         "bst": 390,
         "secondaryType": "Bug"
@@ -3807,7 +3810,7 @@
         "nameZh": "圆丝蛛",
         "nameEn": "Spinarak",
         "cost": 0,
-        "effect": "铺设1回合黏黏网，对目标施加2层中毒。",
+        "effect": "铺设1回合黏黏网，对目标施加1层中毒。",
         "color": "Gray",
         "bst": 250,
         "secondaryType": "Bug"
@@ -3818,7 +3821,7 @@
         "nameZh": "阿利多斯",
         "nameEn": "Ariados",
         "cost": 0,
-        "effect": "铺设1回合黏黏网，对所有敌人施加2层中毒与1层易伤；若目标已中毒，抽1张牌。",
+        "effect": "铺设1回合黏黏网，对所有敌人施加1层中毒与1层易伤；若目标已中毒，抽1张牌。",
         "color": "Green",
         "bst": 400,
         "secondaryType": "Bug"
@@ -3836,7 +3839,7 @@
       "electric"
     ],
     "keywords": [
-      "预见"
+      "蓄电"
     ],
     "exhaust": false,
     "stages": [
@@ -3875,8 +3878,7 @@
       "psychic"
     ],
     "keywords": [
-      "电气场地",
-      "充电"
+      "电气场地"
     ],
     "exhaust": false,
     "stages": [
@@ -3987,7 +3989,7 @@
         "nameZh": "宝宝丁",
         "nameEn": "Igglybuff",
         "cost": 1,
-        "effect": "下回合开始获得10点格挡。",
+        "effect": "下回合开始获得8点格挡。",
         "color": "Gray",
         "bst": 210,
         "secondaryType": "Fairy"
@@ -3998,7 +4000,7 @@
         "nameZh": "胖丁",
         "nameEn": "Jigglypuff",
         "cost": 1,
-        "effect": "对所有敌人施加1层催眠；下回合开始获得10点格挡。",
+        "effect": "对所有敌人施加1层催眠；下回合开始获得8点格挡。",
         "color": "Gray",
         "bst": 270,
         "secondaryType": "Fairy"
@@ -4009,7 +4011,7 @@
         "nameZh": "胖可丁",
         "nameEn": "Wigglytuff",
         "cost": 1,
-        "effect": "对所有敌人施加1层催眠；下回合开始获得12点保留格挡并抽1张牌。",
+        "effect": "对所有敌人施加1层催眠；下回合开始获得10点保留格挡并抽1张牌。",
         "color": "Green",
         "bst": 435,
         "secondaryType": "Fairy"
@@ -4038,7 +4040,7 @@
         "nameZh": "波克比",
         "nameEn": "Togepi",
         "cost": 1,
-        "effect": "获得5点格挡，对目标施加1层虚弱。",
+        "effect": "获得4点格挡，对目标施加1层虚弱。",
         "color": "Gray",
         "bst": 245,
         "secondaryType": null
@@ -4049,7 +4051,7 @@
         "nameZh": "波克基古",
         "nameEn": "Togetic",
         "cost": 1,
-        "effect": "获得5点格挡与1层滞空，对所有敌人施加1层虚弱。",
+        "effect": "获得4点格挡与1层滞空，对所有敌人施加1层虚弱。",
         "color": "Green",
         "bst": 405,
         "secondaryType": "Flying"
@@ -4060,7 +4062,7 @@
         "nameZh": "波克基斯",
         "nameEn": "Togekiss",
         "cost": 1,
-        "effect": "获得6点格挡与1层滞空，对所有敌人施加2层虚弱。",
+        "effect": "获得5点格挡与1层滞空，对所有敌人施加2层虚弱。",
         "color": "Blue",
         "bst": 545,
         "secondaryType": "Flying"
@@ -4113,7 +4115,8 @@
     "primaryType": "Electric",
     "cardType": "Power",
     "pools": [
-      "electric"
+      "electric",
+      "dragon"
     ],
     "keywords": [
       "蓄电",
@@ -4127,7 +4130,7 @@
         "nameZh": "咩利羊",
         "nameEn": "Mareep",
         "cost": 1,
-        "effect": "每回合开始时获得2层蓄电。",
+        "effect": "每回合开始时获得1层蓄电。",
         "color": "Gray",
         "bst": 280,
         "secondaryType": null
@@ -4138,7 +4141,7 @@
         "nameZh": "茸茸羊",
         "nameEn": "Flaaffy",
         "cost": 1,
-        "effect": "每回合开始时获得2层蓄电；每回合首次消耗蓄电时，返还1层蓄电。",
+        "effect": "每回合开始时获得1层蓄电；每回合首次消耗蓄电时，返还1层蓄电。",
         "color": "Green",
         "bst": 365,
         "secondaryType": null
@@ -4149,7 +4152,7 @@
         "nameZh": "电龙",
         "nameEn": "Ampharos",
         "cost": 1,
-        "effect": "每回合开始时获得3层蓄电；每回合首次消耗蓄电时，返还1层蓄电。",
+        "effect": "每回合开始时获得2层蓄电；每回合首次消耗蓄电时，返还1层蓄电。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": null
@@ -4191,7 +4194,7 @@
         "nameZh": "毽子花",
         "nameEn": "Skiploom",
         "cost": 0,
-        "effect": "狡猾；获得1层滞空，施加2层寄生。",
+        "effect": "狡猾；获得1层滞空，施加1层寄生。",
         "color": "Gray",
         "bst": 340,
         "secondaryType": "Flying"
@@ -4202,7 +4205,7 @@
         "nameZh": "毽子棉",
         "nameEn": "Jumpluff",
         "cost": 0,
-        "effect": "狡猾；获得2点格挡与1层滞空，施加2层寄生。",
+        "effect": "狡猾；获得2点格挡与1层滞空，施加1层寄生。",
         "color": "Green",
         "bst": 460,
         "secondaryType": "Flying"
@@ -4227,7 +4230,7 @@
         "nameZh": "长尾怪手",
         "nameEn": "Aipom",
         "cost": 1,
-        "effect": "获得6点格挡并抽1张牌，本回合你打出的下1张0费牌额外打出1次。",
+        "effect": "获得5点格挡并抽1张牌，本回合你打出的下1张0费牌额外打出1次。",
         "color": "Green",
         "bst": 360,
         "secondaryType": null
@@ -4238,7 +4241,7 @@
         "nameZh": "双尾怪手",
         "nameEn": "Ambipom",
         "cost": 1,
-        "effect": "获得6点格挡，抽2张牌，本回合你打出的下1张1费以下牌额外打出1次。",
+        "effect": "获得5点格挡，抽2张牌，本回合你打出的下1张1费以下牌额外打出1次。",
         "color": "Green",
         "bst": 482,
         "secondaryType": null
@@ -4304,7 +4307,7 @@
         "nameZh": "蜻蜻蜓",
         "nameEn": "Yanma",
         "cost": 1,
-        "effect": "获得6点格挡；每回合首次打满3张牌时获得2层滞空与1层顺风。",
+        "effect": "获得5点格挡；每回合首次打满3张牌时获得2层滞空与1层顺风。",
         "color": "Green",
         "bst": 390,
         "secondaryType": "Bug"
@@ -4354,7 +4357,7 @@
         "nameZh": "沼王",
         "nameEn": "Quagsire",
         "cost": 1,
-        "effect": "获得纯朴，无视敌方力量变化；每回合开始时获得5点格挡并回复3点HP。",
+        "effect": "获得纯朴，无视敌方力量变化；每回合开始时获得4点格挡并回复2点HP。",
         "color": "Green",
         "bst": 430,
         "secondaryType": "Ground"
@@ -4394,7 +4397,7 @@
         "nameZh": "土王",
         "nameEn": "Clodsire",
         "cost": 1,
-        "effect": "获得8点保留格挡与3层尖刺，回复3点HP，对所有敌人施加2层中毒并立即对所有敌人触发1次尖刺；本场战斗中，你的尖刺造成伤害时对目标施加2层中毒。",
+        "effect": "获得7点保留格挡与3层尖刺，回复3点HP，对所有敌人施加2层中毒并立即对所有敌人触发1次尖刺；本场战斗中，你的尖刺造成伤害时对目标施加2层中毒。",
         "color": "Green",
         "bst": 430,
         "secondaryType": "Poison"
@@ -4423,7 +4426,7 @@
         "nameZh": "黑暗鸦",
         "nameEn": "Murkrow",
         "cost": 1,
-        "effect": "每当你弃置1张牌时，获得1点格挡并对随机敌人造成2点伤害。",
+        "effect": "每当你弃置1张牌时，获得1点格挡并对随机敌人造成1点伤害。",
         "color": "Green",
         "bst": 405,
         "secondaryType": "Flying"
@@ -4434,7 +4437,7 @@
         "nameZh": "乌鸦头头",
         "nameEn": "Honchkrow",
         "cost": 1,
-        "effect": "每当你弃置1张牌时，获得1点格挡并对所有敌人造成2点伤害；每回合首次弃牌时抽1张牌。",
+        "effect": "每当你弃置1张牌时，获得1点格挡并对所有敌人造成1点伤害；每回合首次弃牌时抽1张牌。",
         "color": "Blue",
         "bst": 505,
         "secondaryType": "Flying"
@@ -4475,7 +4478,7 @@
         "nameZh": "梦妖魔",
         "nameEn": "Mismagius",
         "cost": 1,
-        "effect": "消耗1张手牌并抽1张牌，对所有敌人施加2层虚弱与6层厄运。\n灵界：每回合结束时对所有敌人施加6层厄运。",
+        "effect": "消耗1张手牌并抽1张牌，对所有敌人施加1层虚弱与6层厄运。\n灵界：每回合结束时对所有敌人施加6层厄运。",
         "color": "Green",
         "bst": 495,
         "secondaryType": null
@@ -4610,7 +4613,7 @@
         "nameZh": "土龙弟弟",
         "nameEn": "Dunsparce",
         "cost": 1,
-        "effect": "每回合首次打出技能牌时，获得3点格挡并抽1张牌。",
+        "effect": "每回合首次打出技能牌时，获得2点格挡并抽1张牌。",
         "color": "Green",
         "bst": 415,
         "secondaryType": null
@@ -4621,7 +4624,7 @@
         "nameZh": "土龙节节",
         "nameEn": "Dudunsparce",
         "cost": 1,
-        "effect": "连续打出2张同类型牌时，随机获得1点力量、3点格挡或对随机敌人造成4点伤害。",
+        "effect": "连续打出2张同类型牌时，随机获得1点力量、2点格挡或对随机敌人造成4点伤害。",
         "color": "Blue",
         "bst": 520,
         "secondaryType": null
@@ -4651,7 +4654,7 @@
         "nameZh": "天蝎",
         "nameEn": "Gligar",
         "cost": 0,
-        "effect": "获得1层滞空；下回合开始时对所有敌人造成4点伤害。",
+        "effect": "获得1层滞空；下回合开始时对所有敌人造成3点伤害。",
         "color": "Green",
         "bst": 430,
         "secondaryType": "Flying"
@@ -4662,7 +4665,7 @@
         "nameZh": "天蝎王",
         "nameEn": "Gliscor",
         "cost": 0,
-        "effect": "获得1层滞空与4点格挡，使你所有倒计时-1。下回合开始时对所有敌人造成7点伤害并施加1层虚弱。",
+        "effect": "获得1层滞空与4点格挡，使你所有倒计时-1。下回合开始时对所有敌人造成6点伤害并施加1层虚弱。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": "Flying"
@@ -4727,7 +4730,7 @@
         "dexId": 211,
         "nameZh": "千针鱼",
         "nameEn": "Qwilfish",
-        "cost": 1,
+        "cost": 2,
         "effect": "获得6点格挡，选择将2张0费「毒液」或2张0费「水流喷射」加入手牌；本回合若受击，下回合开始将未选择的另一项加入手牌（可超手牌上限）；雨天下本牌费用-1。",
         "color": "Green",
         "bst": 440,
@@ -4768,7 +4771,7 @@
         "nameZh": "万针鱼",
         "nameEn": "Overqwil",
         "cost": 2,
-        "effect": "获得3层尖刺；每层尖刺造成伤害时对目标施加1层中毒；每回合首次打出毒系或恶系牌时，对所有敌人触发1次尖刺。",
+        "effect": "获得2层尖刺；每层尖刺造成伤害时对目标施加1层中毒；每回合首次打出毒系或恶系牌时，对所有敌人触发1次尖刺。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": "Poison"
@@ -4797,7 +4800,7 @@
         "nameZh": "壶壶",
         "nameEn": "Shuckle",
         "cost": 2,
-        "effect": "每回合开始时将1张0费树果汁加入手牌；每当你打出0费牌时，获得3点格挡。",
+        "effect": "每回合开始时将1张0费树果汁加入手牌；每当你打出0费牌时，获得2点格挡。",
         "color": "Blue",
         "bst": 505,
         "secondaryType": "Bug"
@@ -4826,7 +4829,7 @@
         "nameZh": "赫拉克罗斯",
         "nameEn": "Heracross",
         "cost": 2,
-        "effect": "造成4×3点伤害且力量双倍生效，将1张0费小虫突袭加入手牌。",
+        "effect": "造成3×3点伤害且力量双倍生效，将1张0费小虫突袭加入手牌。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": "Bug"
@@ -4855,7 +4858,7 @@
         "nameZh": "狃拉",
         "nameEn": "Sneasel",
         "cost": 1,
-        "effect": "狡猾；造成4点伤害2次；若目标拥有格挡，偷取至多6点格挡并抽1张牌。",
+        "effect": "狡猾；造成3点伤害2次；若目标拥有格挡，偷取至多6点格挡并抽1张牌。",
         "color": "Green",
         "bst": 430,
         "secondaryType": "Ice"
@@ -4866,7 +4869,7 @@
         "nameZh": "玛狃拉",
         "nameEn": "Weavile",
         "cost": 1,
-        "effect": "狡猾；造成5点伤害3次；偷取目标全部格挡并使其本回合失去2点力量，抽1张牌。",
+        "effect": "狡猾；造成4点伤害3次；偷取目标全部格挡并使其本回合失去2点力量，抽1张牌。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": "Ice"
@@ -4895,7 +4898,7 @@
         "nameZh": "洗翠狃拉",
         "nameEn": "Hisuian Sneasel",
         "cost": 0,
-        "effect": "施加2层中毒与1层易伤。",
+        "effect": "施加1层中毒与1层易伤。",
         "color": "Green",
         "bst": 430,
         "secondaryType": "Poison"
@@ -4906,7 +4909,7 @@
         "nameZh": "大狃拉",
         "nameEn": "Sneasler",
         "cost": 0,
-        "effect": "施加3层中毒与1层易伤；本回合对带中毒目标的攻击伤害+3。",
+        "effect": "施加2层中毒与1层易伤；本回合对带中毒目标的攻击伤害+3。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": "Poison"
@@ -5079,7 +5082,7 @@
         "nameZh": "太阳珊瑚",
         "nameEn": "Corsola",
         "cost": 1,
-        "effect": "获得6点格挡，铺设3点隐形岩，下回合开始时获得8点保留格挡并抽1张牌。",
+        "effect": "获得6点格挡，铺设3点隐形岩，下回合开始时获得8点保留格挡。",
         "color": "Green",
         "bst": 410,
         "secondaryType": "Rock"
@@ -5108,7 +5111,7 @@
         "nameZh": "伽勒尔太阳珊瑚",
         "nameEn": "Galarian Corsola",
         "cost": 1,
-        "effect": "每当你消耗1张牌时，对随机敌人造成2点伤害并施加1层厄运。",
+        "effect": "每当你消耗1张牌时，对随机敌人造成1点伤害并施加1层厄运。",
         "color": "Green",
         "bst": 410,
         "secondaryType": null
@@ -5119,7 +5122,7 @@
         "nameZh": "魔灵珊瑚",
         "nameEn": "Cursola",
         "cost": 0,
-        "effect": "每当你消耗1张牌时，对所有敌人造成2点伤害并施加1层厄运。",
+        "effect": "每当你消耗1张牌时，对所有敌人造成1点伤害并施加1层厄运。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": null
@@ -5147,7 +5150,7 @@
         "nameZh": "铁炮鱼",
         "nameEn": "Remoraid",
         "cost": 0,
-        "effect": "施加1层虚弱；保留手牌中1张牌，该牌每在手牌保留1回合永久费用-1且伤害+2。",
+        "effect": "施加1层虚弱；保留手牌中1张牌至下回合，该牌下回合费用-1，本场战斗伤害+1。",
         "color": "Gray",
         "bst": 300,
         "secondaryType": null
@@ -5158,7 +5161,7 @@
         "nameZh": "章鱼桶",
         "nameEn": "Octillery",
         "cost": 1,
-        "effect": "获得3点格挡，对所有敌人施加1层虚弱；保留手牌中1张牌，该牌每在手牌保留1回合永久费用-1且伤害+3。",
+        "effect": "获得3点格挡，对所有敌人施加1层虚弱；保留手牌中1张牌至下回合，该牌下回合费用-1，本场战斗伤害+2。",
         "color": "Green",
         "bst": 480,
         "secondaryType": null
@@ -5186,7 +5189,7 @@
         "nameZh": "信使鸟",
         "nameEn": "Delibird",
         "cost": 1,
-        "effect": "消耗；将2张0费冰砾加入手牌，获得1点力量并回复4点HP。",
+        "effect": "消耗；将2张0费冰砾加入手牌，获得1点力量并回复3点HP。",
         "color": "Gray",
         "bst": 330,
         "secondaryType": "Flying"
@@ -5216,7 +5219,7 @@
         "nameZh": "盔甲鸟",
         "nameEn": "Skarmory",
         "cost": 1,
-        "effect": "获得10点格挡，获得1层滞空与1层聚气。",
+        "effect": "获得8点格挡，获得1层滞空与1层聚气。",
         "color": "Green",
         "bst": 465,
         "secondaryType": "Flying"
@@ -5285,7 +5288,7 @@
         "nameZh": "小小象",
         "nameEn": "Phanpy",
         "cost": 1,
-        "effect": "获得7点保留格挡。",
+        "effect": "获得6点保留格挡。",
         "color": "Gray",
         "bst": 330,
         "secondaryType": null
@@ -5296,7 +5299,7 @@
         "nameZh": "顿甲",
         "nameEn": "Donphan",
         "cost": 1,
-        "effect": "获得10点保留格挡与1层结实。倒计时2：从抽牌堆或弃牌堆选择1张2费及以上牌加入手牌，使其获得保留。",
+        "effect": "获得8点保留格挡与1层结实。倒计时2：从抽牌堆或弃牌堆选择1张2费及以上牌加入手牌，使其获得保留。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": null
@@ -5394,7 +5397,7 @@
         "nameZh": "无畏小子",
         "nameEn": "Tyrogue",
         "cost": 1,
-        "effect": "获得5点格挡与1层聚气。",
+        "effect": "获得4点格挡与1层聚气。",
         "color": "Gray",
         "bst": 210,
         "secondaryType": null
@@ -5436,7 +5439,7 @@
         "nameZh": "迷唇娃",
         "nameEn": "Smoochum",
         "cost": 1,
-        "effect": "获得8点格挡，对目标施加3层冻伤与催眠。",
+        "effect": "获得7点格挡，对目标施加3层冻伤与催眠。",
         "color": "Gray",
         "bst": 305,
         "secondaryType": "Ice"
@@ -5447,7 +5450,7 @@
         "nameZh": "迷唇姐",
         "nameEn": "Jynx",
         "cost": 1,
-        "effect": "消耗；开启2回合极光幕并获得10点格挡，对所有敌人施加催眠与3层冻伤。",
+        "effect": "消耗；开启2回合极光幕并获得9点格挡，对所有敌人施加催眠与3层冻伤。",
         "color": "Green",
         "bst": 455,
         "secondaryType": "Ice"
@@ -5464,7 +5467,8 @@
       "electric"
     ],
     "keywords": [
-      "充电"
+      "充电",
+      "电气场地"
     ],
     "exhaust": false,
     "stages": [
@@ -5496,7 +5500,7 @@
         "nameZh": "电击魔兽",
         "nameEn": "Electivire",
         "cost": 1,
-        "effect": "造成9点伤害，将2张0费充电加入手牌。",
+        "effect": "造成9点伤害，将1张0费充电加入手牌；若处于电气场地，额外加入1张充电。",
         "color": "Blue",
         "bst": 540,
         "secondaryType": null
@@ -5534,7 +5538,7 @@
         "nameZh": "鸭嘴火兽",
         "nameEn": "Magmar",
         "cost": "X",
-        "effect": "造成4点伤害X次，将X张0费余烬加入手牌；灵界：对所有敌人造成2点伤害并将1张0费余烬加入手牌。",
+        "effect": "造成4点伤害X次，将X张0费余烬加入手牌；灵界：对所有敌人造成2点伤害，回合结束弃牌后将1张0费余烬加入手牌。",
         "color": "Green",
         "bst": 495,
         "secondaryType": null
@@ -5545,7 +5549,7 @@
         "nameZh": "鸭嘴炎兽",
         "nameEn": "Magmortar",
         "cost": "X",
-        "effect": "对所有敌人造成6点伤害X次，将X+1张0费余烬加入手牌；灵界：对所有敌人造成4点伤害并将1张0费余烬加入手牌。",
+        "effect": "对所有敌人造成6点伤害X次，将X+1张0费余烬加入手牌；灵界：对所有敌人造成4点伤害，回合结束弃牌后将1张0费余烬加入手牌。",
         "color": "Blue",
         "bst": 540,
         "secondaryType": null
@@ -5575,7 +5579,7 @@
         "nameZh": "大奶罐",
         "nameEn": "Miltank",
         "cost": 1,
-        "effect": "获得8点格挡并净化自身全部负面，回复3点生命；本场战斗每打出或消耗过1张树果，此次额外回复1点生命与1点格挡。",
+        "effect": "获得7点格挡并净化自身全部负面，回复3点生命；本场战斗每打出或消耗过1张树果，此次额外回复1点生命与1点格挡。",
         "color": "Green",
         "bst": 490,
         "secondaryType": null
@@ -5601,7 +5605,7 @@
         "dexId": 243,
         "nameZh": "雷公",
         "nameEn": "Raikou",
-        "cost": 0,
+        "cost": 1,
         "effect": "将2张0费充电加入手牌；本回合你每打出1张0费牌，便对随机敌人造成3点伤害。",
         "color": "Purple",
         "bst": 580,
@@ -5767,7 +5771,7 @@
         "dexId": 250,
         "nameZh": "凤王",
         "nameEn": "Ho-Oh",
-        "cost": 4,
+        "cost": 5,
         "effect": "保留，每保留1回合本场战斗费用-1；当本牌将进入消耗牌堆时，改为置于抽牌堆顶。每回合结束回复4点HP；本战首次HP归零时改为回复至40%HP、清除自身全部负面、获得1层滞空并开启3回合大晴天。",
         "color": "Gold",
         "bst": 680,
@@ -5811,7 +5815,8 @@
     "primaryType": "Grass",
     "cardType": "Attack",
     "pools": [
-      "grass"
+      "grass",
+      "dragon"
     ],
     "keywords": [
       "连击"
@@ -5897,7 +5902,7 @@
         "nameZh": "火焰鸡",
         "nameEn": "Blaziken",
         "cost": 2,
-        "effect": "失去1点HP，无视格挡造成4点伤害4次，每次命中获得1点力量与1点敏捷。",
+        "effect": "失去1点HP，无视格挡造成4点伤害4次，获得2点力量与3点敏捷。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": "Fighting"
@@ -5986,7 +5991,7 @@
         "nameZh": "大狼犬",
         "nameEn": "Mightyena",
         "cost": 1,
-        "effect": "对所有敌人造成7点伤害，施加2层虚弱与1层易伤。",
+        "effect": "对所有敌人造成6点伤害，施加2层虚弱与1层易伤。",
         "color": "Green",
         "bst": 420,
         "secondaryType": null
@@ -6026,7 +6031,7 @@
         "nameZh": "伽勒尔直冲熊",
         "nameEn": "Galarian Linoone",
         "cost": 1,
-        "effect": "获得6点格挡；若敌人意图攻击，对其施加1层易伤，且本回合每次受击反伤5点。",
+        "effect": "获得5点格挡；若敌人意图攻击，对其施加1层易伤，且本回合每次受击反伤5点。",
         "color": "Green",
         "bst": 420,
         "secondaryType": "Normal"
@@ -6037,7 +6042,7 @@
         "nameZh": "堵拦熊",
         "nameEn": "Obstagoon",
         "cost": 1,
-        "effect": "获得7点格挡；若敌人意图攻击，对其施加1层易伤与1层虚弱，且本回合每次受击反伤7点。",
+        "effect": "获得6点格挡；若敌人意图攻击，对其施加1层易伤与1层虚弱，且本回合每次受击反伤7点。",
         "color": "Blue",
         "bst": 520,
         "secondaryType": "Normal"
@@ -6110,7 +6115,7 @@
         "nameZh": "刺尾虫",
         "nameEn": "Wurmple",
         "cost": 1,
-        "effect": "获得4点格挡，施加2层中毒。",
+        "effect": "获得3点格挡，施加2层中毒。",
         "color": "Gray",
         "bst": 195,
         "secondaryType": null
@@ -6121,7 +6126,7 @@
         "nameZh": "甲壳茧",
         "nameEn": "Silcoon",
         "cost": 1,
-        "effect": "获得4点格挡，将1张0费小虫突袭加入手牌。",
+        "effect": "获得3点格挡，将1张0费小虫突袭加入手牌。",
         "color": "Gray",
         "bst": 205,
         "secondaryType": null
@@ -6158,7 +6163,7 @@
         "nameZh": "莲叶童子",
         "nameEn": "Lotad",
         "cost": 0,
-        "effect": "雨天回合结束时回复6点HP。",
+        "effect": "雨天回合结束时回复3点HP。",
         "color": "Gray",
         "bst": 220,
         "secondaryType": "Grass"
@@ -6169,7 +6174,7 @@
         "nameZh": "莲帽小童",
         "nameEn": "Lombre",
         "cost": 1,
-        "effect": "开启2回合雨天；雨天回合结束时回复5点HP，溢出回复转为格挡。",
+        "effect": "开启2回合雨天；雨天回合结束时回复4点HP，溢出回复转为格挡。",
         "color": "Gray",
         "bst": 340,
         "secondaryType": "Grass"
@@ -6180,7 +6185,7 @@
         "nameZh": "乐天河童",
         "nameEn": "Ludicolo",
         "cost": 2,
-        "effect": "开启3回合雨天；雨天回合结束时回复6点HP并抽1张牌，溢出回复转为保留格挡；雨天下本牌费用-1。",
+        "effect": "开启3回合雨天；雨天回合结束时回复5点HP并抽1张牌，溢出回复转为保留格挡；雨天下本牌费用-1。",
         "color": "Green",
         "bst": 480,
         "secondaryType": "Grass"
@@ -6299,7 +6304,7 @@
         "nameZh": "长翅鸥",
         "nameEn": "Wingull",
         "cost": 1,
-        "effect": "开启2回合雨天，抽1张牌，获得3点格挡。",
+        "effect": "开启2回合雨天，获得3点格挡。",
         "color": "Gray",
         "bst": 270,
         "secondaryType": "Flying"
@@ -6310,7 +6315,7 @@
         "nameZh": "大嘴鸥",
         "nameEn": "Pelipper",
         "cost": 1,
-        "effect": "开启3回合雨天，抽1张牌，获得6点格挡与1层滞空。",
+        "effect": "开启3回合雨天，获得6点格挡与1层滞空。",
         "color": "Green",
         "bst": 440,
         "secondaryType": "Flying"
@@ -6343,7 +6348,7 @@
         "nameZh": "拉鲁拉丝",
         "nameEn": "Ralts",
         "cost": 1,
-        "effect": "获得6点格挡，保留手牌中1张牌并使其下回合费用-1。",
+        "effect": "获得5点格挡，保留手牌中1张牌并使其下回合费用-1。",
         "color": "Gray",
         "bst": 198,
         "secondaryType": "Fairy"
@@ -6354,7 +6359,7 @@
         "nameZh": "奇鲁莉安",
         "nameEn": "Kirlia",
         "cost": 1,
-        "effect": "获得7点格挡，至多保留手牌中2张牌并使其下回合费用-1。",
+        "effect": "获得6点格挡，至多保留手牌中2张牌并使其下回合费用-1。",
         "color": "Gray",
         "bst": 278,
         "secondaryType": "Fairy"
@@ -6365,7 +6370,7 @@
         "nameZh": "沙奈朵",
         "nameEn": "Gardevoir",
         "cost": 1,
-        "effect": "获得8点格挡，对所有敌人施加1层虚弱；手牌中每有1张已保留牌，对所有敌人造成6点间接伤害并施加2层厄运，再保留手牌中1张牌并使其下回合费用-1。",
+        "effect": "获得7点格挡，对所有敌人施加1层虚弱；手牌中每有1张已保留牌，对所有敌人造成6点间接伤害并施加2层厄运，再保留手牌中1张牌并使其下回合费用-1。",
         "color": "Blue",
         "bst": 518,
         "secondaryType": "Fairy"
@@ -6394,7 +6399,7 @@
         "nameZh": "溜溜糖球",
         "nameEn": "Surskit",
         "cost": 0,
-        "effect": "铺设2回合黏黏网，抽1张牌。",
+        "effect": "铺设2回合黏黏网。",
         "color": "Gray",
         "bst": 269,
         "secondaryType": "Bug"
@@ -6532,7 +6537,7 @@
         "nameZh": "土居忍士",
         "nameEn": "Nincada",
         "cost": 1,
-        "effect": "获得6点格挡；下回合开始时对所有敌人造成5点伤害。",
+        "effect": "获得5点格挡；下回合开始时对所有敌人造成5点伤害。",
         "color": "Gray",
         "bst": 266,
         "secondaryType": "Ground"
@@ -6570,7 +6575,7 @@
         "nameZh": "咕妞妞",
         "nameEn": "Whismur",
         "cost": "X",
-        "effect": "无视格挡对所有敌人造成5点伤害X次。",
+        "effect": "无视格挡对所有敌人造成4点伤害X次。",
         "color": "Gray",
         "bst": 240,
         "secondaryType": null
@@ -6581,7 +6586,7 @@
         "nameZh": "吼爆弹",
         "nameEn": "Loudred",
         "cost": "X",
-        "effect": "无视格挡对所有敌人造成6点伤害X次，施加1层虚弱。",
+        "effect": "无视格挡对所有敌人造成5点伤害X次，施加1层虚弱。",
         "color": "Green",
         "bst": 360,
         "secondaryType": null
@@ -6592,7 +6597,7 @@
         "nameZh": "爆音怪",
         "nameEn": "Exploud",
         "cost": "X",
-        "effect": "恒定克制无视格挡对所有敌人造成6点伤害X+1次，施加2层虚弱。",
+        "effect": "恒定克制无视格挡对所有敌人造成5点伤害X+1次，施加2层虚弱。",
         "color": "Green",
         "bst": 490,
         "secondaryType": null
@@ -6619,7 +6624,7 @@
         "nameZh": "幕下力士",
         "nameEn": "Makuhita",
         "cost": 1,
-        "effect": "每当你失去HP时，获得6点保留格挡。",
+        "effect": "每当你失去HP时，获得5点保留格挡。",
         "color": "Gray",
         "bst": 237,
         "secondaryType": null
@@ -6630,7 +6635,7 @@
         "nameZh": "铁掌力士",
         "nameEn": "Hariyama",
         "cost": 1,
-        "effect": "受到的敌方攻击伤害-2；每当你失去HP时，获得8点保留格挡。",
+        "effect": "受到的敌方攻击伤害-2；每当你失去HP时，获得7点保留格挡。",
         "color": "Green",
         "bst": 474,
         "secondaryType": null
@@ -6681,7 +6686,7 @@
         "nameZh": "玛力露丽",
         "nameEn": "Azumarill",
         "cost": 1,
-        "effect": "造成5点伤害2次并获得等量格挡；大力士：本回合你的力量效果翻倍。",
+        "effect": "造成5点伤害2次并获得等量格挡；大力士：这次攻击之后的每次攻击都按双倍力量计算伤害，持续到本回合结束。",
         "color": "Green",
         "bst": 420,
         "secondaryType": "Fairy"
@@ -6711,7 +6716,7 @@
         "nameZh": "朝北鼻",
         "nameEn": "Nosepass",
         "cost": 1,
-        "effect": "获得9点格挡，下回合开始时抽1张牌。",
+        "effect": "获得8点格挡，下回合开始时抽1张牌。",
         "color": "Green",
         "bst": 375,
         "secondaryType": null
@@ -6722,7 +6727,7 @@
         "nameZh": "大朝北鼻",
         "nameEn": "Probopass",
         "cost": 1,
-        "effect": "获得14点格挡，下回合开始时抽1张牌并获得2层蓄电。",
+        "effect": "获得13点格挡，下回合开始时抽1张牌并获得2层蓄电。",
         "color": "Blue",
         "bst": 525,
         "secondaryType": "Rock"
@@ -6747,7 +6752,7 @@
         "nameZh": "向尾喵",
         "nameEn": "Skitty",
         "cost": 2,
-        "effect": "本场战斗每打出3张牌，抽1张牌。",
+        "effect": "本场战斗每打出4张牌，抽1张牌。",
         "color": "Gray",
         "bst": 260,
         "secondaryType": null
@@ -6758,7 +6763,7 @@
         "nameZh": "优雅猫",
         "nameEn": "Delcatty",
         "cost": 1,
-        "effect": "本场战斗每打出3张牌，抽1张牌并使下1张攻击牌恒定克制。",
+        "effect": "本场战斗每打出4张牌，抽1张牌并使下1张攻击牌恒定克制。",
         "color": "Green",
         "bst": 400,
         "secondaryType": null
@@ -6788,7 +6793,7 @@
         "dexId": 302,
         "nameZh": "勾魂眼",
         "nameEn": "Sableye",
-        "cost": 1,
+        "cost": 2,
         "effect": "消耗；获得1层虚化，消耗1张手牌并从弃牌堆招魂1张恶系牌加入手牌。",
         "color": "Green",
         "bst": 380,
@@ -6817,7 +6822,7 @@
         "nameZh": "大嘴娃",
         "nameEn": "Mawile",
         "cost": 1,
-        "effect": "造成8点伤害，剑姿态下力量对本牌有3倍效果。",
+        "effect": "造成7点伤害，剑姿态下力量对本牌有3倍效果。",
         "color": "Green",
         "bst": 380,
         "secondaryType": "Fairy"
@@ -6845,7 +6850,7 @@
         "nameZh": "可可多拉",
         "nameEn": "Aron",
         "cost": 2,
-        "effect": "获得8点格挡后消耗一半当前格挡，造成所消耗格挡2倍的伤害。",
+        "effect": "获得7点格挡后消耗一半当前格挡，造成所消耗格挡2倍的伤害。",
         "color": "Gray",
         "bst": 330,
         "secondaryType": "Rock"
@@ -6856,7 +6861,7 @@
         "nameZh": "可多拉",
         "nameEn": "Lairon",
         "cost": 2,
-        "effect": "获得12点格挡，消耗一半当前格挡造成2倍伤害并获得1点敏捷。",
+        "effect": "获得10点格挡，消耗一半当前格挡造成2倍伤害并获得1点敏捷。",
         "color": "Green",
         "bst": 430,
         "secondaryType": "Rock"
@@ -6867,7 +6872,7 @@
         "nameZh": "波士可多拉",
         "nameEn": "Aggron",
         "cost": 2,
-        "effect": "获得16点格挡，消耗一半当前格挡造成3倍伤害并获得2点敏捷。",
+        "effect": "获得14点格挡，消耗一半当前格挡造成3倍伤害并获得2点敏捷。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": "Rock"
@@ -6910,7 +6915,7 @@
         "nameZh": "恰雷姆",
         "nameEn": "Medicham",
         "cost": 1,
-        "effect": "保留，破盾并造成10点伤害，本牌每被保留1次伤害+5，施加2层易伤并预见3。",
+        "effect": "保留，破盾并造成8点伤害，本牌每被保留1次伤害+5，施加2层易伤并预见3。",
         "color": "Green",
         "bst": 410,
         "secondaryType": "Fighting"
@@ -6977,7 +6982,7 @@
         "nameZh": "正电拍拍",
         "nameEn": "Plusle",
         "cost": 0,
-        "effect": "为手牌中最左侧的攻击牌附加4点充能，抽1张牌；若本回合已打出过技能牌，额外获得1点力量。",
+        "effect": "为手牌中最左侧的攻击牌附加3点充能，抽1张牌；若本回合已打出过技能牌，额外获得1点临时力量。",
         "color": "Green",
         "bst": 405,
         "secondaryType": null
@@ -7005,7 +7010,7 @@
         "nameZh": "负电拍拍",
         "nameEn": "Minun",
         "cost": 0,
-        "effect": "获得2点格挡与1点敏捷，为手牌中最右侧的牌附加3点充能，抽1张牌。",
+        "effect": "获得2点格挡与1点临时敏捷，为手牌中最右侧的牌附加3点充能，抽1张牌。",
         "color": "Green",
         "bst": 405,
         "secondaryType": null
@@ -7032,7 +7037,7 @@
         "nameZh": "电萤虫",
         "nameEn": "Volbeat",
         "cost": 1,
-        "effect": "消耗；\n获得1点能量，将2张0费小虫突袭加入手牌，本回合下1张牌额外打出1次。",
+        "effect": "消耗；\n将1张0费小虫突袭加入手牌，本回合下1张牌额外打出1次。",
         "color": "Green",
         "bst": 430,
         "secondaryType": null
@@ -7089,7 +7094,7 @@
         "nameZh": "溶食兽",
         "nameEn": "Gulpin",
         "cost": 1,
-        "effect": "每回合开始时将1张0费「毒液」加入手牌；每当你消耗1张牌时，对随机敌人施加2层中毒。",
+        "effect": "每回合开始时将1张0费「毒液」加入手牌；每当你消耗1张牌时，对随机敌人施加1层中毒。",
         "color": "Gray",
         "bst": 302,
         "secondaryType": null
@@ -7100,7 +7105,7 @@
         "nameZh": "吞食兽",
         "nameEn": "Swalot",
         "cost": 1,
-        "effect": "每回合开始时将1张0费「毒液」加入手牌；每当你消耗1张牌时，对所有敌人施加2层中毒并回复1点生命。",
+        "effect": "每回合开始时将1张0费「毒液」加入手牌；每当你消耗1张牌时，对所有敌人施加1层中毒并回复1点生命。",
         "color": "Green",
         "bst": 467,
         "secondaryType": null
@@ -7126,7 +7131,7 @@
         "nameZh": "利牙鱼",
         "nameEn": "Carvanha",
         "cost": 1,
-        "effect": "造成7点伤害；若目标带有负面状态，伤害翻倍。",
+        "effect": "造成6点伤害；若目标带有负面状态，伤害翻倍。",
         "color": "Gray",
         "bst": 305,
         "secondaryType": "Dark"
@@ -7137,7 +7142,7 @@
         "nameZh": "巨牙鲨",
         "nameEn": "Sharpedo",
         "cost": 1,
-        "effect": "造成9点伤害；若目标带有负面状态，伤害变为3倍。",
+        "effect": "造成8点伤害；若目标带有负面状态，伤害变为3倍。",
         "color": "Green",
         "bst": 460,
         "secondaryType": "Dark"
@@ -7173,7 +7178,7 @@
         "nameZh": "吼鲸王",
         "nameEn": "Wailord",
         "cost": "X",
-        "effect": "对所有敌人造成X点伤害X次；你手牌中每有1张其他牌，每段额外+1点伤害；下回合开始回复X点能量。",
+        "effect": "对所有敌人造成X点伤害X次；你手牌中每有1张其他牌，每段额外+1点伤害；下回合开始时获得X点能量。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": null
@@ -7239,7 +7244,7 @@
         "nameZh": "煤炭龟",
         "nameEn": "Torkoal",
         "cost": 1,
-        "effect": "开启2回合大晴天，获得4点格挡。",
+        "effect": "开启2回合大晴天，获得8点格挡。",
         "color": "Green",
         "bst": 470,
         "secondaryType": null
@@ -7306,7 +7311,7 @@
         "nameZh": "晃晃斑",
         "nameEn": "Spinda",
         "cost": 1,
-        "effect": "使自身与所有敌人各获得1层虚弱与1层易伤，抽2张牌。",
+        "effect": "使自身与所有敌人各获得2层虚弱与2层易伤，抽2张牌。",
         "color": "Green",
         "bst": 360,
         "secondaryType": null
@@ -7336,7 +7341,7 @@
         "nameZh": "大颚蚁",
         "nameEn": "Trapinch",
         "cost": 1,
-        "effect": "开启2回合沙暴，对所有敌人造成8点伤害。",
+        "effect": "开启1回合沙暴，对所有敌人造成8点伤害。",
         "color": "Gray",
         "bst": 290,
         "secondaryType": null
@@ -7347,7 +7352,7 @@
         "nameZh": "超音波幼虫",
         "nameEn": "Vibrava",
         "cost": 1,
-        "effect": "开启2回合沙暴，对所有敌人造成10点伤害；若已处于沙暴，抽1张牌。",
+        "effect": "开启1回合沙暴，对所有敌人造成10点伤害；若已处于沙暴，抽1张牌。",
         "color": "Gray",
         "bst": 340,
         "secondaryType": "Dragon"
@@ -7358,7 +7363,7 @@
         "nameZh": "沙漠蜻蜓",
         "nameEn": "Flygon",
         "cost": 1,
-        "effect": "开启3回合沙暴，对所有敌人造成12点伤害；若已处于沙暴，本牌费用-1并抽1张牌。倒计时2：对所有敌人造成20点无视格挡伤害并施加2层易伤。",
+        "effect": "开启2回合沙暴，对所有敌人造成12点伤害；若已处于沙暴，本牌费用-1并抽1张牌。倒计时2：对所有敌人造成20点无视格挡伤害并施加2层易伤。",
         "color": "Blue",
         "bst": 520,
         "secondaryType": "Dragon"
@@ -7386,7 +7391,7 @@
         "nameZh": "刺球仙人掌",
         "nameEn": "Cacnea",
         "cost": 1,
-        "effect": "造成6点伤害，获得4点格挡与2层尖刺；对目标触发1次尖刺。",
+        "effect": "造成6点伤害，获得3点格挡与1层尖刺；对目标触发1次尖刺。",
         "color": "Gray",
         "bst": 335,
         "secondaryType": null
@@ -7397,7 +7402,7 @@
         "nameZh": "梦歌仙人掌",
         "nameEn": "Cacturne",
         "cost": 1,
-        "effect": "造成8点伤害，获得6点格挡与3层尖刺；你每有1层尖刺，本牌额外造成3点伤害；对所有敌人触发1次尖刺。",
+        "effect": "造成8点伤害，获得5点格挡与2层尖刺；对所有敌人触发1次尖刺。",
         "color": "Green",
         "bst": 475,
         "secondaryType": "Dark"
@@ -7413,7 +7418,8 @@
     "pools": [
       "dragon",
       "flying",
-      "normal"
+      "normal",
+      "fairy"
     ],
     "keywords": [
       "滞空",
@@ -7525,7 +7531,7 @@
         "nameZh": "月石",
         "nameEn": "Lunatone",
         "cost": 2,
-        "effect": "预知梦；获得16点格挡，铺设4点隐形岩并保留手牌中1张牌；下回合开始时获得1点能量。",
+        "effect": "预知梦；获得15点格挡，铺设4点隐形岩并保留手牌中1张牌；下回合开始时获得1点能量。",
         "color": "Green",
         "bst": 460,
         "secondaryType": "Rock"
@@ -7580,7 +7586,7 @@
         "nameZh": "泥泥鳅",
         "nameEn": "Barboach",
         "cost": 1,
-        "effect": "对所有敌人造成9点伤害，抽1张牌。",
+        "effect": "对所有敌人造成9点伤害。",
         "color": "Gray",
         "bst": 288,
         "secondaryType": "Ground"
@@ -7591,7 +7597,7 @@
         "nameZh": "鲶鱼王",
         "nameEn": "Whiscash",
         "cost": 1,
-        "effect": "对所有敌人造成11点伤害并抽2张牌；下回合开始时再对所有敌人造成11点伤害。",
+        "effect": "对所有敌人造成11点伤害并抽1张牌；下回合开始时再对所有敌人造成11点伤害。",
         "color": "Green",
         "bst": 468,
         "secondaryType": "Ground"
@@ -7617,7 +7623,7 @@
         "nameZh": "龙虾小兵",
         "nameEn": "Corphish",
         "cost": 0,
-        "effect": "弃1张牌并抽1张牌，造成9点伤害。",
+        "effect": "弃1张牌，造成9点伤害。",
         "color": "Gray",
         "bst": 308,
         "secondaryType": null
@@ -7654,7 +7660,7 @@
         "nameZh": "天秤偶",
         "nameEn": "Baltoy",
         "cost": 1,
-        "effect": "弃置所有手牌并抽取等量牌；弃置前手牌中其他牌的总费用每有1点，获得3点格挡。",
+        "effect": "弃置所有手牌并抽取等量牌；弃置前手牌中其他牌的总费用每有1点，获得2点格挡。",
         "color": "Gray",
         "bst": 300,
         "secondaryType": "Ground"
@@ -7665,7 +7671,7 @@
         "nameZh": "念力土偶",
         "nameEn": "Claydol",
         "cost": 1,
-        "effect": "弃置所有手牌并抽取等量牌；弃置前手牌中其他牌的总费用每有1点，获得4点格挡并对所有敌人造成3点伤害。",
+        "effect": "弃置所有手牌并抽取等量牌；弃置前手牌中其他牌的总费用每有1点，获得3点格挡并对所有敌人造成3点伤害。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": "Ground"
@@ -7783,7 +7789,7 @@
         "nameZh": "美纳斯",
         "nameEn": "Milotic",
         "cost": 1,
-        "effect": "每回合结束回复2点HP；每当你回复HP时获得2点格挡并抽1张牌；当你带有负面状态或手牌有状态球时，卡牌格挡提升30%。",
+        "effect": "每回合结束回复2点HP；每当你回复HP时获得2点格挡；当你带有负面状态或手牌有状态球时，卡牌格挡提升30%。",
         "color": "Blue",
         "bst": 540,
         "secondaryType": null
@@ -7819,7 +7825,7 @@
         "nameZh": "飘浮泡泡",
         "nameEn": "Castform",
         "cost": 0,
-        "effect": "消耗；抽2张牌并获得1点能量；战斗内随天气自动切换为太阳、雨水或雪云形态。",
+        "effect": "消耗；获得1点能量，有天气时抽2张牌；战斗内随天气自动切换为太阳、雨水或雪云形态。",
         "color": "Green",
         "bst": 420,
         "secondaryType": null
@@ -7846,7 +7852,7 @@
         "nameZh": "变隐龙",
         "nameEn": "Kecleon",
         "cost": 1,
-        "effect": "每打出1张非攻击牌，获得2点格挡与2点蓄势；每回合首次触发时，本回合下1张攻击牌恒定克制。",
+        "effect": "每打出1张非攻击牌，获得1点格挡与2点蓄势；每回合首次触发时，本回合下1张攻击牌恒定克制。",
         "color": "Green",
         "bst": 440,
         "secondaryType": null
@@ -7886,7 +7892,7 @@
         "nameZh": "诅咒娃娃",
         "nameEn": "Banette",
         "cost": 2,
-        "effect": "消耗1张手牌，造成8点伤害，将2张0费亡魂加入手牌并施加1层易伤。\n被消耗时：将2张0费亡魂加入手牌并对所有敌人施加1层易伤。",
+        "effect": "消耗1张手牌，造成7点伤害，将2张0费亡魂加入手牌并施加1层易伤。\n被消耗时：将2张0费亡魂加入手牌并对所有敌人施加1层易伤。",
         "color": "Green",
         "bst": 455,
         "secondaryType": null
@@ -7912,8 +7918,8 @@
         "dexId": 355,
         "nameZh": "夜巡灵",
         "nameEn": "Duskull",
-        "cost": 1,
-        "effect": "每当你消耗1张牌时，抽1张牌。",
+        "cost": 0,
+        "effect": "每回合首次消耗牌时，抽1张牌。",
         "color": "Gray",
         "bst": 295,
         "secondaryType": null
@@ -7923,8 +7929,8 @@
         "dexId": 356,
         "nameZh": "彷徨夜灵",
         "nameEn": "Dusclops",
-        "cost": 1,
-        "effect": "每当你消耗1张牌时，抽1张牌并回复1点生命。",
+        "cost": 0,
+        "effect": "每回合首次消耗牌时，抽1张牌；每消耗1张牌，回复3点生命。",
         "color": "Green",
         "bst": 455,
         "secondaryType": null
@@ -7934,8 +7940,8 @@
         "dexId": 477,
         "nameZh": "黑夜魔灵",
         "nameEn": "Dusknoir",
-        "cost": 1,
-        "effect": "每当你消耗1张牌时，抽1张牌、回复2点生命并对随机敌人造成2点伤害。",
+        "cost": 0,
+        "effect": "每回合首次消耗牌时，抽1张牌；每消耗1张牌，回复2点生命并对随机敌人造成2点伤害。",
         "color": "Blue",
         "bst": 525,
         "secondaryType": null
@@ -7963,8 +7969,8 @@
         "dexId": 357,
         "nameZh": "热带龙",
         "nameEn": "Tropius",
-        "cost": 1,
-        "effect": "获得1层滞空，将2张0费树果加入手牌。",
+        "cost": 2,
+        "effect": "获得2层滞空，将2张0费树果加入手牌。",
         "color": "Green",
         "bst": 460,
         "secondaryType": "Flying"
@@ -7994,7 +8000,7 @@
         "nameZh": "阿勃梭鲁",
         "nameEn": "Absol",
         "cost": 1,
-        "effect": "造成7点伤害并施加1层厄运；若目标意图攻击，本牌恒定克制并额外施加2层厄运。",
+        "effect": "造成6点伤害并施加1层厄运；若目标意图攻击，本牌恒定克制并额外施加2层厄运。",
         "color": "Green",
         "bst": 465,
         "secondaryType": null
@@ -8063,7 +8069,7 @@
         "nameZh": "雪童子",
         "nameEn": "Snorunt",
         "cost": 1,
-        "effect": "获得6点格挡，施加2层冻伤。",
+        "effect": "获得6点格挡，施加1层冻伤。",
         "color": "Gray",
         "bst": 300,
         "secondaryType": null
@@ -8074,7 +8080,7 @@
         "nameZh": "冰鬼护",
         "nameEn": "Glalie",
         "cost": 1,
-        "effect": "获得8点格挡，对所有敌人施加3层冻伤，将1张0费冰砾加入手牌。",
+        "effect": "获得8点格挡，对所有敌人施加2层冻伤，将1张0费冰砾加入手牌。",
         "color": "Green",
         "bst": 480,
         "secondaryType": null
@@ -8102,7 +8108,7 @@
         "nameZh": "海豹球",
         "nameEn": "Spheal",
         "cost": 1,
-        "effect": "获得5点格挡，施加1层冻伤；本战每打出本牌1次，本牌基础格挡+2；雪天下打出后置于抽牌堆顶。",
+        "effect": "获得5点格挡，施加1层冻伤；本战每打出本牌1次，本牌基础格挡+1；雪天下打出后置于抽牌堆顶。",
         "color": "Gray",
         "bst": 290,
         "secondaryType": "Ice"
@@ -8113,7 +8119,7 @@
         "nameZh": "海魔狮",
         "nameEn": "Sealeo",
         "cost": 1,
-        "effect": "获得9点保留格挡，对所有敌人施加2层冻伤；本战每打出本牌1次，本牌基础格挡+2、冻伤+1；雪天下打出后置于抽牌堆顶。",
+        "effect": "获得9点保留格挡，对所有敌人施加2层冻伤；本战每打出本牌1次，本牌基础格挡+1、冻伤+1；雪天下打出后置于抽牌堆顶。",
         "color": "Green",
         "bst": 410,
         "secondaryType": "Ice"
@@ -8124,7 +8130,7 @@
         "nameZh": "帝牙海狮",
         "nameEn": "Walrein",
         "cost": 1,
-        "effect": "获得12点保留格挡，对所有敌人施加4层冻伤；本战每打出本牌1次，本牌基础格挡+3、冻伤+1；雪天下打出后置于抽牌堆顶。",
+        "effect": "获得12点保留格挡，对所有敌人施加4层冻伤；本战每打出本牌1次，本牌基础格挡+2、冻伤+1；雪天下打出后置于抽牌堆顶。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": "Ice"
@@ -8153,7 +8159,7 @@
         "nameZh": "珍珠贝",
         "nameEn": "Clamperl",
         "cost": 1,
-        "effect": "获得5点格挡，获得2点蓄势，抽1张牌。",
+        "effect": "获得5点格挡，获得2点蓄势。",
         "color": "Gray",
         "bst": 345,
         "secondaryType": null
@@ -8194,7 +8200,7 @@
         "nameZh": "古空棘鱼",
         "nameEn": "Relicanth",
         "cost": 1,
-        "effect": "铺设3点隐形岩，获得2层覆甲；每回合开始时获得6点格挡与1层覆甲。",
+        "effect": "铺设3点隐形岩，获得2层覆甲；每回合开始时获得5点格挡与1层覆甲。",
         "color": "Green",
         "bst": 485,
         "secondaryType": "Rock"
@@ -8210,8 +8216,10 @@
     "pools": [
       "water"
     ],
-    "keywords": [],
-    "exhaust": false,
+    "keywords": [
+      "消耗"
+    ],
+    "exhaust": true,
     "stages": [
       {
         "stage": 1,
@@ -8219,7 +8227,7 @@
         "nameZh": "爱心鱼",
         "nameEn": "Luvdisc",
         "cost": 0,
-        "effect": "固有；回复2点HP，溢出回复转为格挡，抽1张牌。",
+        "effect": "消耗；固有；回复2点HP，溢出回复转为格挡，抽1张牌。",
         "color": "Gray",
         "bst": 330,
         "secondaryType": null
@@ -8272,7 +8280,7 @@
         "nameZh": "暴飞龙",
         "nameEn": "Salamence",
         "cost": 2,
-        "effect": "消耗； 恒定打出克制效果，对所有敌人造成12点伤害并施加1层虚弱，击杀敌人时本局永久获得2点开局力量。",
+        "effect": "消耗； 恒定打出克制效果，对所有敌人造成12点伤害并施加1层虚弱，击杀敌人时获得2点开局力量，野生遭遇战结束时回退。",
         "color": "Blue",
         "bst": 600,
         "secondaryType": "Flying"
@@ -8529,7 +8537,7 @@
         "nameZh": "固拉多",
         "nameEn": "Groudon",
         "cost": 2,
-        "effect": "开启4回合大晴天；每回合开始时对所有敌人造成16点伤害并施加1层易伤；若已处于大晴天，本牌费用-1。",
+        "effect": "开启4回合大晴天；每回合开始时对所有敌人造成14点伤害并施加1层易伤；若已处于大晴天，本牌费用-1。",
         "color": "Gold",
         "bst": 670,
         "secondaryType": null
@@ -8559,7 +8567,7 @@
         "nameZh": "烈空坐",
         "nameEn": "Rayquaza",
         "cost": 2,
-        "effect": "德尔塔气流；无视格挡对所有敌人造成16点伤害，获得1层滞空与1层顺风；本战每回合开始获得1层顺风与1层滞空，打出后本战进化为超级烈空坐。",
+        "effect": "无视格挡对所有敌人造成16点伤害、获得1层滞空与1层顺风并在本战进化为超级烈空坐。每回合开始时，获得1层顺风与1层滞空。本效果不叠加。",
         "color": "Gold",
         "bst": 680,
         "secondaryType": "Flying"
@@ -8648,7 +8656,7 @@
         "nameZh": "草苗龟",
         "nameEn": "Turtwig",
         "cost": 2,
-        "effect": "造成10点伤害；你手牌中其他牌的总费用每有1点，获得2点保留格挡。",
+        "effect": "造成8点伤害；你手牌中其他牌的总费用每有2点，获得2点保留格挡。",
         "color": "Gray",
         "bst": 318,
         "secondaryType": null
@@ -8659,7 +8667,7 @@
         "nameZh": "树林龟",
         "nameEn": "Grotle",
         "cost": 2,
-        "effect": "造成12点伤害并使目标敏捷-3；你手牌中其他牌的总费用每有1点，获得3点保留格挡。",
+        "effect": "造成10点伤害并使目标敏捷-3；你手牌中其他牌的总费用每有2点，获得3点保留格挡。",
         "color": "Green",
         "bst": 405,
         "secondaryType": null
@@ -8670,7 +8678,7 @@
         "nameZh": "土台龟",
         "nameEn": "Torterra",
         "cost": 2,
-        "effect": "破盾造成14点伤害并吸取目标4点敏捷；你手牌中其他牌的总费用每有1点，获得4点保留格挡。",
+        "effect": "破盾造成12点伤害；你手牌中其他牌的总费用每有2点，获得4点保留格挡，随后吸取目标3点敏捷。",
         "color": "Blue",
         "bst": 525,
         "secondaryType": "Ground"
@@ -8750,7 +8758,7 @@
         "nameZh": "波加曼",
         "nameEn": "Piplup",
         "cost": 1,
-        "effect": "每打出1张技能牌，获得3点保留格挡。",
+        "effect": "每打出1张技能牌，获得2点保留格挡。",
         "color": "Gray",
         "bst": 314,
         "secondaryType": null
@@ -8761,7 +8769,7 @@
         "nameZh": "波皇子",
         "nameEn": "Prinplup",
         "cost": 1,
-        "effect": "每打出1张技能牌，获得4点保留格挡。",
+        "effect": "每打出1张技能牌，获得3点保留格挡。",
         "color": "Green",
         "bst": 405,
         "secondaryType": null
@@ -8772,7 +8780,7 @@
         "nameZh": "帝王拿波",
         "nameEn": "Empoleon",
         "cost": 1,
-        "effect": "每打出1张技能牌，获得4点格挡；你获得的格挡转换为保留格挡。",
+        "effect": "每打出1张技能牌，获得3点格挡；你获得的格挡转换为保留格挡。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": "Steel"
@@ -8803,7 +8811,7 @@
         "nameZh": "姆克儿",
         "nameEn": "Starly",
         "cost": 1,
-        "effect": "失去2点生命，造成9点伤害并施加1层虚弱。",
+        "effect": "失去2点生命，造成8点伤害并施加1层虚弱。",
         "color": "Gray",
         "bst": 245,
         "secondaryType": "Normal"
@@ -8814,7 +8822,7 @@
         "nameZh": "姆克鸟",
         "nameEn": "Staravia",
         "cost": 1,
-        "effect": "失去2点生命，造成11点伤害并施加1层虚弱；若在顺风下打出，额外造成8点伤害。",
+        "effect": "失去2点生命，造成10点伤害并施加1层虚弱；若在顺风下打出，额外造成8点伤害。",
         "color": "Gray",
         "bst": 340,
         "secondaryType": "Normal"
@@ -8825,7 +8833,7 @@
         "nameZh": "姆克鹰",
         "nameEn": "Staraptor",
         "cost": 2,
-        "effect": "失去3点生命，造成18点伤害并施加2层易伤；打出时你每有1层顺风，本牌伤害额外+8。",
+        "effect": "失去3点生命，造成17点伤害并施加2层易伤；打出时你每有1层顺风，本牌伤害额外+8。",
         "color": "Green",
         "bst": 485,
         "secondaryType": "Normal"
@@ -8864,7 +8872,7 @@
         "nameZh": "大尾狸",
         "nameEn": "Bibarel",
         "cost": 1,
-        "effect": "获得6点保留格挡，将1张随机树果加入手牌；本回合下1次获得的正面增益层数翻倍。",
+        "effect": "获得5点保留格挡，将1张随机树果加入手牌；本回合下1次获得的正面增益层数翻倍。",
         "color": "Green",
         "bst": 410,
         "secondaryType": "Normal"
@@ -8889,7 +8897,7 @@
         "nameZh": "圆法师",
         "nameEn": "Kricketot",
         "cost": 1,
-        "effect": "将1张0费小虫突袭加入手牌；你打出的0费小虫突袭伤害+2。",
+        "effect": "将1张0费小虫突袭加入手牌；你打出的0费小虫突袭伤害+1。",
         "color": "Gray",
         "bst": 194,
         "secondaryType": null
@@ -8900,7 +8908,7 @@
         "nameZh": "音箱蟀",
         "nameEn": "Kricketune",
         "cost": 1,
-        "effect": "你打出的0费小虫突袭伤害+3；每打出3张0费牌抽1张牌，每打出4张0费牌获得1点能量；抽牌与能量效果仅生效1次，重复打出时改为立即抽1张牌并获得1点能量。",
+        "effect": "你打出的0费小虫突袭伤害+2；每打出3张0费牌抽1张牌，每打出4张0费牌获得1点能量；抽牌与能量效果仅生效1次，重复打出时改为立即抽1张牌并获得1点能量。",
         "color": "Green",
         "bst": 384,
         "secondaryType": null
@@ -9069,7 +9077,7 @@
         "nameZh": "盾甲龙",
         "nameEn": "Shieldon",
         "cost": 1,
-        "effect": "切换至盾姿态，获得7点格挡。",
+        "effect": "切换至盾姿态，获得6点格挡。",
         "color": "Gray",
         "bst": 350,
         "secondaryType": "Rock"
@@ -9080,7 +9088,7 @@
         "nameZh": "护城龙",
         "nameEn": "Bastiodon",
         "cost": 1,
-        "effect": "切换至盾姿态，获得10点格挡，将1张0费碎岩晶加入手牌；本回合每受到1次攻击，对攻击者反弹5点伤害。",
+        "effect": "切换至盾姿态，获得8点格挡，将1张0费碎岩晶加入手牌；本回合每受到1次攻击，对攻击者反弹5点伤害。",
         "color": "Green",
         "bst": 495,
         "secondaryType": "Rock"
@@ -9115,7 +9123,7 @@
         "nameZh": "结草儿",
         "nameEn": "Burmy",
         "cost": 1,
-        "effect": "获得4点格挡，将1张0费小虫突袭加入手牌。",
+        "effect": "获得3点格挡，将1张0费小虫突袭加入手牌。",
         "color": "Gray",
         "bst": 224,
         "secondaryType": null
@@ -9126,7 +9134,7 @@
         "nameZh": "结草贵妇（草木蓑衣）",
         "nameEn": "Wormadam (Plant Cloak)",
         "cost": 1,
-        "effect": "获得4点格挡，施加1层寄生，将1张0费小虫突袭加入手牌。",
+        "effect": "获得3点格挡，施加1层寄生，将1张0费小虫突袭加入手牌。",
         "color": "Green",
         "bst": 424,
         "secondaryType": "Grass"
@@ -9153,7 +9161,7 @@
         "dexId": 415,
         "nameZh": "三蜜蜂",
         "nameEn": "Combee",
-        "cost": 1,
+        "cost": 2,
         "effect": "每当你打出多段攻击牌时，获得1层本回合临时连击。",
         "color": "Gray",
         "bst": 244,
@@ -9164,8 +9172,8 @@
         "dexId": 416,
         "nameZh": "蜂女王",
         "nameEn": "Vespiquen",
-        "cost": 1,
-        "effect": "获得1层连击；每当你打出多段攻击牌时，获得1层本回合临时连击与4点格挡。",
+        "cost": 2,
+        "effect": "获得1层连击；每当你打出多段攻击牌时，获得1层本回合临时连击与3点格挡。",
         "color": "Green",
         "bst": 474,
         "secondaryType": "Bug"
@@ -9226,7 +9234,7 @@
         "nameZh": "浮潜鼬",
         "nameEn": "Floatzel",
         "cost": 0,
-        "effect": "造成3点伤害；本回合每打过1张0费牌，额外命中1次；雨天下抽1张牌。",
+        "effect": "造成2点伤害；本回合每打过1张0费牌，额外命中1次；雨天下抽1张牌。",
         "color": "Green",
         "bst": 495,
         "secondaryType": null
@@ -9256,7 +9264,7 @@
         "dexId": 420,
         "nameZh": "樱花宝",
         "nameEn": "Cherubi",
-        "cost": 1,
+        "cost": 2,
         "effect": "每当你回复HP时获得1点力量。",
         "color": "Gray",
         "bst": 275,
@@ -9267,7 +9275,7 @@
         "dexId": 421,
         "nameZh": "樱花儿",
         "nameEn": "Cherrim",
-        "cost": 1,
+        "cost": 2,
         "effect": "每当你回复HP时获得1点力量；大晴天下额外再获得1点力量。",
         "color": "Green",
         "bst": 450,
@@ -9308,7 +9316,7 @@
         "nameZh": "海兔兽",
         "nameEn": "Gastrodon",
         "cost": 1,
-        "effect": "每回合结束时保留至多12点格挡；每回合开始时若你有格挡，额外获得5点格挡并对所有敌人造成等同于当前格挡50%的伤害。",
+        "effect": "每回合结束时保留至多12点格挡；每回合开始时若你有格挡，额外获得5点格挡并对所有敌人造成等同于当前格挡25%的伤害。",
         "color": "Green",
         "bst": 475,
         "secondaryType": "Ground"
@@ -9349,7 +9357,7 @@
         "nameZh": "随风球",
         "nameEn": "Drifblim",
         "cost": 1,
-        "effect": "消耗至多2张手牌，获得1层滞空与6点格挡；每消耗1张手牌，对所有敌人造成5点伤害并施加2层厄运。",
+        "effect": "消耗至多2张手牌，获得1层滞空与5点格挡；每消耗1张手牌，对所有敌人造成5点伤害并施加2层厄运。",
         "color": "Green",
         "bst": 498,
         "secondaryType": "Flying"
@@ -9462,7 +9470,7 @@
         "nameZh": "铃铛响",
         "nameEn": "Chingling",
         "cost": 0,
-        "effect": "净化自身1个负面，抽1张牌，将手牌中1张牌置于抽牌堆顶。",
+        "effect": "净化自身1个负面，将手牌中1张牌置于抽牌堆顶。",
         "color": "Gray",
         "bst": 285,
         "secondaryType": null
@@ -9503,7 +9511,7 @@
         "nameZh": "臭鼬噗",
         "nameEn": "Stunky",
         "cost": 0,
-        "effect": "狡猾；获得3点格挡，对所有敌人施加2层中毒。",
+        "effect": "狡猾；获得3点格挡，对所有敌人施加1层中毒。",
         "color": "Gray",
         "bst": 329,
         "secondaryType": "Poison"
@@ -9514,7 +9522,7 @@
         "nameZh": "坦克臭鼬",
         "nameEn": "Skuntank",
         "cost": 0,
-        "effect": "狡猾；获得6点格挡，对所有敌人施加3层中毒与1层虚弱。",
+        "effect": "狡猾；获得6点格挡，对所有敌人施加2层中毒与1层虚弱。",
         "color": "Green",
         "bst": 479,
         "secondaryType": "Poison"
@@ -9636,7 +9644,7 @@
         "nameZh": "魔墙人偶",
         "nameEn": "Mr. Mime",
         "cost": 1,
-        "effect": "敌方获得力量或尖刺时，你也获得等量增益；每回合开始时获得4点格挡。",
+        "effect": "敌方获得力量或尖刺时，你也获得等量增益；每回合开始时获得3点格挡。",
         "color": "Green",
         "bst": 460,
         "secondaryType": "Fairy"
@@ -9647,7 +9655,7 @@
         "nameZh": "踏冰人偶",
         "nameEn": "Mr. Rime",
         "cost": 1,
-        "effect": "每回合开始预见3；通过预见弃牌时获得4点格挡、施加1层冻伤并加入1张冰砾。",
+        "effect": "每回合开始预见3；通过预见弃牌时获得3点格挡、施加1层冻伤并加入1张冰砾。",
         "color": "Blue",
         "bst": 520,
         "secondaryType": "Psychic"
@@ -9755,7 +9763,7 @@
         "nameZh": "花岩怪",
         "nameEn": "Spiritomb",
         "cost": 2,
-        "effect": "每当你弃置或消耗1张牌时，对随机敌人造成4点伤害并施加2层厄运。",
+        "effect": "每当你弃置或消耗1张牌时，对随机敌人造成3点伤害并施加2层厄运。",
         "color": "Green",
         "bst": 485,
         "secondaryType": "Ghost"
@@ -9916,7 +9924,7 @@
         "nameZh": "沙河马",
         "nameEn": "Hippopotas",
         "cost": 1,
-        "effect": "开启3回合沙暴；每回合结束时获得4点格挡。",
+        "effect": "开启3回合沙暴；每回合结束时获得3点格挡。",
         "color": "Gray",
         "bst": 330,
         "secondaryType": null
@@ -9927,7 +9935,7 @@
         "nameZh": "河马兽",
         "nameEn": "Hippowdon",
         "cost": 1,
-        "effect": "开启永久沙暴且沙暴伤害翻倍。循环倒计时2：使你手牌中所有2费及以上牌本回合费用-1，并获得6点保留格挡。",
+        "effect": "开启永久沙暴且沙暴伤害翻倍。循环倒计时3：使你手牌中所有2费及以上牌本回合费用-1，并获得6点保留格挡。",
         "color": "Blue",
         "bst": 525,
         "secondaryType": null
@@ -9998,7 +10006,7 @@
         "nameZh": "不良蛙",
         "nameEn": "Croagunk",
         "cost": 1,
-        "effect": "获得5点格挡，施加2层中毒与1层易伤。",
+        "effect": "获得5点格挡，施加1层中毒与1层易伤。",
         "color": "Gray",
         "bst": 300,
         "secondaryType": "Poison"
@@ -10009,7 +10017,7 @@
         "nameZh": "毒骷蛙",
         "nameEn": "Toxicroak",
         "cost": 1,
-        "effect": "获得7点格挡，对所有敌人施加3层中毒与1层易伤，获得1层聚气。",
+        "effect": "获得7点格挡，对所有敌人施加2层中毒与1层易伤，获得1层聚气。",
         "color": "Green",
         "bst": 490,
         "secondaryType": "Poison"
@@ -10065,7 +10073,7 @@
         "nameZh": "荧光鱼",
         "nameEn": "Finneon",
         "cost": 1,
-        "effect": "获得5点格挡，施加2层虚弱。",
+        "effect": "获得5点格挡，施加1层虚弱。",
         "color": "Gray",
         "bst": 330,
         "secondaryType": null
@@ -10076,7 +10084,7 @@
         "nameZh": "霓虹鱼",
         "nameEn": "Lumineon",
         "cost": 1,
-        "effect": "获得6点格挡，对所有敌人施加2层虚弱，抽1张牌；雨天下本牌费用-1。",
+        "effect": "获得6点格挡，对所有敌人施加1层虚弱，抽1张牌；雨天下本牌费用-1。",
         "color": "Green",
         "bst": 460,
         "secondaryType": null
@@ -10265,7 +10273,7 @@
         "nameZh": "洛托姆",
         "nameEn": "Rotom",
         "cost": 1,
-        "effect": "每回合开始时额外抽1张牌；每当你消耗1张状态球时，获得1点能量。",
+        "effect": "每回合开始时额外抽1张牌；每回合首次消耗状态球时，获得1点能量。",
         "color": "Green",
         "bst": 440,
         "secondaryType": "Ghost"
@@ -10301,7 +10309,7 @@
         "nameZh": "结冰洛托姆",
         "nameEn": "Frost Rotom",
         "cost": 1,
-        "effect": "你的冰砾基础伤害+4，且每次打出冰砾对目标施加1层冻伤。",
+        "effect": "你的冰砾基础伤害+3，且每次打出冰砾对目标施加1层冻伤。",
         "color": "Blue",
         "bst": 520,
         "secondaryType": "Electric"
@@ -10498,7 +10506,7 @@
         "nameZh": "席多蓝恩",
         "nameEn": "Heatran",
         "cost": 2,
-        "effect": "回合结束时保留至多4点格挡；每当你施加灼伤或受到攻击时，获得2点格挡并对攻击者施加2层灼伤。",
+        "effect": "回合结束时保留至多4点格挡；每当你施加灼伤时，获得2点格挡。",
         "color": "Purple",
         "bst": 600,
         "secondaryType": "Steel"
@@ -10515,7 +10523,7 @@
       "normal"
     ],
     "keywords": [
-      "覆甲",
+      "倒计时",
       "力量",
       "敏捷"
     ],
@@ -10526,8 +10534,8 @@
         "dexId": 486,
         "nameZh": "雷吉奇卡斯",
         "nameEn": "Regigigas",
-        "cost": 3,
-        "effect": "前2回合每回合开始获得4点格挡与1层覆甲；度过2回合后解除慢启动，立刻获得3点力量与3点敏捷，且每回合多抽1张牌。",
+        "cost": 1,
+        "effect": "倒计时5：获得5点力量与5点敏捷并抽1张牌。",
         "color": "Purple",
         "bst": 670,
         "secondaryType": null
@@ -10760,8 +10768,22 @@
       "fairy"
     ],
     "keywords": [
+      "力量",
+      "敏捷",
+      "灼伤",
       "保留格挡",
-      "尖刺"
+      "寄生",
+      "蓄电",
+      "易伤",
+      "虚弱",
+      "预见",
+      "覆甲",
+      "中毒",
+      "隐形岩",
+      "冻伤",
+      "滞空",
+      "小虫突袭",
+      "恒定克制"
     ],
     "exhaust": false,
     "stages": [
@@ -10771,7 +10793,7 @@
         "nameZh": "阿尔宙斯（一般属性）",
         "nameEn": "Arceus",
         "cost": 0,
-        "effect": "获得2点力量与2点敏捷，每回合开始时抽1张牌。",
+        "effect": "获得2点力量与2点敏捷。",
         "color": "Gold",
         "bst": 720,
         "secondaryType": null
@@ -10879,7 +10901,7 @@
         "nameZh": "暖暖猪",
         "nameEn": "Tepig",
         "cost": 2,
-        "effect": "造成10点伤害并施加3层灼伤；你手牌中其他牌的总费用每有1点，额外造成3点伤害并获得3点格挡。",
+        "effect": "造成7点伤害并施加3层灼伤；你手牌中其他牌的总费用每有2点，额外造成3点伤害并获得3点格挡。",
         "color": "Gray",
         "bst": 308,
         "secondaryType": null
@@ -10890,7 +10912,7 @@
         "nameZh": "炒炒猪",
         "nameEn": "Pignite",
         "cost": 2,
-        "effect": "造成13点伤害并施加5层灼伤；你手牌中其他牌的总费用每有1点，额外造成4点伤害并获得4点格挡。",
+        "effect": "造成13点伤害并施加5层灼伤；你手牌中其他牌的总费用每有2点，额外造成4点伤害并获得4点格挡。",
         "color": "Green",
         "bst": 418,
         "secondaryType": "Fighting"
@@ -10901,7 +10923,7 @@
         "nameZh": "炎武王",
         "nameEn": "Emboar",
         "cost": 2,
-        "effect": "造成16点伤害并施加6层灼伤；你手牌中其他牌的总费用每有1点，额外造成6点伤害并获得5点保留格挡。",
+        "effect": "造成16点伤害并施加6层灼伤；你手牌中其他牌的总费用每有2点，额外造成6点伤害并获得5点保留格挡。",
         "color": "Blue",
         "bst": 528,
         "secondaryType": "Fighting"
@@ -10952,7 +10974,7 @@
         "nameZh": "大剑鬼",
         "nameEn": "Samurott",
         "cost": 1,
-        "effect": "将3张0费水流喷射加入手牌，施加1层易伤；本战你的「水流喷射」获得1次重演（可叠加）。",
+        "effect": "将2张0费水流喷射加入手牌，施加1层易伤；本战你的「水流喷射」获得1次重演（可叠加）。",
         "color": "Blue",
         "bst": 528,
         "secondaryType": null
@@ -11069,7 +11091,7 @@
         "dexId": 509,
         "nameZh": "扒手猫",
         "nameEn": "Purrloin",
-        "cost": 0,
+        "cost": 1,
         "effect": "狡猾；施加1层虚弱并抽1张牌。",
         "color": "Gray",
         "bst": 281,
@@ -11081,7 +11103,7 @@
         "nameZh": "酷豹",
         "nameEn": "Liepard",
         "cost": 0,
-        "effect": "狡猾；施加1层虚弱与1层易伤并抽1张牌；若被弃置打出，额外抽1张牌。",
+        "effect": "狡猾；施加1层虚弱与1层易伤并抽1张牌。",
         "color": "Green",
         "bst": 446,
         "secondaryType": null
@@ -11187,7 +11209,7 @@
         "nameZh": "冷水猴",
         "nameEn": "Panpour",
         "cost": 1,
-        "effect": "将2张0费水流喷射加入手牌；使目标本回合浸水且每段额外+3伤。",
+        "effect": "将2张0费水流喷射加入手牌；使目标本回合浸水且每段额外+2伤。",
         "color": "Gray",
         "bst": 316,
         "secondaryType": null
@@ -11198,7 +11220,7 @@
         "nameZh": "冷水猿",
         "nameEn": "Simipour",
         "cost": 1,
-        "effect": "将3张0费水流喷射加入手牌；使所有敌人本回合浸水且每段额外+4伤。",
+        "effect": "将3张0费水流喷射加入手牌；使所有敌人本回合浸水且每段额外+3伤。",
         "color": "Green",
         "bst": 498,
         "secondaryType": null
@@ -11236,7 +11258,7 @@
         "nameZh": "梦梦蚀",
         "nameEn": "Musharna",
         "cost": 1,
-        "effect": "每当你对敌人施加催眠时，回复3点HP并抽1张牌；你对处于催眠状态的敌人造成伤害时，额外造成4点无视格挡间接伤害，不打醒目标。",
+        "effect": "每当你对敌人施加催眠时，回复2点HP并抽1张牌；你对处于催眠状态的敌人造成伤害时，额外造成4点无视格挡间接伤害，不打醒目标。",
         "color": "Green",
         "bst": 487,
         "secondaryType": null
@@ -11355,7 +11377,7 @@
         "nameZh": "石丸子",
         "nameEn": "Roggenrola",
         "cost": 1,
-        "effect": "获得3点格挡与3点尖刺；每回合开始时获得3点尖刺。",
+        "effect": "获得3点格挡与3点尖刺；每回合开始时获得1层尖刺。",
         "color": "Gray",
         "bst": 280,
         "secondaryType": null
@@ -11365,8 +11387,8 @@
         "dexId": 525,
         "nameZh": "地幔岩",
         "nameEn": "Boldore",
-        "cost": 1,
-        "effect": "获得5点格挡与5层尖刺；每回合开始时获得5点格挡与5层尖刺；你的尖刺伤害无视敌方格挡。",
+        "cost": 2,
+        "effect": "获得5点格挡与5层尖刺；每回合开始时获得5点格挡与2层尖刺；你的尖刺伤害无视敌方格挡。",
         "color": "Green",
         "bst": 390,
         "secondaryType": null
@@ -11376,8 +11398,8 @@
         "dexId": 526,
         "nameZh": "庞岩怪",
         "nameEn": "Gigalith",
-        "cost": 1,
-        "effect": "获得8点格挡与8层尖刺；每回合开始时获得8点格挡与8层尖刺；你的尖刺伤害无视敌方格挡且翻倍；沙暴下每回合结束时对所有敌人触发1次尖刺。",
+        "cost": 2,
+        "effect": "获得8点格挡与8层尖刺；每回合开始时获得8点格挡与3层尖刺；你的尖刺伤害无视敌方格挡；沙暴下每回合结束时对所有敌人触发1次尖刺。",
         "color": "Blue",
         "bst": 515,
         "secondaryType": null
@@ -11418,7 +11440,7 @@
         "nameZh": "心蝙蝠",
         "nameEn": "Swoobat",
         "cost": 0,
-        "effect": "造成5点伤害2次，预见2并获得1层滞空；若本回合预见过或手牌中有已保留牌，抽1张牌。",
+        "effect": "造成4点伤害2次，预见2并获得1层滞空。",
         "color": "Green",
         "bst": 425,
         "secondaryType": "Flying"
@@ -11473,7 +11495,8 @@
     "primaryType": "Normal",
     "cardType": "Skill",
     "pools": [
-      "normal"
+      "normal",
+      "fairy"
     ],
     "keywords": [
       "消耗",
@@ -11488,7 +11511,7 @@
         "nameZh": "差不多娃娃",
         "nameEn": "Audino",
         "cost": 1,
-        "effect": "消耗；获得6点格挡，回复5点生命并获得2层再生。",
+        "effect": "消耗；获得6点格挡，回复4点生命并获得2层再生。",
         "color": "Green",
         "bst": 445,
         "secondaryType": null
@@ -11516,7 +11539,7 @@
         "nameZh": "搬运小匠",
         "nameEn": "Timburr",
         "cost": 1,
-        "effect": "每回合开始时，获得4点格挡，若自身处于负面状态，额外获得1点力量。",
+        "effect": "每回合开始时，获得3点格挡，若自身处于负面状态，额外获得1点力量。",
         "color": "Gray",
         "bst": 305,
         "secondaryType": null
@@ -11527,7 +11550,7 @@
         "nameZh": "铁骨土人",
         "nameEn": "Gurdurr",
         "cost": 1,
-        "effect": "每回合开始时，获得5点格挡与1点力量，若自身处于负面状态，额外获得1点力量并抽1张牌。",
+        "effect": "每回合开始时，获得4点格挡与1点力量，若自身处于负面状态，额外获得1点力量并抽1张牌。",
         "color": "Green",
         "bst": 405,
         "secondaryType": null
@@ -11538,7 +11561,7 @@
         "nameZh": "修建老匠",
         "nameEn": "Conkeldurr",
         "cost": 1,
-        "effect": "你的攻击牌无视自身虚弱；每回合开始时，获得6点格挡与1点力量，若自身处于负面状态，额外获得2点力量并抽1张牌。",
+        "effect": "你的攻击牌无视自身虚弱；每回合开始时，获得5点格挡与1点力量，若自身处于负面状态，额外获得2点力量并抽1张牌。",
         "color": "Blue",
         "bst": 505,
         "secondaryType": null
@@ -11564,7 +11587,7 @@
         "nameZh": "圆蝌蚪",
         "nameEn": "Tympole",
         "cost": 0,
-        "effect": "对所有敌人造成6点伤害。",
+        "effect": "对所有敌人造成4点伤害。",
         "color": "Gray",
         "bst": 294,
         "secondaryType": null
@@ -11575,7 +11598,7 @@
         "nameZh": "蓝蟾蜍",
         "nameEn": "Palpitoad",
         "cost": 0,
-        "effect": "对所有敌人造成6点伤害；下回合开始时对所有敌人造成等量伤害。",
+        "effect": "对所有敌人造成5点伤害；下回合开始时对所有敌人造成等量伤害。",
         "color": "Green",
         "bst": 384,
         "secondaryType": "Ground"
@@ -11586,7 +11609,7 @@
         "nameZh": "蟾蜍王",
         "nameEn": "Seismitoad",
         "cost": 0,
-        "effect": "对所有敌人造成10点伤害，将1张0费水流喷射加入手牌；下回合开始时对所有敌人造成等量伤害，并将1张0费水流喷射加入手牌。",
+        "effect": "对所有敌人造成7点伤害，将1张0费水流喷射加入手牌；下回合开始时对所有敌人造成等量伤害，并将1张0费水流喷射加入手牌。",
         "color": "Blue",
         "bst": 509,
         "secondaryType": "Ground"
@@ -11615,7 +11638,7 @@
         "nameZh": "投摔鬼",
         "nameEn": "Throh",
         "cost": 1,
-        "effect": "获得6点格挡，施加1层虚弱；若目标意图攻击，额外获得5点格挡与2层聚气。",
+        "effect": "获得5点格挡，施加1层虚弱；若目标意图攻击，额外获得5点格挡与2层聚气。",
         "color": "Green",
         "bst": 465,
         "secondaryType": null
@@ -11643,7 +11666,7 @@
         "nameZh": "打击鬼",
         "nameEn": "Sawk",
         "cost": 1,
-        "effect": "获得1层保留结实，造成10点伤害；若当前HP≤50%，改为造成20点无视格挡伤害。",
+        "effect": "获得1层保留结实，造成10点伤害；若当前HP≤50%，改为造成18点无视格挡伤害。",
         "color": "Green",
         "bst": 465,
         "secondaryType": null
@@ -11671,7 +11694,7 @@
         "nameZh": "虫宝包",
         "nameEn": "Sewaddle",
         "cost": 1,
-        "effect": "获得5点格挡；施加1层寄生。",
+        "effect": "获得4点格挡；施加1层寄生。",
         "color": "Gray",
         "bst": 310,
         "secondaryType": "Bug"
@@ -11693,7 +11716,7 @@
         "nameZh": "保姆虫",
         "nameEn": "Leavanny",
         "cost": 1,
-        "effect": "获得5点格挡，将1张0费小虫突袭加入手牌，使手牌中1张草系牌本回合费用-1。",
+        "effect": "获得4点格挡，将1张0费小虫突袭加入手牌，使手牌中1张草系牌本回合费用-1。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": "Bug"
@@ -11722,7 +11745,7 @@
         "nameZh": "百足蜈蚣",
         "nameEn": "Venipede",
         "cost": 1,
-        "effect": "造成6点伤害并施加2层中毒，获得3点格挡。",
+        "effect": "造成6点伤害并施加2层中毒，获得2点格挡。",
         "color": "Gray",
         "bst": 260,
         "secondaryType": "Bug"
@@ -11733,7 +11756,7 @@
         "nameZh": "车轮球",
         "nameEn": "Whirlipede",
         "cost": 1,
-        "effect": "获得1点敏捷；造成3点伤害2次，每次命中施加1层中毒。",
+        "effect": "造成3点伤害2次，每次命中施加1层中毒；获得2点格挡。",
         "color": "Green",
         "bst": 360,
         "secondaryType": "Bug"
@@ -11744,7 +11767,7 @@
         "nameZh": "蜈蚣王",
         "nameEn": "Scolipede",
         "cost": 1,
-        "effect": "获得1点敏捷；造成3点伤害3次，每次命中施加1层中毒，你每有1点敏捷每段额外+1点伤害。",
+        "effect": "造成3点伤害3次，每次命中施加1层中毒，你每有1点敏捷每段额外+1点伤害；获得2点格挡。",
         "color": "Green",
         "bst": 485,
         "secondaryType": "Bug"
@@ -11823,7 +11846,7 @@
         "nameZh": "裙儿小姐",
         "nameEn": "Lilligant",
         "cost": 2,
-        "effect": "回复5点HP；使本回合打出的下1张草系牌额外触发1次并使手牌1张牌本回合费用-1。",
+        "effect": "回复4点HP；使本回合打出的下1张草系牌额外触发1次并使手牌1张牌本回合费用-1。",
         "color": "Green",
         "bst": 480,
         "secondaryType": null
@@ -11851,7 +11874,7 @@
         "nameZh": "野蛮鲈鱼",
         "nameEn": "Basculin",
         "cost": 1,
-        "effect": "失去2点HP，造成11点伤害；弃牌堆与消耗堆每有1张牌额外+3点伤害。",
+        "effect": "失去2点HP，造成10点伤害；弃牌堆与消耗堆每有1张牌额外+2点伤害。",
         "color": "Green",
         "bst": 460,
         "secondaryType": null
@@ -11862,7 +11885,7 @@
         "nameZh": "幽尾玄鱼（雄性的样子）",
         "nameEn": "Basculegion (Male)",
         "cost": 1,
-        "effect": "失去2点HP，造成10点伤害；弃牌堆与消耗堆每有1张牌额外+3点伤害；雨天下本牌费用-1。",
+        "effect": "失去2点HP，造成10点伤害；弃牌堆与消耗堆每有1张牌额外+2点伤害；雨天下本牌费用-1。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": "Ghost"
@@ -11891,7 +11914,7 @@
         "nameZh": "黑眼鳄",
         "nameEn": "Sandile",
         "cost": 1,
-        "effect": "造成7点伤害；若目标带有负面状态，额外造成6点伤害。",
+        "effect": "造成6点伤害；若目标带有负面状态，额外造成6点伤害。",
         "color": "Gray",
         "bst": 292,
         "secondaryType": "Ground"
@@ -11902,7 +11925,7 @@
         "nameZh": "混混鳄",
         "nameEn": "Krokorok",
         "cost": 1,
-        "effect": "造成8点伤害并获得1点力量；若目标带有负面状态，伤害翻倍。",
+        "effect": "造成7点伤害并获得1点力量；若目标带有负面状态，伤害翻倍。",
         "color": "Gray",
         "bst": 351,
         "secondaryType": "Ground"
@@ -11913,7 +11936,7 @@
         "nameZh": "流氓鳄",
         "nameEn": "Krookodile",
         "cost": 1,
-        "effect": "造成10点伤害，目标每有1种负面状态获得1点力量；若目标带有负面状态，伤害翻倍。",
+        "effect": "造成8点伤害，目标每有1种负面状态获得1点力量；若目标带有负面状态，伤害翻倍。",
         "color": "Blue",
         "bst": 519,
         "secondaryType": "Ground"
@@ -11983,7 +12006,7 @@
         "nameZh": "伽勒尔火红不倒翁",
         "nameEn": "Galarian Darumaka",
         "cost": 1,
-        "effect": "造成8点伤害并施加2层冻伤。",
+        "effect": "造成7点伤害并施加2层冻伤。",
         "color": "Gray",
         "bst": 315,
         "secondaryType": null
@@ -11994,7 +12017,7 @@
         "nameZh": "伽勒尔达摩狒狒",
         "nameEn": "Galarian Darmanitan",
         "cost": 1,
-        "effect": "造成11点伤害并施加3层冻伤；自身HP≤50%时自动切换为达摩模式。",
+        "effect": "造成10点伤害并施加3层冻伤；自身HP≤50%时自动切换为达摩模式。",
         "color": "Green",
         "bst": 480,
         "secondaryType": null
@@ -12006,7 +12029,7 @@
     "id": "grass_0556",
     "lineType": "single",
     "primaryType": "Grass",
-    "cardType": "Skill",
+    "cardType": "Power",
     "pools": [
       "grass"
     ],
@@ -12021,7 +12044,7 @@
         "nameZh": "沙铃仙人掌",
         "nameEn": "Maractus",
         "cost": 1,
-        "effect": "获得7点格挡与2层尖刺；本场战斗中，每次尖刺造成伤害时对目标施加1层寄生并回复2点HP。",
+        "effect": "获得6点格挡与2层尖刺；本场战斗中，每次尖刺造成伤害时对目标施加1层寄生并回复2点HP。",
         "color": "Green",
         "bst": 461,
         "secondaryType": null
@@ -12091,7 +12114,7 @@
         "nameZh": "滑滑小子",
         "nameEn": "Scraggy",
         "cost": 1,
-        "effect": "获得6点格挡，弃1张牌并抽1张牌。",
+        "effect": "获得5点格挡，弃1张牌。选择一项：抽1张牌，或以瞪眼对1名敌人施加1层易伤。",
         "color": "Gray",
         "bst": 348,
         "secondaryType": "Fighting"
@@ -12102,7 +12125,7 @@
         "nameZh": "头巾混混",
         "nameEn": "Scrafty",
         "cost": 1,
-        "effect": "获得9点格挡，净化自身全部负面，弃1张牌并抽1张牌。",
+        "effect": "获得8点格挡，以蜕皮清除自身全部负面状态，弃1张牌。选择一项：抽1张牌，或以瞪眼对1名敌人施加2层易伤。",
         "color": "Green",
         "bst": 488,
         "secondaryType": "Fighting"
@@ -12133,7 +12156,7 @@
         "nameZh": "象征鸟",
         "nameEn": "Sigilyph",
         "cost": 2,
-        "effect": "每回合开始时，净化自身全部负面状态，获得2层覆甲并预见2；每当通过预见弃置1张牌，获得3点格挡并对随机敌人施加2层厄运。",
+        "effect": "每回合开始时，净化自身全部负面状态，获得2层覆甲并预见2；每当通过预见弃置1张牌，获得2点格挡并对随机敌人施加2层厄运。",
         "color": "Green",
         "bst": 490,
         "secondaryType": "Flying"
@@ -12173,7 +12196,7 @@
         "nameZh": "迭失棺",
         "nameEn": "Cofagrigus",
         "cost": 1,
-        "effect": "获得9点保留格挡；从消耗堆招魂1张牌加入手牌并使其本回合费用-1。",
+        "effect": "获得7点保留格挡；从消耗堆招魂1张牌加入手牌并使其本回合费用-1。",
         "color": "Green",
         "bst": 483,
         "secondaryType": null
@@ -12203,7 +12226,7 @@
         "nameZh": "伽勒尔哭哭面具",
         "nameEn": "Galarian Yamask",
         "cost": 1,
-        "effect": "每当你触发下回合延时效果时，获得4点格挡。",
+        "effect": "每当你触发下回合延时效果时，获得3点格挡。",
         "color": "Gray",
         "bst": 303,
         "secondaryType": "Ghost"
@@ -12214,7 +12237,7 @@
         "nameZh": "迭失板",
         "nameEn": "Runerigus",
         "cost": 1,
-        "effect": "每回合首次触发下回合延时效果时，获得4点格挡并从弃牌堆选择1张牌加入手牌。",
+        "effect": "每回合首次触发下回合延时效果时，获得3点格挡并从弃牌堆选择1张牌加入手牌。",
         "color": "Green",
         "bst": 483,
         "secondaryType": "Ghost"
@@ -12283,7 +12306,7 @@
         "nameZh": "始祖小鸟",
         "nameEn": "Archen",
         "cost": 0,
-        "effect": "造成4点伤害；若自身HP>50%额外+3。",
+        "effect": "造成3点伤害；若自身HP>50%额外+3。",
         "color": "Green",
         "bst": 401,
         "secondaryType": "Flying"
@@ -12321,7 +12344,7 @@
         "nameZh": "破破袋",
         "nameEn": "Trubbish",
         "cost": 1,
-        "effect": "每当你消耗1张牌时，获得3点格挡。",
+        "effect": "每当你消耗1张牌时，获得2点格挡。",
         "color": "Gray",
         "bst": 329,
         "secondaryType": null
@@ -12332,7 +12355,7 @@
         "nameZh": "灰尘山",
         "nameEn": "Garbodor",
         "cost": 1,
-        "effect": "每当你消耗1张牌时，获得4点格挡并对随机敌人施加2层中毒；每回合开始时将1张0费「毒液」加入手牌。",
+        "effect": "每当你消耗1张牌时，获得2点格挡并对随机敌人施加2层中毒；每回合开始时将1张0费「毒液」加入手牌。",
         "color": "Green",
         "bst": 474,
         "secondaryType": null
@@ -12402,7 +12425,7 @@
         "nameZh": "洗翠索罗亚",
         "nameEn": "Hisuian Zorua",
         "cost": 1,
-        "effect": "恒定克制造成5点伤害，施加1层虚弱与4层厄运。\n被消耗时：对所有敌人施加4层厄运与1层虚弱。",
+        "effect": "恒定克制造成4点伤害，施加1层虚弱与4层厄运。\n被消耗时：对所有敌人施加4层厄运与1层虚弱。",
         "color": "Gray",
         "bst": 330,
         "secondaryType": "Normal"
@@ -12413,7 +12436,7 @@
         "nameZh": "洗翠索罗亚克",
         "nameEn": "Hisuian Zoroark",
         "cost": 2,
-        "effect": "恒定克制造成11点伤害并施加2层虚弱与6层厄运，目标每有3层厄运伤害+2。\n灵界：每回合开始时对所有敌人施加4层厄运。",
+        "effect": "恒定克制造成9点伤害并施加2层虚弱与6层厄运，目标每有3层厄运伤害+2。\n灵界：每回合开始时对所有敌人施加4层厄运。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": "Normal"
@@ -12449,7 +12472,7 @@
         "nameZh": "奇诺栗鼠",
         "nameEn": "Cinccino",
         "cost": 1,
-        "effect": "获得5点格挡并净化自身1个负面；弃置其余全部手牌并重抽等量加1张牌，每弃1张额外+3点格挡，若弃置至少3张获得1点能量。",
+        "effect": "获得5点格挡并净化自身1个负面；弃置其余全部手牌并重抽等量加1张牌，每弃1张额外+2点格挡，若弃置至少3张获得1点能量。",
         "color": "Green",
         "bst": 470,
         "secondaryType": null
@@ -12473,7 +12496,7 @@
         "dexId": 574,
         "nameZh": "哥德宝宝",
         "nameEn": "Gothita",
-        "cost": 1,
+        "cost": 2,
         "effect": "每回合结束时自动打出抽牌堆顶1张费用不超过1的牌。",
         "color": "Gray",
         "bst": 290,
@@ -12484,7 +12507,7 @@
         "dexId": 575,
         "nameZh": "哥德小童",
         "nameEn": "Gothorita",
-        "cost": 1,
+        "cost": 2,
         "effect": "每回合结束时自动打出抽牌堆顶1张费用不超过2的牌。",
         "color": "Green",
         "bst": 390,
@@ -12495,7 +12518,7 @@
         "dexId": 576,
         "nameZh": "哥德小姐",
         "nameEn": "Gothitelle",
-        "cost": 1,
+        "cost": 2,
         "effect": "每回合结束时自动打出抽牌堆顶1张牌。",
         "color": "Green",
         "bst": 490,
@@ -12525,7 +12548,7 @@
         "nameZh": "单卵细胞球",
         "nameEn": "Solosis",
         "cost": 1,
-        "effect": "每回合结束时，获得5点保留格挡。",
+        "effect": "每回合结束时，获得3点保留格挡。",
         "color": "Gray",
         "bst": 290,
         "secondaryType": null
@@ -12536,7 +12559,7 @@
         "nameZh": "双卵细胞球",
         "nameEn": "Duosion",
         "cost": 1,
-        "effect": "免疫持续伤害与对自身造成的伤害；每回合结束时，获得6点格挡与1层覆甲；每回合结束保留手牌时，额外获得2点格挡。",
+        "effect": "每回合结束时，获得4点保留格挡与1层覆甲；每回合结束时，每保留1张手牌，额外获得2点格挡。",
         "color": "Green",
         "bst": 370,
         "secondaryType": null
@@ -12547,7 +12570,7 @@
         "nameZh": "人造细胞卵",
         "nameEn": "Reuniclus",
         "cost": 1,
-        "effect": "免疫持续伤害与对自身造成的伤害；每回合结束时，获得6点保留格挡与1层覆甲；每当你免疫1次对自身造成的伤害，或每回合结束保留手牌时，额外获得4点格挡并抽1张牌，保留手牌每回合至多触发2次。",
+        "effect": "免疫持续伤害与对自身造成的伤害；每回合结束时，获得4点保留格挡与1层覆甲；每当你免疫1次对自身造成的伤害，额外获得4点格挡；每回合结束时，每保留1张手牌，额外获得2点格挡。",
         "color": "Green",
         "bst": 490,
         "secondaryType": null
@@ -12573,7 +12596,7 @@
         "nameZh": "鸭宝宝",
         "nameEn": "Ducklett",
         "cost": 1,
-        "effect": "获得1层滞空，回复5点HP。",
+        "effect": "获得1层滞空，回复3点HP。",
         "color": "Gray",
         "bst": 305,
         "secondaryType": "Flying"
@@ -12584,7 +12607,7 @@
         "nameZh": "舞天鹅",
         "nameEn": "Swanna",
         "cost": 1,
-        "effect": "获得1层滞空，回复7点HP且溢出回复转为格挡，对所有敌人施加1层虚弱。",
+        "effect": "获得1层滞空，回复5点HP且溢出回复转为格挡，对所有敌人施加1层虚弱。",
         "color": "Green",
         "bst": 473,
         "secondaryType": "Flying"
@@ -12612,7 +12635,7 @@
         "nameZh": "迷你冰",
         "nameEn": "Vanillite",
         "cost": 1,
-        "effect": "每回合开始将1张0费冰砾加入手牌；你的0费攻击牌伤害+2。",
+        "effect": "每回合开始将1张0费冰砾加入手牌；你的0费攻击牌伤害+1。",
         "color": "Gray",
         "bst": 305,
         "secondaryType": null
@@ -12623,7 +12646,7 @@
         "nameZh": "多多冰",
         "nameEn": "Vanillish",
         "cost": 1,
-        "effect": "每回合开始将1张0费冰砾加入手牌；你的0费攻击牌伤害+4。",
+        "effect": "每回合开始将1张0费冰砾加入手牌；你的0费攻击牌伤害+2。",
         "color": "Green",
         "bst": 395,
         "secondaryType": null
@@ -12634,7 +12657,7 @@
         "nameZh": "双倍多多冰",
         "nameEn": "Vanilluxe",
         "cost": 1,
-        "effect": "每回合开始将2张0费冰砾加入手牌；本战每打出1张0费牌，0费攻击牌伤害永久+1。",
+        "effect": "每回合开始将2张0费冰砾加入手牌；本战每打出2张0费牌，0费攻击牌伤害永久+1。",
         "color": "Blue",
         "bst": 535,
         "secondaryType": null
@@ -12691,7 +12714,7 @@
       "flying"
     ],
     "keywords": [
-      "滞空",
+      "接棒",
       "消耗"
     ],
     "exhaust": true,
@@ -12702,7 +12725,7 @@
         "nameZh": "电飞鼠",
         "nameEn": "Emolga",
         "cost": 0,
-        "effect": "获得1层滞空，触发接棒，回合结束时保留剩余能量及会衰减或清空的自身正面状态至下回合；消耗。",
+        "effect": "触发接棒，回合结束时保留剩余能量及会衰减或清空的自身正面状态至下回合；消耗。",
         "color": "Green",
         "bst": 428,
         "secondaryType": "Flying"
@@ -12772,7 +12795,7 @@
         "nameZh": "哎呀球菇",
         "nameEn": "Foongus",
         "cost": 2,
-        "effect": "获得9点格挡，对目标施加催眠与3层中毒。",
+        "effect": "获得9点格挡，对目标施加催眠与2层中毒。",
         "color": "Gray",
         "bst": 294,
         "secondaryType": "Poison"
@@ -12783,7 +12806,7 @@
         "nameZh": "败露球菇",
         "nameEn": "Amoonguss",
         "cost": 2,
-        "effect": "获得10点格挡，对所有敌人施加催眠、3层中毒与1层虚弱；本牌每使1名敌人陷入催眠，回复3点生命。",
+        "effect": "获得10点格挡，对所有敌人施加催眠、2层中毒与1层虚弱；本牌每使1名敌人陷入催眠，回复3点生命。",
         "color": "Green",
         "bst": 464,
         "secondaryType": "Poison"
@@ -12822,7 +12845,7 @@
         "nameZh": "胖嘟嘟",
         "nameEn": "Jellicent",
         "cost": 1,
-        "effect": "每当你消耗1张牌时获得2点格挡，并令所有敌人本回合失去2点力量。",
+        "effect": "每当你消耗1张牌时获得2点格挡，并令所有敌人本回合失去1点力量。",
         "color": "Green",
         "bst": 480,
         "secondaryType": "Ghost"
@@ -12847,7 +12870,7 @@
         "nameZh": "保姆曼波",
         "nameEn": "Alomomola",
         "cost": 2,
-        "effect": "固有；保留；回复9点HP且溢出回复转为格挡，获得8点保留格挡，下回合开始回复6点HP。",
+        "effect": "固有；保留；回复8点HP且溢出回复转为格挡，获得8点保留格挡，下回合开始回复6点HP。",
         "color": "Green",
         "bst": 470,
         "secondaryType": null
@@ -12916,7 +12939,7 @@
         "nameZh": "种子铁球",
         "nameEn": "Ferroseed",
         "cost": 2,
-        "effect": "获得6点格挡与3层尖刺；每当你获得格挡时，本回合额外获得2层尖刺；回合末保留至多6点格挡。",
+        "effect": "获得6点格挡与3层尖刺；每当你获得格挡时，本回合额外获得1层尖刺；回合末保留至多6点格挡。",
         "color": "Gray",
         "bst": 305,
         "secondaryType": "Steel"
@@ -12927,7 +12950,7 @@
         "nameZh": "坚果哑铃",
         "nameEn": "Ferrothorn",
         "cost": 2,
-        "effect": "获得9点格挡与4层尖刺；每当你获得格挡时，本回合额外获得3层尖刺；每层尖刺造成伤害时获得2点格挡；回合末保留至多8点格挡。",
+        "effect": "获得9点格挡与4层尖刺；每当你获得格挡时，本回合额外获得2层尖刺；每层尖刺造成伤害时获得2点格挡；回合末保留至多8点格挡。",
         "color": "Green",
         "bst": 489,
         "secondaryType": "Steel"
@@ -12978,7 +13001,7 @@
         "nameZh": "齿轮怪",
         "nameEn": "Klinklang",
         "cost": 1,
-        "effect": "每当你切换剑盾姿态时，抽1张牌并获得3点格挡。",
+        "effect": "切入剑姿态时，抽1张牌。切入盾姿态时，获得2点格挡。",
         "color": "Blue",
         "bst": 520,
         "secondaryType": null
@@ -13097,7 +13120,7 @@
         "nameZh": "烛光灵",
         "nameEn": "Litwick",
         "cost": 1,
-        "effect": "每当你消耗1张牌时，对随机敌人施加2层灼伤。",
+        "effect": "每当你消耗1张牌时，对随机敌人施加1层灼伤。",
         "color": "Gray",
         "bst": 275,
         "secondaryType": "Ghost"
@@ -13108,7 +13131,7 @@
         "nameZh": "灯火幽灵",
         "nameEn": "Lampent",
         "cost": 1,
-        "effect": "每当你消耗1张牌时，对所有敌人施加2层灼伤。",
+        "effect": "每当你消耗1张牌时，对所有敌人施加1层灼伤。",
         "color": "Green",
         "bst": 370,
         "secondaryType": "Ghost"
@@ -13119,7 +13142,7 @@
         "nameZh": "水晶灯火灵",
         "nameEn": "Chandelure",
         "cost": 1,
-        "effect": "每当你消耗1张牌时，对所有敌人施加3层灼伤并回复2点HP。",
+        "effect": "每当你消耗1张牌时，对所有敌人施加1层灼伤并回复2点HP。",
         "color": "Blue",
         "bst": 520,
         "secondaryType": "Ghost"
@@ -13240,7 +13263,7 @@
         "nameZh": "几何雪花",
         "nameEn": "Cryogonal",
         "cost": 1,
-        "effect": "获得8点格挡，开启2回合极光幕；雪天下抽2张牌。",
+        "effect": "获得7点格挡，开启2回合极光幕；雪天下抽2张牌。",
         "color": "Blue",
         "bst": 515,
         "secondaryType": null
@@ -13276,7 +13299,7 @@
         "nameZh": "敏捷虫",
         "nameEn": "Accelgor",
         "cost": 0,
-        "effect": "抽1张牌，将1张0费小虫突袭加入手牌；本回合每打过3张牌，获得4点蓄势。",
+        "effect": "抽1张牌，将1张0费小虫突袭加入手牌；本回合每打过3张牌，获得3点蓄势。",
         "color": "Green",
         "bst": 495,
         "secondaryType": null
@@ -13334,7 +13357,7 @@
         "nameZh": "伽勒尔泥巴鱼",
         "nameEn": "Galarian Stunfisk",
         "cost": 1,
-        "effect": "获得10点保留格挡，摧毁所有敌人的格挡并对所有敌人施加2层易伤。",
+        "effect": "获得9点保留格挡，摧毁所有敌人的格挡并对所有敌人施加2层易伤。",
         "color": "Green",
         "bst": 471,
         "secondaryType": "Steel"
@@ -13362,7 +13385,7 @@
         "nameZh": "功夫鼬",
         "nameEn": "Mienfoo",
         "cost": 0,
-        "effect": "获得1点格挡，抽1张牌，回复1点生命，获得2点蓄势。",
+        "effect": "获得1点格挡，回复1点生命，获得2点蓄势。",
         "color": "Gray",
         "bst": 350,
         "secondaryType": null
@@ -13400,7 +13423,7 @@
         "nameZh": "赤面龙",
         "nameEn": "Druddigon",
         "cost": 2,
-        "effect": "获得6层尖刺；每当你打出2费以上牌时获得2层尖刺；你的尖刺伤害额外附加自身当前力量值。",
+        "effect": "获得5层尖刺；每当你打出2费以上牌时获得2层尖刺；你的尖刺伤害额外附加自身当前力量值。",
         "color": "Green",
         "bst": 485,
         "secondaryType": null
@@ -13428,7 +13451,7 @@
         "nameZh": "泥偶小人",
         "nameEn": "Golett",
         "cost": "X",
-        "effect": "对所有敌人造成6点伤害X次，消耗手牌中至多X张牌，本回合每消耗1张牌额外+3伤。\n被消耗时：获得1点能量。",
+        "effect": "对所有敌人造成5点伤害X次，消耗手牌中至多X张牌，本回合每消耗1张牌额外+3伤。\n被消耗时：获得1点能量。",
         "color": "Gray",
         "bst": 303,
         "secondaryType": "Ground"
@@ -13439,7 +13462,7 @@
         "nameZh": "泥偶巨人",
         "nameEn": "Golurk",
         "cost": "X",
-        "effect": "对所有敌人造成6点伤害X次，消耗手牌中至多X张牌，本回合每消耗1张牌额外+3伤并获得2点格挡。\n被消耗时：获得1点能量与6点格挡。",
+        "effect": "对所有敌人造成5点伤害X次，消耗手牌中至多X张牌，本回合每消耗1张牌额外+3伤并获得2点格挡。\n被消耗时：获得1点能量与6点格挡。",
         "color": "Green",
         "bst": 483,
         "secondaryType": "Ground"
@@ -13467,7 +13490,7 @@
         "nameZh": "驹刀小兵",
         "nameEn": "Pawniard",
         "cost": 1,
-        "effect": "弃牌堆每有1张牌，你的攻击伤害+1。",
+        "effect": "弃牌堆每有3张牌，你的攻击伤害+1。",
         "color": "Gray",
         "bst": 340,
         "secondaryType": "Steel"
@@ -13478,7 +13501,7 @@
         "nameZh": "劈斩司令",
         "nameEn": "Bisharp",
         "cost": 1,
-        "effect": "弃牌堆与消耗堆每有1张牌，你的攻击伤害+2。",
+        "effect": "弃牌堆每有2张牌，你的攻击伤害+2。",
         "color": "Green",
         "bst": 490,
         "secondaryType": "Steel"
@@ -13489,7 +13512,7 @@
         "nameZh": "仆刀将军",
         "nameEn": "Kingambit",
         "cost": 1,
-        "effect": "弃牌堆与消耗堆每有1张牌，你的攻击伤害+3。",
+        "effect": "弃牌堆与消耗堆合计每有1张恶属性牌，你的攻击伤害+1。",
         "color": "Blue",
         "bst": 550,
         "secondaryType": "Steel"
@@ -13550,7 +13573,7 @@
         "nameZh": "毛头小鹰",
         "nameEn": "Rufflet",
         "cost": 1,
-        "effect": "造成6点伤害并施加1层易伤，抽1张牌。",
+        "effect": "造成5点伤害并施加1层易伤，抽1张牌。",
         "color": "Gray",
         "bst": 350,
         "secondaryType": "Flying"
@@ -13561,7 +13584,7 @@
         "nameZh": "勇士雄鹰",
         "nameEn": "Braviary",
         "cost": 1,
-        "effect": "恒定克制造成8点伤害并施加1层易伤，获得1层滞空与1点力量。",
+        "effect": "恒定克制造成7点伤害并施加1层易伤，获得1层滞空与1点力量。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": "Flying"
@@ -13589,7 +13612,7 @@
         "nameZh": "秃鹰丫头",
         "nameEn": "Vullaby",
         "cost": 1,
-        "effect": "消耗；获得4点格挡，弃置所有其他手牌并抽等量牌，每弃1张牌额外获得3点格挡。",
+        "effect": "消耗；获得4点格挡，弃置所有其他手牌并抽等量牌，每弃1张牌额外获得2点格挡。",
         "color": "Green",
         "bst": 370,
         "secondaryType": "Flying"
@@ -13600,7 +13623,7 @@
         "nameZh": "秃鹰娜",
         "nameEn": "Mandibuzz",
         "cost": 1,
-        "effect": "获得4点格挡，弃置所有其他手牌并抽等量牌，每弃1张牌额外获得3点格挡。",
+        "effect": "获得4点格挡，弃置所有其他手牌并抽等量牌，每弃1张牌额外获得2点格挡。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": "Flying"
@@ -13627,7 +13650,7 @@
         "nameZh": "熔蚁兽",
         "nameEn": "Heatmor",
         "cost": 1,
-        "effect": "摧毁目标全部格挡，造成5点伤害并施加1层灼伤，将摧毁格挡值的一半转化为目标的灼伤层数；若击杀目标则回复4点HP。",
+        "effect": "摧毁目标全部格挡，造成5点伤害并施加1层灼伤，将摧毁格挡值的一半转化为目标的灼伤层数；若成功破盾则回复4点HP。",
         "color": "Green",
         "bst": 484,
         "secondaryType": null
@@ -13656,7 +13679,7 @@
         "nameZh": "铁蚁",
         "nameEn": "Durant",
         "cost": 1,
-        "effect": "造成3点伤害2次，获得2点格挡，将1张0费小虫突袭加入手牌。",
+        "effect": "造成2点伤害2次，获得2点格挡。选择一项：立即将1张0费小虫突袭加入手牌，或在下回合正常抽牌后将2张0费小虫突袭加入手牌。",
         "color": "Green",
         "bst": 484,
         "secondaryType": "Bug"
@@ -13685,7 +13708,7 @@
         "nameZh": "单首龙",
         "nameEn": "Deino",
         "cost": 3,
-        "effect": "狡猾；造成12点伤害；本回合每弃过1张牌，本牌费用-1。",
+        "effect": "狡猾；造成10点伤害；本回合每弃过1张牌，本牌费用-1。",
         "color": "Gray",
         "bst": 300,
         "secondaryType": "Dragon"
@@ -13696,7 +13719,7 @@
         "nameZh": "双首暴龙",
         "nameEn": "Zweilous",
         "cost": 3,
-        "effect": "狡猾；造成9点伤害2次；本回合每弃过1张牌，本牌费用-1。",
+        "effect": "狡猾；造成7点伤害2次；本回合每弃过1张牌，本牌费用-1。",
         "color": "Green",
         "bst": 420,
         "secondaryType": "Dragon"
@@ -13707,7 +13730,7 @@
         "nameZh": "三首恶龙",
         "nameEn": "Hydreigon",
         "cost": 3,
-        "effect": "狡猾；对所有敌人造成8点伤害3次；本回合每弃过1张牌，本牌费用-1且攻击次数+1。",
+        "effect": "狡猾；对所有敌人造成7点伤害3次；本回合每弃过1张牌，本牌费用-1且攻击次数+1。",
         "color": "Blue",
         "bst": 600,
         "secondaryType": "Dragon"
@@ -13736,7 +13759,7 @@
         "nameZh": "燃烧虫",
         "nameEn": "Larvesta",
         "cost": 2,
-        "effect": "每回合开始将1张0费火鳞加入手牌；每打出4张牌，获得1点力量。",
+        "effect": "每回合开始将1张0费火鳞加入手牌；每打出5张牌，获得1点力量。",
         "color": "Green",
         "bst": 360,
         "secondaryType": "Bug"
@@ -13747,7 +13770,7 @@
         "nameZh": "火神蛾",
         "nameEn": "Volcarona",
         "cost": 2,
-        "effect": "每回合开始将1张0费火鳞加入手牌；每打出4张牌，获得1点力量与1点敏捷。",
+        "effect": "每回合开始将1张0费火鳞加入手牌；每打出5张牌，获得1点力量与1点敏捷。",
         "color": "Blue",
         "bst": 550,
         "secondaryType": "Bug"
@@ -14092,7 +14115,7 @@
         "nameZh": "酋雷姆",
         "nameEn": "Kyurem",
         "cost": 2,
-        "effect": "打出时立即触发并每回合开始时对所有敌人造成16点伤害并施加3层冻伤；雪天或极光幕下费用各减1。",
+        "effect": "打出时和此后每回合开始时，对所有敌人造成16点伤害并施加3层冻伤；雪天与极光幕各使本牌费用-1。",
         "color": "Gold",
         "bst": 660,
         "secondaryType": "Dragon"
@@ -14222,7 +14245,7 @@
         "nameZh": "哈力栗",
         "nameEn": "Chespin",
         "cost": 1,
-        "effect": "获得7点格挡、1层防弹与2层尖刺。",
+        "effect": "获得7点格挡、1层防弹与1层尖刺。",
         "color": "Gray",
         "bst": 313,
         "secondaryType": null
@@ -14233,7 +14256,7 @@
         "nameZh": "胖胖哈力",
         "nameEn": "Quilladin",
         "cost": 1,
-        "effect": "获得9点格挡、2层防弹与3层尖刺。",
+        "effect": "获得9点格挡、2层防弹与2层尖刺。",
         "color": "Green",
         "bst": 405,
         "secondaryType": null
@@ -14244,7 +14267,7 @@
         "nameZh": "布里卡隆",
         "nameEn": "Chesnaught",
         "cost": 1,
-        "effect": "获得8点格挡、2层防弹与4层尖刺；对目标造成8点伤害，每有1层尖刺额外造成目标0.5%最大生命值的无视格挡伤害。",
+        "effect": "获得9点格挡、2层防弹与3层尖刺；对目标造成8点伤害，每有1层尖刺额外造成目标0.5%最大生命值的无视格挡伤害。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": "Fighting"
@@ -14313,7 +14336,9 @@
       "water",
       "dark"
     ],
-    "keywords": [],
+    "keywords": [
+      "狡猾"
+    ],
     "exhaust": false,
     "stages": [
       {
@@ -14344,7 +14369,7 @@
         "nameZh": "甲贺忍蛙",
         "nameEn": "Greninja",
         "cost": 1,
-        "effect": "造成4点伤害4次，抽2张牌。",
+        "effect": "狡猾；造成4点伤害4次，抽2张牌。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": "Dark"
@@ -14373,7 +14398,7 @@
         "nameZh": "掘掘兔",
         "nameEn": "Bunnelby",
         "cost": 1,
-        "effect": "造成8点伤害并获得2点力量。",
+        "effect": "造成8点伤害并获得1点力量。",
         "color": "Gray",
         "bst": 237,
         "secondaryType": null
@@ -14384,7 +14409,7 @@
         "nameZh": "掘地兔",
         "nameEn": "Diggersby",
         "cost": 1,
-        "effect": "获得2点力量，造成8点伤害，力量双倍生效；下回合开始时对所有敌人造成8点伤害。",
+        "effect": "获得1点力量，造成8点伤害，力量双倍生效；下回合开始时对所有敌人造成8点伤害。",
         "color": "Green",
         "bst": 423,
         "secondaryType": "Normal"
@@ -14476,7 +14501,7 @@
         "nameZh": "粉蝶蛹",
         "nameEn": "Spewpa",
         "cost": 1,
-        "effect": "获得6点格挡与2层覆甲。",
+        "effect": "获得5点格挡与2层覆甲。",
         "color": "Gray",
         "bst": 213,
         "secondaryType": null
@@ -14487,7 +14512,7 @@
         "nameZh": "彩粉蝶",
         "nameEn": "Vivillon",
         "cost": 1,
-        "effect": "获得6点格挡、2层覆甲与1层滞空，本回合你的0费牌伤害+4。",
+        "effect": "获得5点格挡、2层覆甲与1层滞空，本回合你的0费牌伤害+4。",
         "color": "Green",
         "bst": 411,
         "secondaryType": "Flying"
@@ -14515,7 +14540,7 @@
         "nameZh": "小狮狮",
         "nameEn": "Litleo",
         "cost": 1,
-        "effect": "获得3点格挡并施加1层灼伤，目标每有2层灼伤你获得1点力量。",
+        "effect": "获得3点格挡并施加1层灼伤，目标每有2层灼伤，你获得1点临时力量。",
         "color": "Green",
         "bst": 369,
         "secondaryType": "Normal"
@@ -14526,7 +14551,7 @@
         "nameZh": "火炎狮",
         "nameEn": "Pyroar",
         "cost": 1,
-        "effect": "获得6点格挡并对所有敌人施加1层灼伤，目标每有2层灼伤你获得1点力量。",
+        "effect": "获得6点格挡并对所有敌人施加1层灼伤，所有敌人合计每有2层灼伤，你获得1点临时力量。",
         "color": "Blue",
         "bst": 507,
         "secondaryType": "Normal"
@@ -14603,7 +14628,7 @@
         "nameZh": "花叶蒂·永恒之花",
         "nameEn": "Eternal Flower Floette",
         "cost": 2,
-        "effect": "对所有敌人造成24点伤害，给自己施加2层易伤；下回合开始回复6点HP。",
+        "effect": "对所有敌人造成24点伤害，给自己施加2层易伤；下回合开始回复5点HP。",
         "color": "Blue",
         "bst": 551,
         "secondaryType": null
@@ -14630,7 +14655,7 @@
         "nameZh": "坐骑小羊",
         "nameEn": "Skiddo",
         "cost": 1,
-        "effect": "开启2回合青草场地；获得3点格挡。",
+        "effect": "开启2回合青草场地；获得2点格挡。",
         "color": "Gray",
         "bst": 350,
         "secondaryType": null
@@ -14669,7 +14694,7 @@
         "nameZh": "顽皮熊猫",
         "nameEn": "Pancham",
         "cost": 2,
-        "effect": "破盾并造成15点伤害；自身每有1种正向增益，本牌伤害+5。",
+        "effect": "破盾并造成13点伤害；自身每有1种正向增益，本牌伤害+5。",
         "color": "Gray",
         "bst": 348,
         "secondaryType": null
@@ -14680,7 +14705,7 @@
         "nameZh": "霸道熊猫",
         "nameEn": "Pangoro",
         "cost": 2,
-        "effect": "获得2点力量，破盾并造成18点伤害；自身每有1种正向增益，本牌伤害+7。",
+        "effect": "获得2点力量，破盾并造成16点伤害；自身每有1种正向增益，本牌伤害+7。",
         "color": "Green",
         "bst": 495,
         "secondaryType": "Fighting"
@@ -14708,7 +14733,7 @@
         "nameZh": "多丽米亚",
         "nameEn": "Furfrou",
         "cost": 1,
-        "effect": "每回合开始获得3点格挡；每当清除自身负面状态时，获得3点格挡并抽1张牌。",
+        "effect": "每回合开始获得2点格挡；每当清除自身负面状态时，获得3点格挡并抽1张牌。",
         "color": "Green",
         "bst": 472,
         "secondaryType": null
@@ -14750,7 +14775,7 @@
         "nameZh": "超能妙喵（雄性的样子）",
         "nameEn": "Meowstic (Male)",
         "cost": 1,
-        "effect": "获得8点格挡并抽1张牌，将手牌中1张牌置于抽牌堆顶并使其本场战斗费用-1，使抽牌堆顶1张牌获得1次性预知梦。",
+        "effect": "获得7点格挡并抽1张牌，将手牌中1张牌置于抽牌堆顶并使其本场战斗费用-1，使抽牌堆顶1张牌获得1次性预知梦。",
         "color": "Green",
         "bst": 466,
         "secondaryType": null
@@ -14795,7 +14820,7 @@
         "nameZh": "双剑鞘",
         "nameEn": "Doublade",
         "cost": 1,
-        "effect": "若当前处于盾姿态，则切换至剑姿态，获得3点力量并造成8点伤害；若当前处于剑姿态或未进入姿态，则切换至盾姿态，获得10点格挡并消耗1张手牌。",
+        "effect": "若当前处于盾姿态，则切换至剑姿态，获得3点力量并造成8点伤害；若当前处于剑姿态或未进入姿态，则切换至盾姿态，获得8点格挡并消耗1张手牌。",
         "color": "Green",
         "bst": 448,
         "secondaryType": "Steel"
@@ -14806,7 +14831,7 @@
         "nameZh": "坚盾剑怪（盾姿态）",
         "nameEn": "Aegislash (Shield Forme)",
         "cost": 1,
-        "effect": "获得15点保留格挡，对所有敌人施加2层虚弱；战斗中随剑/盾姿态自动切换形态。",
+        "effect": "获得13点保留格挡，对所有敌人施加2层虚弱；战斗中随剑/盾姿态自动切换形态。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": "Steel"
@@ -14911,7 +14936,7 @@
         "nameZh": "好啦鱿",
         "nameEn": "Inkay",
         "cost": 1,
-        "effect": "获得6点格挡；清除目标全部正向力量，并对其施加等量虚弱。",
+        "effect": "获得5点格挡；清除目标全部正向力量，并对其施加等量虚弱。",
         "color": "Gray",
         "bst": 288,
         "secondaryType": "Psychic"
@@ -14922,7 +14947,7 @@
         "nameZh": "乌贼王",
         "nameEn": "Malamar",
         "cost": 1,
-        "effect": "获得8点格挡；清除目标全部正向力量并施加等量虚弱与易伤；净化自身负面，每净化1种获得1点力量。",
+        "effect": "获得7点格挡；清除目标全部正向力量并施加等量虚弱与易伤；净化自身负面，每净化1种获得1点力量。",
         "color": "Green",
         "bst": 482,
         "secondaryType": "Psychic"
@@ -14991,7 +15016,7 @@
         "nameZh": "垃垃藻",
         "nameEn": "Skrelp",
         "cost": 1,
-        "effect": "获得5点格挡，对目标施加3层中毒，将1张0费「毒液」加入手牌。",
+        "effect": "获得3点格挡，对目标施加3层中毒，将1张0费「毒液」加入手牌。",
         "color": "Gray",
         "bst": 320,
         "secondaryType": "Poison"
@@ -15002,7 +15027,7 @@
         "nameZh": "毒藻龙",
         "nameEn": "Dragalge",
         "cost": 1,
-        "effect": "获得5点格挡，对所有敌人施加3层中毒，将1张0费「毒液」加入手牌；消耗手牌中所有「毒液」，每消耗1张便对所有敌人追加3层中毒并立即触发1次中毒结算。",
+        "effect": "获得3点格挡，对所有敌人施加3层中毒，将1张0费「毒液」加入手牌；消耗手牌中所有「毒液」，每消耗1张便对所有敌人追加3层中毒并立即触发1次中毒结算。",
         "color": "Green",
         "bst": 494,
         "secondaryType": "Dragon"
@@ -15027,7 +15052,7 @@
         "nameZh": "铁臂枪虾",
         "nameEn": "Clauncher",
         "cost": "X",
-        "effect": "造成5点伤害X次，雨天下X+1。",
+        "effect": "造成4点伤害X次，雨天下额外命中1次。",
         "color": "Gray",
         "bst": 330,
         "secondaryType": null
@@ -15038,7 +15063,7 @@
         "nameZh": "钢炮臂虾",
         "nameEn": "Clawitzer",
         "cost": "X",
-        "effect": "造成7点伤害X次，雨天下X+1；下回合开始获得X点能量并回复X点HP。",
+        "effect": "造成6点伤害X次，雨天下额外命中1次；回复X点HP，下回合开始时获得1点能量。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": null
@@ -15056,8 +15081,7 @@
       "normal"
     ],
     "keywords": [
-      "电磁炮",
-      "蓄能"
+      "电气场地"
     ],
     "exhaust": false,
     "stages": [
@@ -15078,7 +15102,7 @@
         "nameZh": "光电伞蜥",
         "nameEn": "Heliolisk",
         "cost": 1,
-        "effect": "获得4点格挡，抽2张牌；若处于电气场地，将1张0费充电加入手牌。",
+        "effect": "获得4点格挡，抽2张牌；电气场地下本牌费用为0。",
         "color": "Green",
         "bst": 481,
         "secondaryType": "Normal"
@@ -15149,7 +15173,7 @@
         "nameZh": "冰雪龙",
         "nameEn": "Amaura",
         "cost": 1,
-        "effect": "开启2回合雪天与1回合极光幕，获得2点格挡，对所有敌人施加1层冻伤。",
+        "effect": "开启2回合雪天与1回合极光幕，获得1点格挡，对所有敌人施加1层冻伤。",
         "color": "Green",
         "bst": 362,
         "secondaryType": "Ice"
@@ -15160,7 +15184,7 @@
         "nameZh": "冰雪巨龙",
         "nameEn": "Aurorus",
         "cost": 1,
-        "effect": "开启2回合雪天与1回合极光幕，获得3点格挡，对所有敌人施加2层冻伤，将1张0费碎岩晶加入手牌。",
+        "effect": "开启2回合雪天与1回合极光幕，获得2点格挡，对所有敌人施加2层冻伤，将1张0费碎岩晶加入手牌。",
         "color": "Blue",
         "bst": 521,
         "secondaryType": "Ice"
@@ -15189,7 +15213,7 @@
         "nameZh": "摔角鹰人",
         "nameEn": "Hawlucha",
         "cost": 1,
-        "effect": "造成6点伤害并获得1层滞空；若已处于滞空，改为无视格挡、伤害翻倍并获得4点蓄势。",
+        "effect": "造成5点伤害并获得1层滞空；若已处于滞空，改为无视格挡、伤害翻倍并获得4点蓄势。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": "Flying"
@@ -15249,7 +15273,7 @@
         "nameZh": "小碎钻",
         "nameEn": "Carbink",
         "cost": 1,
-        "effect": "获得9点格挡；若处于沙暴下，将1张0费碎岩晶加入手牌并获得1点敏捷。",
+        "effect": "获得7点格挡；若处于沙暴下，将1张0费碎岩晶加入手牌并获得1点敏捷。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": "Fairy"
@@ -15302,7 +15326,7 @@
         "nameZh": "黏美龙",
         "nameEn": "Goodra",
         "cost": 2,
-        "effect": "消耗；\n开启永久雨天，回复12点HP，本局游戏最大HP永久+2。",
+        "effect": "消耗；\n开启永久雨天，回复12点HP，本局游戏最大HP永久+2，野生遭遇战中获得的最大HP在战斗结束时回退。",
         "color": "Blue",
         "bst": 600,
         "secondaryType": null
@@ -15331,7 +15355,7 @@
         "nameZh": "钥圈儿",
         "nameEn": "Klefki",
         "cost": 0,
-        "effect": "对目标施加1层虚弱，获得3点格挡与1层聚气。",
+        "effect": "对目标施加1层虚弱，获得2点格挡与1层聚气。",
         "color": "Green",
         "bst": 470,
         "secondaryType": "Fairy"
@@ -15372,7 +15396,7 @@
         "nameZh": "朽木妖",
         "nameEn": "Trevenant",
         "cost": 1,
-        "effect": "对所有敌人施加1层寄生；从消耗堆招魂1张牌加入手牌并使其本回合费用-1；回复2点HP。",
+        "effect": "消耗；对所有敌人施加1层寄生；从消耗堆招魂1张牌加入手牌并使其本回合费用-1（宝可梦目标仅限非此进化链）；回复1点HP。",
         "color": "Green",
         "bst": 474,
         "secondaryType": "Ghost"
@@ -15453,7 +15477,7 @@
         "nameZh": "冰岩怪",
         "nameEn": "Avalugg",
         "cost": 1,
-        "effect": "获得9点保留格挡，将2张0费冰砾加入手牌。",
+        "effect": "获得7点保留格挡，将2张0费冰砾加入手牌。",
         "color": "Blue",
         "bst": 514,
         "secondaryType": null
@@ -15580,7 +15604,7 @@
         "nameZh": "基格尔德（10%形态）",
         "nameEn": "Zygarde (10% Forme)",
         "cost": 1,
-        "effect": "每当你打出攻击牌时，对随机敌人造成6点伤害并获得4点格挡。",
+        "effect": "每当你打出攻击牌时，对随机敌人造成6点伤害并获得3点格挡。",
         "color": "Purple",
         "bst": 486,
         "secondaryType": "Ground"
@@ -15591,7 +15615,7 @@
         "nameZh": "基格尔德（50%形态）",
         "nameEn": "Zygarde (50% Forme)",
         "cost": 2,
-        "effect": "每当你打出2费及以上牌时，获得7点格挡并对所有敌人造成7点伤害。循环倒计时3：净化自身全部负面状态，回复15点HP，溢出转为保留格挡，并获得3点力量与3点敏捷。自身HP降至50%或以下时立即触发一次并变为完全体。",
+        "effect": "每当你打出2费及以上牌时，获得7点格挡并对所有敌人造成7点伤害。循环倒计时3：净化自身全部负面状态，回复10点HP，溢出转为保留格挡，并获得2点力量与2点敏捷。自身HP降至50%或以下时立即触发一次并变为完全体。",
         "color": "Gold",
         "bst": 600,
         "secondaryType": "Ground"
@@ -15743,7 +15767,7 @@
         "nameZh": "木木枭",
         "nameEn": "Rowlet",
         "cost": 1,
-        "effect": "造成7点伤害并施加3层寄生，获得1层滞空。",
+        "effect": "造成6点伤害并施加3层寄生，获得1层滞空。",
         "color": "Gray",
         "bst": 320,
         "secondaryType": "Flying"
@@ -15754,7 +15778,7 @@
         "nameZh": "投羽枭",
         "nameEn": "Dartrix",
         "cost": 1,
-        "effect": "无视格挡造成10点伤害并施加4层寄生，获得1层滞空。",
+        "effect": "无视格挡造成9点伤害并施加4层寄生，获得1层滞空。",
         "color": "Green",
         "bst": 420,
         "secondaryType": "Flying"
@@ -15765,7 +15789,7 @@
         "nameZh": "狙射树枭",
         "nameEn": "Decidueye",
         "cost": 1,
-        "effect": "无视格挡造成10点伤害并施加等量厄运，从弃牌堆或消耗堆招魂2张牌加入手牌并使其本回合费用为0。",
+        "effect": "无视格挡造成9点伤害并施加等量厄运，从弃牌堆或消耗堆招魂2张牌加入手牌。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": "Ghost"
@@ -15908,7 +15932,7 @@
         "nameZh": "喇叭啄鸟",
         "nameEn": "Trumbeak",
         "cost": 1,
-        "effect": "造成4点伤害3次，获得1层滞空与1层本回合临时连击。",
+        "effect": "造成2点伤害3次，获得1层滞空与1层本回合临时连击。",
         "color": "Gray",
         "bst": 355,
         "secondaryType": "Normal"
@@ -15919,7 +15943,7 @@
         "nameZh": "铳嘴大鸟",
         "nameEn": "Toucannon",
         "cost": 1,
-        "effect": "造成4点伤害4次，获得1层滞空与2层本回合临时连击。",
+        "effect": "造成2点伤害4次，获得1层滞空与2层本回合临时连击。",
         "color": "Green",
         "bst": 485,
         "secondaryType": "Normal"
@@ -16139,7 +16163,7 @@
         "nameZh": "花舞鸟（呼拉呼拉风格）",
         "nameEn": "Oricorio (Pa'u Style)",
         "cost": 1,
-        "effect": "百变舞步；令上一张打出的攻击牌再生效一次；该攻击牌的每段攻击预见1；获得1层滞空；消耗。",
+        "effect": "百变舞步；令上一张打出的攻击牌再生效一次；该攻击牌的每段攻击预见1；打出本牌时获得1层滞空；消耗。",
         "color": "Green",
         "bst": 476,
         "secondaryType": "Psychic"
@@ -16169,7 +16193,7 @@
         "nameZh": "花舞鸟（轻盈轻盈风格）",
         "nameEn": "Oricorio (Sensu Style)",
         "cost": 1,
-        "effect": "百变舞步；令上一张打出的攻击牌再生效一次；该攻击牌的每段攻击施加1层易伤；获得1层滞空；消耗。",
+        "effect": "百变舞步；令上一张打出的攻击牌再生效一次；该攻击牌的每段攻击施加1层易伤；打出本牌时获得1层滞空；消耗。",
         "color": "Green",
         "bst": 476,
         "secondaryType": "Ghost"
@@ -16208,7 +16232,7 @@
         "nameZh": "蝶结萌虻",
         "nameEn": "Ribombee",
         "cost": 0,
-        "effect": "铺设1回合黏黏网；下回合开始回复4点HP、获得4点格挡并抽1张牌。",
+        "effect": "铺设1回合黏黏网；下回合开始回复3点HP、获得4点格挡并抽1张牌。",
         "color": "Green",
         "bst": 464,
         "secondaryType": "Fairy"
@@ -16305,7 +16329,7 @@
         "nameZh": "好坏星",
         "nameEn": "Mareanie",
         "cost": 1,
-        "effect": "获得3层尖刺；你的攻击对中毒目标恒定克制且伤害提升30%；你的尖刺对中毒目标伤害提升30%。",
+        "effect": "获得2层尖刺；你的攻击对中毒目标恒定克制且伤害提升30%；你的尖刺对中毒目标伤害提升30%。",
         "color": "Gray",
         "bst": 305,
         "secondaryType": "Poison"
@@ -16316,7 +16340,7 @@
         "nameZh": "超坏星",
         "nameEn": "Toxapex",
         "cost": 2,
-        "effect": "获得4层尖刺；每回合结束保留格挡转为普通格挡时，获得等量尖刺；你的攻击对中毒目标恒定克制且伤害提升40%；你的尖刺对中毒目标伤害翻倍。",
+        "effect": "获得3层尖刺；每回合结束保留格挡转为普通格挡时，每转化3点格挡获得1层尖刺；你的攻击对中毒目标恒定克制且伤害提升40%；你的尖刺对中毒目标伤害翻倍。",
         "color": "Green",
         "bst": 495,
         "secondaryType": "Poison"
@@ -16344,7 +16368,7 @@
         "nameZh": "泥驴仔",
         "nameEn": "Mudbray",
         "cost": 1,
-        "effect": "每当你受到攻击时，获得4点格挡与1层覆甲。",
+        "effect": "每当你受到攻击时，获得3点格挡与1层覆甲。",
         "color": "Green",
         "bst": 385,
         "secondaryType": null
@@ -16355,7 +16379,7 @@
         "nameZh": "重泥挽马",
         "nameEn": "Mudsdale",
         "cost": 1,
-        "effect": "每当你受到攻击时，获得4点格挡与1层覆甲；下回合开始时对所有敌人造成3点伤害。",
+        "effect": "每当你受到攻击时，获得3点格挡与1层覆甲，并在下回合开始时对所有敌人造成3点伤害。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": null
@@ -16383,7 +16407,7 @@
         "nameZh": "滴蛛",
         "nameEn": "Dewpider",
         "cost": 1,
-        "effect": "每回合开始将1张0费小虫突袭加入手牌；你每回合打出的第1张水系攻击牌伤害提升50%。",
+        "effect": "每回合开始将1张0费小虫突袭加入手牌；你每回合打出的第1张水系攻击牌伤害提升30%。",
         "color": "Gray",
         "bst": 269,
         "secondaryType": "Bug"
@@ -16394,7 +16418,7 @@
         "nameZh": "滴蛛霸",
         "nameEn": "Araquanid",
         "cost": 1,
-        "effect": "每回合开始将1张0费小虫突袭与1张0费水流喷射加入手牌；你每回合打出的前3张水系攻击牌伤害提升50%。",
+        "effect": "每回合开始将1张0费小虫突袭与1张0费水流喷射加入手牌；你每回合打出的前3张水系攻击牌伤害提升30%。",
         "color": "Green",
         "bst": 454,
         "secondaryType": "Bug"
@@ -16422,7 +16446,7 @@
         "nameZh": "伪螳草",
         "nameEn": "Fomantis",
         "cost": 1,
-        "effect": "造成5点伤害并回复2点生命；自身每有1层负面状态，获得2点蓄势。",
+        "effect": "造成5点伤害并回复1点生命；自身每有1层负面状态，获得2点蓄势。",
         "color": "Gray",
         "bst": 250,
         "secondaryType": null
@@ -16433,7 +16457,7 @@
         "nameZh": "兰螳花",
         "nameEn": "Lurantis",
         "cost": 1,
-        "effect": "造成7点伤害并回复3点生命；自身每有1层负面状态，获得3点蓄势，并使打出的下一张攻击牌无视自身虚弱。",
+        "effect": "造成7点伤害并回复2点生命；自身每有1层负面状态，获得3点蓄势，并使打出的下一张攻击牌无视自身虚弱。",
         "color": "Green",
         "bst": 480,
         "secondaryType": null
@@ -16472,7 +16496,7 @@
         "nameZh": "灯罩夜菇",
         "nameEn": "Shiinotic",
         "cost": 1,
-        "effect": "消耗；永久使目标力量-2，按目标当前攻击力回复自身HP，最低回复4点，并施加1层寄生。",
+        "effect": "消耗；永久使目标力量-2，按目标当前攻击力回复自身HP，最低回复3点，并施加1层寄生。",
         "color": "Green",
         "bst": 405,
         "secondaryType": "Fairy"
@@ -16541,7 +16565,7 @@
         "nameZh": "童偶熊",
         "nameEn": "Stufful",
         "cost": 2,
-        "effect": "获得12点格挡与1点力量。",
+        "effect": "获得11点格挡与1点力量。",
         "color": "Gray",
         "bst": 340,
         "secondaryType": "Normal"
@@ -16552,7 +16576,7 @@
         "nameZh": "穿着熊",
         "nameEn": "Bewear",
         "cost": 2,
-        "effect": "获得14点格挡与1点力量；本回合每次受击额外获得1点力量并反伤5点。",
+        "effect": "获得13点格挡与1点力量；本回合每次受击额外获得1点力量并反伤5点。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": "Normal"
@@ -16576,7 +16600,7 @@
         "dexId": 761,
         "nameZh": "甜竹竹",
         "nameEn": "Bounsweet",
-        "cost": 0,
+        "cost": 1,
         "effect": "获得3点格挡，回复2点HP。",
         "color": "Gray",
         "bst": 210,
@@ -16587,7 +16611,7 @@
         "dexId": 762,
         "nameZh": "甜舞妮",
         "nameEn": "Steenee",
-        "cost": 0,
+        "cost": 1,
         "effect": "获得4点格挡，回复3点HP。",
         "color": "Gray",
         "bst": 290,
@@ -16626,7 +16650,7 @@
         "nameZh": "花疗环环",
         "nameEn": "Comfey",
         "cost": 1,
-        "effect": "获得6点格挡，立即结算一次已挂起的全部下回合许愿效果且不消耗原定触发，下回合开始抽1张牌；消耗。",
+        "effect": "获得5点格挡，立即结算一次已挂起的全部下回合许愿效果且不消耗原定触发，下回合开始抽1张牌；消耗。",
         "color": "Green",
         "bst": 485,
         "secondaryType": null
@@ -16684,7 +16708,7 @@
         "nameZh": "投掷猴",
         "nameEn": "Passimian",
         "cost": 0,
-        "effect": "消耗；抽1张牌，获得1点能量与2层聚气；若力量≥2，再抽1张牌。",
+        "effect": "消耗；抽1张牌，获得1层聚气；若力量≥2，再抽1张牌。",
         "color": "Green",
         "bst": 490,
         "secondaryType": null
@@ -16711,7 +16735,7 @@
         "nameZh": "胆小虫",
         "nameEn": "Wimpod",
         "cost": 0,
-        "effect": "造成6点伤害，获得2点格挡；若此牌为本回合打出的第1张牌，抽1张牌并获得1点能量。",
+        "effect": "造成6点伤害，获得2点格挡。",
         "color": "Gray",
         "bst": 230,
         "secondaryType": "Bug"
@@ -16722,7 +16746,7 @@
         "nameZh": "具甲武者",
         "nameEn": "Golisopod",
         "cost": 0,
-        "effect": "造成9点伤害，获得4点格挡；若此牌为本回合打出的第1张牌，抽1张牌，获得1点能量并使目标本回合浸水。",
+        "effect": "造成9点伤害，获得4点格挡；若此牌为本回合打出的第1张牌，抽1张牌并使目标本回合浸水。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": "Bug"
@@ -16762,7 +16786,7 @@
         "nameZh": "噬沙堡爷",
         "nameEn": "Palossand",
         "cost": 2,
-        "effect": "每回合结束时保留至多10点格挡；每当你消耗1张牌时获得2点格挡并对所有敌人造成2点伤害。",
+        "effect": "每回合结束时保留至多10点格挡；每当你消耗1张牌时获得2点格挡并对所有敌人造成1点伤害。",
         "color": "Green",
         "bst": 480,
         "secondaryType": "Ground"
@@ -16787,7 +16811,7 @@
         "nameZh": "拳海参",
         "nameEn": "Pyukumuku",
         "cost": 1,
-        "effect": "获得8点保留格挡；本回合受击时，对攻击者造成等同于你受击前格挡值的伤害。",
+        "effect": "获得7点保留格挡；本回合受击时，对攻击者造成等同于你受击前格挡值的伤害。",
         "color": "Green",
         "bst": 410,
         "secondaryType": null
@@ -16877,7 +16901,7 @@
         "nameZh": "小陨星（流星的样子）",
         "nameEn": "Minior (Meteor Form)",
         "cost": 1,
-        "effect": "获得6点格挡与1点敏捷，每回合开始获得3点格挡；自身HP≤50%时自动破壳切换为核心的样子。",
+        "effect": "获得5点格挡与1点敏捷，每回合开始获得3点格挡；自身HP≤50%时自动破壳切换为核心的样子。",
         "color": "Green",
         "bst": 440,
         "secondaryType": "Flying"
@@ -16962,7 +16986,7 @@
         "nameZh": "托戈德玛尔",
         "nameEn": "Togedemaru",
         "cost": 1,
-        "effect": "获得3层尖刺；每层尖刺造成伤害时为电磁炮蓄能3；每次尖刺造成伤害时对目标施加1层麻痹。",
+        "effect": "获得2层尖刺；每层尖刺造成伤害时为电磁炮蓄能3；每次尖刺造成伤害时对目标施加1层麻痹。",
         "color": "Green",
         "bst": 435,
         "secondaryType": "Steel"
@@ -17022,7 +17046,7 @@
         "nameZh": "磨牙彩皮鱼",
         "nameEn": "Bruxish",
         "cost": 1,
-        "effect": "获得4点格挡与4点蓄势；本回合你打出的下1张攻击牌额外打出1次。",
+        "effect": "获得4点格挡与2点蓄势；本回合你打出的下1张攻击牌额外打出1次。",
         "color": "Green",
         "bst": 475,
         "secondaryType": "Psychic"
@@ -17081,7 +17105,7 @@
         "nameZh": "破破舵轮",
         "nameEn": "Dhelmise",
         "cost": 2,
-        "effect": "虚无；造成17点伤害，施加2层寄生与2层虚弱，使目标本回合力量-3。\n灵界：每回合开始时获得6点格挡并对所有敌人施加2层寄生与1层虚弱。",
+        "effect": "虚无；造成17点伤害，施加2层寄生与2层虚弱，使目标本回合力量-2。\n灵界：每回合开始时获得6点格挡并对所有敌人施加2层寄生与1层虚弱。",
         "color": "Blue",
         "bst": 517,
         "secondaryType": "Ghost"
@@ -17330,7 +17354,7 @@
         "dexId": 793,
         "nameZh": "虚吾伊德",
         "nameEn": "Nihilego",
-        "cost": 1,
+        "cost": 2,
         "effect": "每回合开始铺设2点隐形岩；每当敌人触发隐形岩伤害时，对其施加1层中毒并使你获得2点格挡。\n异兽提升。",
         "color": "Purple",
         "bst": 570,
@@ -17361,7 +17385,7 @@
         "nameZh": "爆肌蚊",
         "nameEn": "Buzzwole",
         "cost": 2,
-        "effect": "每回合开始将2张0费小虫突袭加入手牌；\n每当你使用小虫突袭命中敌人时，回复造成伤害一半的生命。\n异兽提升。",
+        "effect": "每回合开始将2张0费小虫突袭加入手牌；\n每当你使用小虫突袭命中敌人时，回复造成伤害30%的生命。\n异兽提升。",
         "color": "Purple",
         "bst": 570,
         "secondaryType": "Bug"
@@ -17390,7 +17414,7 @@
         "nameZh": "费洛美螂",
         "nameEn": "Pheromosa",
         "cost": 0,
-        "effect": "将消耗牌堆中的所有牌转化为小虫突袭并全部打出；若目标未死亡，失去3点HP。\n异兽提升。",
+        "effect": "将消耗牌堆中的所有牌转化为小虫突袭并全部打出。\n异兽提升。",
         "color": "Purple",
         "bst": 570,
         "secondaryType": "Bug"
@@ -17481,7 +17505,7 @@
         "nameZh": "纸御剑",
         "nameEn": "Kartana",
         "cost": 1,
-        "effect": "造成等同于当前格挡值75%的伤害；本回合每打出过1张攻击牌，重放一次。\n异兽提升。",
+        "effect": "造成等同于当前格挡值60%的伤害；本回合每打出过1张攻击牌，重放一次。\n异兽提升。",
         "color": "Purple",
         "bst": 570,
         "secondaryType": "Steel"
@@ -17510,7 +17534,7 @@
         "nameZh": "恶食大王",
         "nameEn": "Guzzlord",
         "cost": "X",
-        "effect": "造成8点伤害X次并回复造成伤害10%的生命；若击杀目标，最大生命+4并获得2点力量。\n异兽提升。",
+        "effect": "造成8点伤害X次并回复造成伤害10%的生命；每击杀1个目标，本局最大生命+4，本场战斗获得2点力量。\n异兽提升。",
         "color": "Purple",
         "bst": 570,
         "secondaryType": "Dragon"
@@ -17708,7 +17732,7 @@
         "nameZh": "毒贝比",
         "nameEn": "Poipole",
         "cost": 1,
-        "effect": "对所有敌人施加3层中毒，获得1点能量。\n异兽提升。",
+        "effect": "对所有敌人施加3层中毒。\n异兽提升。",
         "color": "Purple",
         "bst": 420,
         "secondaryType": null
@@ -17718,7 +17742,7 @@
         "dexId": 804,
         "nameZh": "四颚针龙",
         "nameEn": "Naganadel",
-        "cost": 1,
+        "cost": 2,
         "effect": "对所有敌人施加5层中毒，获得2点能量与1点力量。\n异兽提升。",
         "color": "Purple",
         "bst": 540,
@@ -17923,7 +17947,7 @@
         "nameZh": "炎兔儿",
         "nameEn": "Scorbunny",
         "cost": 1,
-        "effect": "选择弃置手牌中至多2张牌，每弃置1张将1张0费余烬加入手牌；将1张0费火焰热身加入手牌。",
+        "effect": "选择弃置手牌中至多2张牌，每弃置1张将1张0费余烬加入手牌。",
         "color": "Gray",
         "bst": 310,
         "secondaryType": null
@@ -17934,7 +17958,7 @@
         "nameZh": "腾蹴小将",
         "nameEn": "Raboot",
         "cost": 1,
-        "effect": "选择弃置手牌中至多3张牌，每弃置1张将1张0费余烬加入手牌；将2张0费火焰热身加入手牌，抽1张牌。",
+        "effect": "选择弃置手牌中至多3张牌，每弃置1张将1张0费余烬加入手牌；将1张0费火焰热身加入手牌，抽1张牌。",
         "color": "Green",
         "bst": 420,
         "secondaryType": null
@@ -17945,7 +17969,7 @@
         "nameZh": "闪焰王牌",
         "nameEn": "Cinderace",
         "cost": 1,
-        "effect": "弃置所有手牌并摸等量的牌，先将2张0费火焰热身加入手牌，再每弃置1张将1张0费余烬加入手牌，超出手牌上限的余烬自动对随机敌人打出；本回合造成的伤害恒定打出克制效果。",
+        "effect": "弃置所有手牌并摸等量的牌，先将1张0费火焰热身加入手牌，再每弃置1张将1张0费余烬加入手牌，超出手牌上限的余烬自动对随机敌人打出；本回合造成的伤害恒定打出克制效果。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": null
@@ -17972,7 +17996,7 @@
         "nameZh": "泪眼蜥",
         "nameEn": "Sobble",
         "cost": 1,
-        "effect": "造成6点伤害，获得3点蓄势；本牌不消耗蓄势。",
+        "effect": "造成5点伤害，获得3点蓄势；本牌不消耗蓄势。",
         "color": "Gray",
         "bst": 310,
         "secondaryType": null
@@ -17983,7 +18007,7 @@
         "nameZh": "变涩蜥",
         "nameEn": "Drizzile",
         "cost": 1,
-        "effect": "无视格挡造成7点伤害，获得4点蓄势；本牌不消耗蓄势。",
+        "effect": "无视格挡造成6点伤害，获得4点蓄势；本牌不消耗蓄势。",
         "color": "Green",
         "bst": 420,
         "secondaryType": null
@@ -17994,7 +18018,7 @@
         "nameZh": "千面避役",
         "nameEn": "Inteleon",
         "cost": 1,
-        "effect": "无视格挡且恒定打出克制效果造成8点伤害，获得等同于本次伤害量的蓄势；本回合你的蓄势不会被消耗。",
+        "effect": "无视格挡且恒定打出克制效果造成7点伤害，获得等同于本次伤害量的蓄势；本回合你的蓄势不会被消耗。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": null
@@ -18062,7 +18086,7 @@
         "nameZh": "稚山雀",
         "nameEn": "Rookidee",
         "cost": 1,
-        "effect": "每当你获得任何一层正面效果时，获得2点格挡。",
+        "effect": "每当你获得正面效果时，获得1点格挡。",
         "color": "Gray",
         "bst": 245,
         "secondaryType": null
@@ -18073,7 +18097,7 @@
         "nameZh": "蓝鸦",
         "nameEn": "Corvisquire",
         "cost": 1,
-        "effect": "每当你获得任何一层正面效果时，获得3点格挡。",
+        "effect": "每当你获得正面效果时，获得2点格挡。",
         "color": "Green",
         "bst": 365,
         "secondaryType": null
@@ -18084,7 +18108,7 @@
         "nameZh": "钢铠鸦",
         "nameEn": "Corviknight",
         "cost": 1,
-        "effect": "每回合保留6点格挡；每当你获得正面或负面效果时，获得3点格挡与1层本回合临时连击。",
+        "effect": "每回合保留6点格挡；每当你获得正面或负面效果时，获得2点格挡。",
         "color": "Green",
         "bst": 495,
         "secondaryType": "Steel"
@@ -18133,7 +18157,7 @@
         "dexId": 826,
         "nameZh": "以欧路普",
         "nameEn": "Orbeetle",
-        "cost": 1,
+        "cost": 2,
         "effect": "开启弃牌堆预见；每回合开始时预见2。",
         "color": "Blue",
         "bst": 505,
@@ -18172,7 +18196,7 @@
         "nameZh": "猾大狐",
         "nameEn": "Thievul",
         "cost": 1,
-        "effect": "狡猾；若目标意图攻击，造成等同其攻击意图值的伤害并偷取6点格挡；否则获得7点格挡并抽2张牌。",
+        "effect": "狡猾；若目标意图攻击，造成等同其攻击意图值的伤害并偷取6点格挡；否则获得7点格挡并抽1张牌。",
         "color": "Green",
         "bst": 455,
         "secondaryType": null
@@ -18199,7 +18223,7 @@
         "nameZh": "幼棉棉",
         "nameEn": "Gossifleur",
         "cost": 1,
-        "effect": "获得4点格挡；每当你受到攻击时，使攻击者本回合力量-2并施加1层虚弱。",
+        "effect": "获得3点格挡；每当你受到攻击时，使攻击者本回合力量-2并施加1层虚弱。",
         "color": "Gray",
         "bst": 250,
         "secondaryType": null
@@ -18210,7 +18234,7 @@
         "nameZh": "白蓬蓬",
         "nameEn": "Eldegoss",
         "cost": 1,
-        "effect": "获得4点格挡；每当你受到攻击时，使攻击者本回合力量-3并施加1层虚弱，且抽1张牌。",
+        "effect": "获得3点格挡；每当你受到攻击时，使攻击者本回合力量-3并施加1层虚弱，且抽1张牌。",
         "color": "Green",
         "bst": 460,
         "secondaryType": null
@@ -18238,7 +18262,7 @@
         "nameZh": "毛辫羊",
         "nameEn": "Wooloo",
         "cost": 1,
-        "effect": "每回合开始获得2层覆甲；每当你获得格挡时额外+1点格挡。",
+        "effect": "每回合开始获得1层覆甲；每当你获得格挡时额外+1点格挡。",
         "color": "Gray",
         "bst": 270,
         "secondaryType": null
@@ -18249,7 +18273,7 @@
         "nameZh": "毛毛角羊",
         "nameEn": "Dubwool",
         "cost": 1,
-        "effect": "每回合开始获得3层覆甲；每当你获得格挡时额外+2点格挡。",
+        "effect": "每回合开始获得2层覆甲；每当你获得格挡时额外+2点格挡。",
         "color": "Green",
         "bst": 490,
         "secondaryType": null
@@ -18275,7 +18299,7 @@
         "nameZh": "咬咬龟",
         "nameEn": "Chewtle",
         "cost": 1,
-        "effect": "造成8点伤害，获得4点格挡；标记目标咬住，本回合你每再打出1张攻击牌额外造成3点伤害。",
+        "effect": "造成8点伤害，获得4点格挡；标记目标咬住，本回合你每再打出1张攻击牌额外造成2点伤害。",
         "color": "Gray",
         "bst": 284,
         "secondaryType": null
@@ -18286,7 +18310,7 @@
         "nameZh": "暴噬龟",
         "nameEn": "Drednaw",
         "cost": 1,
-        "effect": "破盾并造成9点伤害，获得5点格挡；标记目标咬住，本回合你每再打出1张攻击牌额外造成4点伤害；雨天下本牌费用-1。",
+        "effect": "破盾并造成9点伤害，获得5点格挡；标记目标咬住，本回合你每再打出1张攻击牌额外造成3点伤害；雨天下本牌费用-1。",
         "color": "Green",
         "bst": 485,
         "secondaryType": "Rock"
@@ -18388,11 +18412,12 @@
   },
   {
     "id": "grass_0840",
-    "lineType": "evo2",
+    "lineType": "evo3",
     "primaryType": "Grass",
     "cardType": "Attack",
     "pools": [
-      "grass"
+      "grass",
+      "dragon"
     ],
     "keywords": [],
     "exhaust": false,
@@ -18415,45 +18440,6 @@
         "nameEn": "Flapple",
         "cost": 2,
         "effect": "造成14点伤害并回复4点HP；若本回合已回复过HP，本次伤害与回复翻倍。",
-        "color": "Green",
-        "bst": 485,
-        "secondaryType": "Dragon"
-      }
-    ],
-    "megaCount": 0
-  },
-  {
-    "id": "grass_0840_hydrapple",
-    "lineType": "evo3",
-    "primaryType": "Grass",
-    "cardType": "Attack",
-    "pools": [
-      "grass",
-      "dragon"
-    ],
-    "keywords": [
-      "甘露之蜜"
-    ],
-    "exhaust": false,
-    "stages": [
-      {
-        "stage": 1,
-        "dexId": 840,
-        "nameZh": "啃果虫",
-        "nameEn": "Applin",
-        "cost": 2,
-        "effect": "造成9点伤害并施加甘露之蜜；本回合每次命中目标伤害递增3点，回合末目标力量-2。",
-        "color": "Gray",
-        "bst": 260,
-        "secondaryType": "Dragon"
-      },
-      {
-        "stage": 2,
-        "dexId": 1011,
-        "nameZh": "裹蜜虫",
-        "nameEn": "Dipplin",
-        "cost": 2,
-        "effect": "造成8点伤害2次并施加甘露之蜜；本回合每次命中目标伤害递增4点，回合末目标力量-2。",
         "color": "Green",
         "bst": 485,
         "secondaryType": "Dragon"
@@ -18481,8 +18467,6 @@
       "ground"
     ],
     "keywords": [
-      "沙暴",
-      "破土",
       "格挡"
     ],
     "exhaust": false,
@@ -18493,7 +18477,7 @@
         "nameZh": "沙包蛇",
         "nameEn": "Silicobra",
         "cost": 1,
-        "effect": "每当你触发下回合延时效果或受到攻击时，开启1回合沙暴并获得2点格挡。",
+        "effect": "每当你触发下回合延时效果或受到攻击时，获得2点格挡。",
         "color": "Gray",
         "bst": 315,
         "secondaryType": null
@@ -18504,7 +18488,7 @@
         "nameZh": "沙螺蟒",
         "nameEn": "Sandaconda",
         "cost": 1,
-        "effect": "每当你触发下回合延时效果或受到攻击时，开启1回合沙暴并获得4点格挡；每回合首次触发时，抽1张牌并使你所有倒计时-1。",
+        "effect": "每当你触发下回合延时效果或受到攻击时，获得3点格挡。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": null
@@ -18534,7 +18518,7 @@
         "nameZh": "古月鸟",
         "nameEn": "Cramorant",
         "cost": 1,
-        "effect": "获得1层滞空；吞下抽牌堆顶1张牌装填一口导弹，你的下1张攻击牌每段攻击触发：若为攻击牌额外造成12点群伤，否则对目标施加2层麻痹并令其本回合降低3点力量。",
+        "effect": "获得1层滞空；吞下抽牌堆顶1张牌并弃置，装填一口导弹，下1张攻击牌每段命中时触发。若吞下的是攻击牌，刺梭鱼对所有敌人造成12点伤害，否则皮卡丘对目标施加2层麻痹并使其本回合力量-3。",
         "color": "Green",
         "bst": 475,
         "secondaryType": "Flying"
@@ -18559,7 +18543,7 @@
         "nameZh": "刺梭鱼",
         "nameEn": "Arrokuda",
         "cost": 0,
-        "effect": "无视格挡造成2点伤害并施加1层易伤；若目标拥有格挡，抽1张牌。",
+        "effect": "无视格挡造成2点伤害并施加1层易伤。",
         "color": "Gray",
         "bst": 280,
         "secondaryType": null
@@ -18718,7 +18702,7 @@
         "nameZh": "来悲茶",
         "nameEn": "Sinistea",
         "cost": 0,
-        "effect": "消耗；\n消耗1张手牌，获得1点能量并抽1张牌。",
+        "effect": "消耗；若成功消耗2张其他手牌，获得1点能量并抽1张牌（其他手牌不足2张时无法打出）。",
         "color": "Gray",
         "bst": 308,
         "secondaryType": null
@@ -18729,7 +18713,7 @@
         "nameZh": "怖思壶",
         "nameEn": "Polteageist",
         "cost": 1,
-        "effect": "消耗； 消耗1张手牌，获得2点能量、抽1张牌并获得4点蓄势。",
+        "effect": "消耗；若成功消耗2张其他手牌，获得2点能量、抽1张牌并获得4点蓄势（其他手牌不足2张时无法打出）。",
         "color": "Blue",
         "bst": 508,
         "secondaryType": null
@@ -18755,7 +18739,7 @@
         "nameZh": "迷布莉姆",
         "nameEn": "Hatenna",
         "cost": 1,
-        "effect": "受到敌方攻击时反弹100%伤害。",
+        "effect": "受到敌方攻击时反弹50%伤害。",
         "color": "Gray",
         "bst": 265,
         "secondaryType": null
@@ -18766,7 +18750,7 @@
         "nameZh": "提布莉姆",
         "nameEn": "Hattrem",
         "cost": 1,
-        "effect": "受到敌方攻击时反弹150%伤害。",
+        "effect": "受到敌方攻击时反弹100%伤害。",
         "color": "Green",
         "bst": 370,
         "secondaryType": null
@@ -18777,7 +18761,7 @@
         "nameZh": "布莉姆温",
         "nameEn": "Hatterene",
         "cost": 1,
-        "effect": "受到敌方攻击时双倍反弹伤害。",
+        "effect": "受到敌方攻击时反弹150%伤害。",
         "color": "Blue",
         "bst": 510,
         "secondaryType": "Fairy"
@@ -18814,7 +18798,7 @@
         "nameZh": "诈唬魔",
         "nameEn": "Morgrem",
         "cost": 1,
-        "effect": "每回合打出的第1张0费技能牌额外打出1次；每触发1次额外打出，获得4点格挡。",
+        "effect": "每回合打出的第1张0费技能牌额外打出1次；每触发1次额外打出，获得3点格挡。",
         "color": "Green",
         "bst": 370,
         "secondaryType": "Fairy"
@@ -18889,7 +18873,7 @@
         "nameZh": "列阵兵",
         "nameEn": "Falinks",
         "cost": "X",
-        "effect": "获得4点格挡X次，获得X点力量与X点敏捷；抽1张牌。",
+        "effect": "获得3点格挡X次，获得X点力量与X点敏捷；抽1张牌。",
         "color": "Green",
         "bst": 470,
         "secondaryType": null
@@ -18915,7 +18899,7 @@
         "dexId": 871,
         "nameZh": "啪嚓海胆",
         "nameEn": "Pincurchin",
-        "cost": 1,
+        "cost": 2,
         "effect": "开启3回合电气场地；每回合结束时，你每拥有1层蓄电便对所有敌人造成2点伤害并获得1点格挡。",
         "color": "Green",
         "bst": 435,
@@ -18946,7 +18930,7 @@
         "nameZh": "雪吞虫",
         "nameEn": "Snom",
         "cost": 1,
-        "effect": "打出时对所有敌人施加2层冻伤；每当你打出0费牌时，获得2点格挡。",
+        "effect": "打出时对所有敌人施加2层冻伤；每当你打出0费牌时，获得1点格挡。",
         "color": "Gray",
         "bst": 185,
         "secondaryType": "Bug"
@@ -18957,7 +18941,7 @@
         "nameZh": "雪绒蛾",
         "nameEn": "Frosmoth",
         "cost": 1,
-        "effect": "每回合开始将1张0费冰砾加入手牌；每当你打出0费牌时，获得2点格挡并对随机敌人施加1层冻伤。",
+        "effect": "每当你打出0费牌时，获得1点格挡并对随机敌人施加1层冻伤。",
         "color": "Green",
         "bst": 475,
         "secondaryType": "Bug"
@@ -19015,7 +18999,7 @@
         "nameZh": "冰砌鹅（结冻头）",
         "nameEn": "Eiscue (Ice Face)",
         "cost": 1,
-        "effect": "获得8点格挡与1层防弹；本回合首次受击将2张0费冰砾加入手牌；受敌方攻击后自动变为解冻头，雪天下自动复原。",
+        "effect": "获得7点格挡与1层防弹；本回合首次受击将2张0费冰砾加入手牌；受敌方攻击后自动变为解冻头，雪天下自动复原。",
         "color": "Green",
         "bst": 470,
         "secondaryType": null
@@ -19044,7 +19028,7 @@
         "nameZh": "爱管侍（雄性的样子）",
         "nameEn": "Indeedee (Male)",
         "cost": 1,
-        "effect": "预知梦；开启3回合精神场地，获得8点格挡并抽1张牌。",
+        "effect": "预知梦；开启3回合精神场地，获得7点格挡并抽1张牌。",
         "color": "Green",
         "bst": 475,
         "secondaryType": "Normal"
@@ -19075,7 +19059,7 @@
         "nameZh": "莫鲁贝可（满腹花纹）",
         "nameEn": "Morpeko (Full Belly Mode)",
         "cost": 1,
-        "effect": "造成6点伤害，将1张0费充电加入手牌并抽2张牌；回合结束时翻面为空腹花纹。",
+        "effect": "造成6点伤害，将1张0费充电加入手牌并抽1张牌；回合结束时翻面为空腹花纹。",
         "color": "Green",
         "bst": 436,
         "secondaryType": "Dark"
@@ -19103,7 +19087,7 @@
         "nameZh": "铜象",
         "nameEn": "Cufant",
         "cost": 1,
-        "effect": "获得8点格挡与2点蓄势。",
+        "effect": "获得6点格挡与3点保留格挡。",
         "color": "Gray",
         "bst": 330,
         "secondaryType": null
@@ -19227,7 +19211,7 @@
         "nameZh": "鳃鱼海兽",
         "nameEn": "Arctovish",
         "cost": 1,
-        "effect": "造成8点伤害并施加2层冻伤；对已冻结敌人触发碎冰造成目标最大生命值15%伤害，未触发碎冰时额外施加3层冻伤。",
+        "effect": "造成8点伤害并施加2层冻伤；对已冻结敌人触发碎冰造成目标最大生命值15%伤害，未触发碎冰时额外施加2层冻伤。",
         "color": "Blue",
         "bst": 505,
         "secondaryType": "Ice"
@@ -19448,7 +19432,7 @@
         "nameZh": "熊徒弟",
         "nameEn": "Kubfu",
         "cost": 2,
-        "effect": "无视格挡造成14点伤害。",
+        "effect": "无视格挡造成12点伤害。",
         "color": "Green",
         "bst": 385,
         "secondaryType": null
@@ -19459,7 +19443,7 @@
         "nameZh": "武道熊师·一击流",
         "nameEn": "Urshifu (Single Strike Style)",
         "cost": 2,
-        "effect": "无视格挡造成14点伤害，施加1层易伤；目标每有1种负面状态额外+3点伤害。",
+        "effect": "无视格挡造成16点伤害；目标每有1种负面状态，额外造成6点伤害。",
         "color": "Purple",
         "bst": 550,
         "secondaryType": "Dark"
@@ -19774,7 +19758,7 @@
         "nameZh": "新叶喵",
         "nameEn": "Sprigatito",
         "cost": 1,
-        "effect": "造成8点伤害；若本回合打出的上一张牌是技能牌，抽1张牌。",
+        "effect": "造成7点伤害；若本回合打出的上一张牌是技能牌，抽1张牌。",
         "color": "Gray",
         "bst": 310,
         "secondaryType": null
@@ -19785,7 +19769,7 @@
         "nameZh": "蒂蕾喵",
         "nameEn": "Floragato",
         "cost": 1,
-        "effect": "造成11点伤害；若本回合打出的上一张牌是技能牌，本牌恒定克制并抽1张牌。",
+        "effect": "造成9点伤害；若本回合打出的上一张牌是技能牌，本牌恒定克制并抽1张牌。",
         "color": "Green",
         "bst": 410,
         "secondaryType": null
@@ -19796,7 +19780,7 @@
         "nameZh": "魔幻假面喵",
         "nameEn": "Meowscarada",
         "cost": 1,
-        "effect": "复制上张打出牌的效果；造成9点伤害；上张牌为攻击则恒定克制并施加2层易伤、为技能则先偷取9点格挡并施加2层虚弱、为能力则抽2张牌。",
+        "effect": "复制上张打出牌的效果；造成9点伤害；上张牌为攻击则恒定克制并施加2层易伤、为技能则先偷取7点格挡并施加2层虚弱、为能力则抽2张牌。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": "Dark"
@@ -19837,7 +19821,7 @@
         "nameZh": "炙烫鳄",
         "nameEn": "Crocalor",
         "cost": 2,
-        "effect": "每当你施加灼伤时，获得2点力量并对目标额外施加1层灼伤。",
+        "effect": "每当你施加灼伤时，获得1点力量并对目标额外施加1层灼伤。",
         "color": "Green",
         "bst": 411,
         "secondaryType": null
@@ -19848,7 +19832,7 @@
         "nameZh": "骨纹巨声鳄",
         "nameEn": "Skeledirge",
         "cost": 2,
-        "effect": "每当你施加灼伤时，获得2点力量并对目标额外施加2层灼伤；每回合首次消耗牌时，从弃牌堆招魂1张火系牌加入手牌。",
+        "effect": "每当你施加灼伤时，获得1点力量并对目标额外施加1层灼伤；每回合首次消耗牌时，从弃牌堆招魂1张火系牌加入手牌。",
         "color": "Blue",
         "bst": 530,
         "secondaryType": "Ghost"
@@ -19927,7 +19911,7 @@
         "nameZh": "爱吃豚",
         "nameEn": "Lechonk",
         "cost": 0,
-        "effect": "获得2点格挡，将1张随机树果加入手牌。",
+        "effect": "获得1点格挡，将1张随机树果加入手牌。",
         "color": "Gray",
         "bst": 254,
         "secondaryType": null
@@ -19938,7 +19922,7 @@
         "nameZh": "飘香豚（雄性的样子）",
         "nameEn": "Oinkologne (Male)",
         "cost": 0,
-        "effect": "获得3点格挡，将零余果与龙睛果各1张加入手牌，对所有敌人施加1层虚弱。",
+        "effect": "获得2点格挡，将零余果与龙睛果各1张加入手牌，对所有敌人施加1层虚弱。",
         "color": "Green",
         "bst": 489,
         "secondaryType": null
@@ -19966,7 +19950,7 @@
         "nameZh": "团珠蛛",
         "nameEn": "Tarountula",
         "cost": 2,
-        "effect": "每当你施加虚弱或易伤时，对目标造成4点伤害并获得3点格挡。",
+        "effect": "每当你施加虚弱或易伤时，对目标造成2点伤害并获得3点格挡。",
         "color": "Gray",
         "bst": 210,
         "secondaryType": null
@@ -20007,7 +19991,7 @@
         "nameZh": "豆蟋蟀",
         "nameEn": "Nymble",
         "cost": 0,
-        "effect": "固有、消耗；造成6点伤害并施加1层易伤。",
+        "effect": "固有、消耗；造成5点伤害并施加1层易伤。",
         "color": "Gray",
         "bst": 210,
         "secondaryType": null
@@ -20018,7 +20002,7 @@
         "nameZh": "烈腿蝗",
         "nameEn": "Lokix",
         "cost": 0,
-        "effect": "固有、消耗；造成10点伤害，施加2层易伤并抽1张牌。",
+        "effect": "固有、消耗；造成8点伤害，施加2层易伤并抽1张牌。",
         "color": "Green",
         "bst": 450,
         "secondaryType": "Bug"
@@ -20104,7 +20088,7 @@
         "dexId": 925,
         "nameZh": "一家鼠",
         "nameEn": "Maushold",
-        "cost": 1,
+        "cost": 2,
         "effect": "造成3点伤害3次；本回合每打过1张0费牌额外命中1次。",
         "color": "Green",
         "bst": 470,
@@ -20274,7 +20258,7 @@
         "nameZh": "盐石巨灵",
         "nameEn": "Garganacl",
         "cost": 2,
-        "effect": "每回合结束时铺设4点隐形岩，回复3点生命并触发1次隐形岩全体伤害。",
+        "effect": "每回合结束时铺设3点隐形岩，回复3点生命并触发1次隐形岩全体伤害。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": null
@@ -20422,7 +20406,7 @@
         "nameZh": "偶叫獒",
         "nameEn": "Maschiff",
         "cost": 2,
-        "effect": "获得10点格挡与2层覆甲，对所有敌人施加1层虚弱。",
+        "effect": "获得9点格挡与2层覆甲，对所有敌人施加1层虚弱。",
         "color": "Gray",
         "bst": 340,
         "secondaryType": null
@@ -20433,7 +20417,7 @@
         "nameZh": "獒教父",
         "nameEn": "Mabosstiff",
         "cost": 2,
-        "effect": "获得14点格挡与3层覆甲，使所有敌人本回合失去3点力量并施加1层虚弱。",
+        "effect": "获得13点格挡与3层覆甲，使所有敌人本回合失去3点力量并施加1层虚弱。",
         "color": "Blue",
         "bst": 505,
         "secondaryType": null
@@ -20464,7 +20448,7 @@
         "nameZh": "滋汁鼹",
         "nameEn": "Shroodle",
         "cost": 0,
-        "effect": "施加2层中毒并降低目标2点本回合力量。",
+        "effect": "施加1层中毒并降低目标2点本回合力量。",
         "color": "Gray",
         "bst": 290,
         "secondaryType": "Normal"
@@ -20475,7 +20459,7 @@
         "nameZh": "涂标客",
         "nameEn": "Grafaiai",
         "cost": 0,
-        "effect": "消耗；对所有敌人施加2层中毒与1层虚弱，本回合下1张牌额外打出1次。",
+        "effect": "消耗；对所有敌人施加1层中毒与1层虚弱，本回合下1张牌额外打出1次。",
         "color": "Green",
         "bst": 485,
         "secondaryType": "Normal"
@@ -20493,9 +20477,10 @@
       "ghost"
     ],
     "keywords": [
-      "青草场地"
+      "青草场地",
+      "消耗"
     ],
-    "exhaust": false,
+    "exhaust": true,
     "stages": [
       {
         "stage": 1,
@@ -20503,7 +20488,7 @@
         "nameZh": "纳噬草",
         "nameEn": "Bramblin",
         "cost": 0,
-        "effect": "造成2点伤害，抽1张牌；本回合每抽过1张牌额外+1点伤害。",
+        "effect": "消耗；造成2点伤害，抽1张牌；本回合每抽过1张牌额外+1点伤害。",
         "color": "Gray",
         "bst": 275,
         "secondaryType": "Ghost"
@@ -20514,7 +20499,7 @@
         "nameZh": "怖纳噬草",
         "nameEn": "Brambleghast",
         "cost": 0,
-        "effect": "造成2点伤害，抽1张牌；本回合每抽过1张牌额外+1点伤害，若处于青草场地再回复1点HP。",
+        "effect": "消耗；造成2点伤害，抽1张牌；本回合每抽过1张牌额外+1点伤害，若处于青草场地再回复1点HP。",
         "color": "Green",
         "bst": 480,
         "secondaryType": "Ghost"
@@ -20544,7 +20529,7 @@
         "nameZh": "原野水母",
         "nameEn": "Toedscool",
         "cost": 1,
-        "effect": "施加2层寄生，下回合开始时对所有敌人造成7点伤害。",
+        "effect": "施加1层寄生，下回合开始时对所有敌人造成7点伤害。",
         "color": "Gray",
         "bst": 335,
         "secondaryType": "Ground"
@@ -20555,7 +20540,7 @@
         "nameZh": "陆地水母",
         "nameEn": "Toedscruel",
         "cost": 1,
-        "effect": "对所有敌人施加3层寄生；下回合开始时对所有敌人施加1层催眠与2层虚弱。",
+        "effect": "对所有敌人施加2层寄生；下回合开始时对所有敌人施加1层催眠与2层虚弱。",
         "color": "Blue",
         "bst": 515,
         "secondaryType": "Ground"
@@ -20611,7 +20596,7 @@
         "dexId": 951,
         "nameZh": "热辣娃",
         "nameEn": "Capsakid",
-        "cost": 0,
+        "cost": 1,
         "effect": "若你手牌中攻击牌不少于技能牌，对所有敌人造成6点伤害并施加1层易伤；否则获得5点格挡并施加1层寄生。",
         "color": "Gray",
         "bst": 304,
@@ -20662,7 +20647,7 @@
         "nameZh": "虫甲圣",
         "nameEn": "Rabsca",
         "cost": 1,
-        "effect": "每回合开始将1张0费小虫突袭加入手牌；每当你打出0费牌时获得1点格挡；本战首次生命归零时回复至25%生命并招魂1张0费牌。",
+        "effect": "每回合开始将1张0费小虫突袭加入手牌；每当你打出0费牌时获得1点格挡；本战首次生命归零时回复至1%生命并招魂1张0费牌。",
         "color": "Green",
         "bst": 470,
         "secondaryType": "Bug"
@@ -20691,7 +20676,7 @@
         "nameZh": "飘飘雏",
         "nameEn": "Flittle",
         "cost": 0,
-        "effect": "狡猾；造成5点伤害并施加1层易伤；精神场地下改为对所有敌人造成8点伤害与1层易伤。",
+        "effect": "狡猾；造成5点伤害并施加1层易伤；精神场地下改为对所有敌人造成7点伤害与1层易伤。",
         "color": "Gray",
         "bst": 255,
         "secondaryType": null
@@ -20702,7 +20687,7 @@
         "nameZh": "超能艳鸵",
         "nameEn": "Espathra",
         "cost": 0,
-        "effect": "狡猾；造成7点伤害并施加1层易伤；精神场地下改为对所有敌人造成10点伤害、施加1层易伤并抽1张牌。",
+        "effect": "狡猾；造成7点伤害并施加1层易伤；精神场地下改为对所有敌人造成9点伤害、施加1层易伤并抽1张牌。",
         "color": "Green",
         "bst": 481,
         "secondaryType": null
@@ -20780,7 +20765,7 @@
         "nameZh": "海地鼠",
         "nameEn": "Wiglett",
         "cost": 0,
-        "effect": "造成4点伤害，对所有敌人施加1层虚弱。",
+        "effect": "造成3点伤害，对所有敌人施加1层虚弱。",
         "color": "Gray",
         "bst": 245,
         "secondaryType": null
@@ -20791,7 +20776,7 @@
         "nameZh": "三海地鼠",
         "nameEn": "Wugtrio",
         "cost": 0,
-        "effect": "造成3点伤害3次，对所有目标施加1层虚弱，抽1张牌。",
+        "effect": "造成2点伤害3次，对所有目标施加1层虚弱，抽1张牌。",
         "color": "Green",
         "bst": 425,
         "secondaryType": null
@@ -20819,7 +20804,7 @@
         "nameZh": "下石鸟",
         "nameEn": "Bombirdier",
         "cost": 1,
-        "effect": "弃1张牌并抽1张牌，铺设4点隐形岩；本回合每弃过1张牌额外铺设2点隐形岩并立即触发1次。",
+        "effect": "弃1张牌并抽1张牌，铺设3点隐形岩；本回合每弃过1张牌额外铺设2点隐形岩并立即触发1次。",
         "color": "Green",
         "bst": 485,
         "secondaryType": "Flying"
@@ -20888,7 +20873,7 @@
         "nameZh": "噗隆隆",
         "nameEn": "Varoom",
         "cost": 1,
-        "effect": "造成7点伤害，施加3层中毒，获得5点格挡。",
+        "effect": "造成7点伤害，施加2层中毒，获得5点格挡。",
         "color": "Gray",
         "bst": 300,
         "secondaryType": "Poison"
@@ -20899,7 +20884,7 @@
         "nameZh": "普隆隆姆",
         "nameEn": "Revavroom",
         "cost": 1,
-        "effect": "获得8点格挡；对所有敌人造成8点伤害并施加3层中毒；若任意目标中毒不低于4层，立即触发所有敌人1次中毒结算并抽1张牌。",
+        "effect": "获得8点格挡；对所有敌人造成8点伤害并施加2层中毒；若任意目标中毒不低于4层，立即触发所有敌人1次中毒结算并抽1张牌。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": "Poison"
@@ -20987,7 +20972,7 @@
         "nameZh": "晶光芽",
         "nameEn": "Glimmet",
         "cost": 2,
-        "effect": "铺设3点隐形岩；每当你受击时铺设2点隐形岩并对所有敌人施加2层中毒。",
+        "effect": "铺设3点隐形岩；每当你受击时铺设2点隐形岩并对所有敌人施加1层中毒。",
         "color": "Gray",
         "bst": 350,
         "secondaryType": "Rock"
@@ -20998,7 +20983,7 @@
         "nameZh": "晶光花",
         "nameEn": "Glimmora",
         "cost": 2,
-        "effect": "铺设5点隐形岩，获得3层尖刺；每当你受击时铺设3点隐形岩并对所有敌人施加3层中毒与1层虚弱。",
+        "effect": "铺设5点隐形岩，获得3层尖刺；每当你受击时铺设3点隐形岩并对所有敌人施加2层中毒与1层虚弱。",
         "color": "Blue",
         "bst": 525,
         "secondaryType": "Rock"
@@ -21037,7 +21022,7 @@
         "nameZh": "墓扬犬",
         "nameEn": "Houndstone",
         "cost": 2,
-        "effect": "造成8点伤害，将2张0费亡魂加入手牌；弃牌堆与消耗堆每有1张牌额外+3点伤害。",
+        "effect": "造成8点伤害，将2张0费亡魂加入手牌；弃牌堆与消耗堆每有1张牌额外+2点伤害。",
         "color": "Green",
         "bst": 488,
         "secondaryType": null
@@ -21068,7 +21053,7 @@
         "nameZh": "缠红鹤",
         "nameEn": "Flamigo",
         "cost": 0,
-        "effect": "消耗；获得1层滞空与1层聚气；若本回合已打出3张牌，额外获得2点能量。",
+        "effect": "消耗；获得1层滞空与1层聚气；若本回合已打出3张牌，额外获得1点能量。",
         "color": "Blue",
         "bst": 500,
         "secondaryType": "Flying"
@@ -21134,7 +21119,7 @@
         "nameZh": "轻身鳕",
         "nameEn": "Veluza",
         "cost": 0,
-        "effect": "失去8点HP，获得2点能量，抽1张牌；消耗。",
+        "effect": "失去8点HP，获得1点能量，抽1张牌；消耗。",
         "color": "Green",
         "bst": 478,
         "secondaryType": "Psychic"
@@ -21562,7 +21547,7 @@
         "nameZh": "凉脊龙",
         "nameEn": "Frigibax",
         "cost": 2,
-        "effect": "造成11点伤害并施加3层冻伤，获得1点力量；清除自身全部负面状态，若清除了负面则额外获得1点力量。",
+        "effect": "造成11点伤害并施加1层冻伤，获得1点力量；清除自身全部负面状态，若清除了负面则额外获得1点力量。",
         "color": "Gray",
         "bst": 320,
         "secondaryType": "Ice"
@@ -21573,7 +21558,7 @@
         "nameZh": "冻脊龙",
         "nameEn": "Arctibax",
         "cost": 2,
-        "effect": "造成13点伤害并施加3层冻伤，获得6点格挡；清除自身全部负面状态，若清除了负面则获得2点力量。",
+        "effect": "造成13点伤害并施加2层冻伤，获得6点格挡；清除自身全部负面状态，若清除了负面则获得2点力量。",
         "color": "Green",
         "bst": 423,
         "secondaryType": "Ice"
@@ -21584,7 +21569,7 @@
         "nameZh": "戟脊龙",
         "nameEn": "Baxcalibur",
         "cost": 2,
-        "effect": "免疫负面状态；对所有敌人造成16点伤害并施加4层冻伤；消耗每个已冻结目标1层冻结触发碎冰造成其最大生命值30%伤害。",
+        "effect": "免疫负面状态；对所有敌人造成16点伤害并施加2层冻伤；消耗每个已冻结目标1层冻结触发碎冰造成其最大生命值15%伤害。",
         "color": "Blue",
         "bst": 600,
         "secondaryType": "Ice"
@@ -21615,7 +21600,7 @@
         "nameZh": "索财灵",
         "nameEn": "Gimmighoul",
         "cost": 2,
-        "effect": "每当你消耗1张牌时获得2点格挡；每回合首次消耗牌时下回合获得1点能量。",
+        "effect": "每当你消耗1张牌时获得1点格挡；每回合首次消耗牌时下回合获得1点能量。",
         "color": "Gray",
         "bst": 300,
         "secondaryType": null
@@ -21942,7 +21927,7 @@
         "nameZh": "斯魔茶",
         "nameEn": "Poltchageist",
         "cost": 1,
-        "effect": "消耗1张手牌，回复3点HP并对所有敌人造成4点伤害；被消耗牌每有1点费用额外+3回复与+4伤害。",
+        "effect": "消耗1张手牌，回复3点HP并对所有敌人造成4点伤害；被消耗牌每有1点费用额外+3回复与+3伤害。",
         "color": "Gray",
         "bst": 308,
         "secondaryType": "Ghost"
@@ -21953,7 +21938,7 @@
         "nameZh": "来悲粗茶",
         "nameEn": "Sinistcha",
         "cost": 1,
-        "effect": "消耗1张手牌，回复3点HP并对所有敌人造成6点伤害；被消耗牌每有1点费用额外+4回复与+5伤害。",
+        "effect": "消耗1张手牌，回复3点HP并对所有敌人造成6点伤害；被消耗牌每有1点费用额外+4回复与+4伤害。",
         "color": "Blue",
         "bst": 508,
         "secondaryType": "Ghost"
